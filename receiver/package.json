@@ -12,6 +12,6 @@
     "test": "node --test test/*.test.js"
   },
   "dependencies": {
-    "nodemailer": "10.3.1"
+    "nodemailer": "10.6.0"
   }
 }
