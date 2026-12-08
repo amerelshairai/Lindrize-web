@@ -39,6 +39,10 @@ services:
       traefik.http.routers.lindrize-preview.rule: Host(`new.lindrize.online`) || Host(`stats.lindrize.online`)
       traefik.http.routers.lindrize-preview.entrypoints: websecure
       traefik.http.routers.lindrize-preview.tls.certresolver: letsencrypt
+      # The preview copy has its own router and certificate, so it can never affect the others.
+      traefik.http.routers.lindrize-staging.rule: Host(`preview.lindrize.online`)
+      traefik.http.routers.lindrize-staging.entrypoints: websecure
+      traefik.http.routers.lindrize-staging.tls.certresolver: letsencrypt
     logging: &logging
       driver: json-file
       options: { max-size: "5m", max-file: "3" }

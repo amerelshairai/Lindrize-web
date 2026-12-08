@@ -19,6 +19,9 @@ trap cleanup EXIT
 stage="${1:-preview}"
 mkdir -p "$work/lindrize" "$work/www/releases" "$work/tmp"
 ln -s "$repo/site/dist" "$work/www/current"
+# The preview copy: a small stand-in, so the test can tell the two apart.
+mkdir -p "$work/preview-site/ar" && echo "PREVIEW COPY" > "$work/preview-site/index.html" && echo ar > "$work/preview-site/ar/index.html"
+ln -s "$work/preview-site" "$work/www/preview"
 
 # The same files that go into the container, with only ports, folders and names swapped.
 adapt() {
@@ -26,6 +29,7 @@ adapt() {
     -e 's/listen 8080/listen 18080/' \
     -e "s#/etc/nginx/lindrize/#$work/lindrize/#g" \
     -e "s#/var/www/lindrize/current#$work/www/current#" \
+    -e "s#/var/www/lindrize/preview#$work/www/preview#" \
     -e "s#/var/log/lindrize/#$work/#" \
     -e 's#http://receiver:8080#http://127.0.0.1:18081#; s#http://umami:3000#http://127.0.0.1:18082#' \
     -e 's#^set_real_ip_from 10\.0\.0\.0/8;#set_real_ip_from 127.0.0.1;\nset_real_ip_from 10.0.0.0/8;#' \
@@ -123,6 +127,9 @@ else
   expect "test address is hidden from search engines" "$(header x-robots-tag $P /)" "noindex, nofollow"
 fi
 if [[ -z "$(header x-robots-tag $M /)" ]]; then ok "the main address is not hidden from search engines"; else bad "main address is hidden"; fi
+if [[ "$(body preview.lindrize.online /)" == "PREVIEW COPY" ]]; then ok "the preview address shows the preview copy"; else bad "preview address"; fi
+if [[ "$(body $M /)" != "PREVIEW COPY" ]]; then ok "the main address still shows the live copy"; else bad "main address shows the preview"; fi
+expect "the preview address is hidden from search engines" "$(header x-robots-tag preview.lindrize.online /)" "noindex, nofollow"
 S=stats.lindrize.online
 if [[ "$(body $S /dashboard)" == *'"name":"umami"'* ]]; then ok "stats address reaches Umami"; else bad "stats address"; fi
 expect "stats address is hidden from search engines" "$(header x-robots-tag $S /)" "noindex, nofollow"

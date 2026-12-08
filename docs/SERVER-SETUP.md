@@ -543,6 +543,29 @@ there: you would hear at once if n8n went down.
 
 ---
 
+## Step 14. The preview address (for approving changes)
+
+`preview.lindrize.online` shows changes waiting for your approval. It is hidden from search
+engines and never affects the live site. Changes saved on GitHub's `preview` branch appear
+there; once you approve, they are merged into `main` and go live.
+
+1. Namecheap → **Advanced DNS** → **Add New Record**: A Record, Host `preview`,
+   Value `187.124.7.213`, TTL Automatic → ✓. Touch nothing else.
+2. On the server, get the new files and restart the website part (n8n is not touched):
+
+```bash
+sudo git -C /srv/lindrize/repo pull --ff-only && sudo /srv/lindrize/repo/server/install-host.sh && sudo /srv/lindrize/repo/server/services.sh up -d --force-recreate web
+```
+
+3. Optional, so the email form also works on the preview: add `,https://preview.lindrize.online`
+   to the end of the `ALLOWED_ORIGIN=` line in `/srv/lindrize/.env.receiver`, then
+   `sudo /srv/lindrize/repo/server/services.sh up -d --force-recreate receiver`.
+
+**Check** (after a few minutes): `dig +short preview.lindrize.online @1.1.1.1` prints
+`187.124.7.213`, and `https://preview.lindrize.online` shows the preview version.
+
+---
+
 ## Looking after it
 
 | Job | How often | How |

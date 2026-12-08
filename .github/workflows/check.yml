@@ -4,7 +4,7 @@ name: Check
 
 on:
   push:
-    branches: [main]
+    branches: [main, preview]
   pull_request:
 
 # The checks only need to read the code.

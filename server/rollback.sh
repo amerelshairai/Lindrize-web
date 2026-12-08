@@ -22,8 +22,10 @@ fi
 target="${1:-}"
 if [[ -z "$target" ]]; then
   # The newest release that is older than the live one.
+  # Skip the release shown on preview.lindrize.online: it was never live.
+  pre="$(readlink preview 2>/dev/null | sed 's#^releases/##' || true)"
   for r in "${releases[@]}"; do
-    if [[ "$r" < "$live" ]]; then target="$r"; break; fi
+    if [[ "$r" < "$live" && "$r" != "$pre" ]]; then target="$r"; break; fi
   done
   [[ -n "$target" ]] || { echo "There is no older release to go back to."; exit 1; }
 fi

@@ -26,10 +26,26 @@ for n in 1 2 3 4 5 6 7; do
   gate "activate $id" >/dev/null || fail "activate $n"
 done
 [[ "$(cat "$LINDRIZE_SITE_DIR/current/version.txt")" == v7 ]] || fail "newest release is not live"
-[[ "$(ls "$LINDRIZE_SITE_DIR/releases" | wc -l)" == 5 ]] || fail "should keep exactly 5 releases"
+[[ "$(find "$LINDRIZE_SITE_DIR/releases" -mindepth 1 -maxdepth 1 | wc -l)" == 7 ]] || fail "should keep all 7 releases (8 are kept)"
 [[ "$(readlink "$LINDRIZE_SITE_DIR/current")" == "releases/${ids[6]}" ]] || fail "link must be relative"
 listing="$(gate list)"
 [[ "$listing" == *"${ids[6]}  (live)"* ]] || fail "list"
+
+# A preview switches only the preview link, and is never pruned while in preview.
+gate "preview ${ids[1]}" >/dev/null || fail "preview"
+[[ "$(cat "$LINDRIZE_SITE_DIR/preview/version.txt")" == v2 ]] || fail "preview shows the wrong release"
+[[ "$(cat "$LINDRIZE_SITE_DIR/current/version.txt")" == v7 ]] || fail "preview must not change the live site"
+listing="$(gate list)"
+[[ "$listing" == *"${ids[1]}  (preview)"* ]] || fail "list shows the preview"
+for n in 8 9 10; do
+  id="$(printf "202612%02d" "$n")-120000-abcdef0"
+  echo "v$n" > "$work/dist/version.txt"
+  rsync -rlt --delete -e "$work/ssh" "$work/dist/" "server:releases/$id/" || fail "upload $n"
+  gate "activate $id" >/dev/null || fail "activate $n"
+done
+[[ -f "$LINDRIZE_SITE_DIR/releases/${ids[1]}/index.html" ]] || fail "the release in preview was pruned"
+[[ "$(find "$LINDRIZE_SITE_DIR/releases" -mindepth 1 -maxdepth 1 | wc -l)" == 9 ]] || fail "8 newest plus the preview should remain"
+ids[6]="20261210-120000-abcdef0"
 
 # Everything else is refused.
 for bad in "" "bash" "cat /etc/passwd" "activate ../../etc" "activate ${ids[6]}; id" \
@@ -48,7 +64,7 @@ rmdir "$LINDRIZE_SITE_DIR/releases/20270101-000000-0000000"
 
 # Undo: one step back, then to a named release.
 "$here/../rollback.sh" >/dev/null
-[[ "$(cat "$LINDRIZE_SITE_DIR/current/version.txt")" == v6 ]] || fail "rollback one step"
+[[ "$(cat "$LINDRIZE_SITE_DIR/current/version.txt")" == v9 ]] || fail "rollback one step"
 "$here/../rollback.sh" "${ids[3]}" >/dev/null
 [[ "$(cat "$LINDRIZE_SITE_DIR/current/version.txt")" == v4 ]] || fail "rollback to a named release"
 if "$here/../rollback.sh" "nope" >/dev/null 2>&1; then fail "unknown release accepted"; fi

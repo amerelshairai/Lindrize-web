@@ -1,6 +1,8 @@
 # Publishes the website to the server.
 #
 # - Runs by itself after every change on "main" that passed the "Check" workflow.
+# - Changes on the "preview" branch go to preview.lindrize.online only, for approval before
+#   they are merged into "main" and go live.
 # - Can be started by hand (Actions > Publish > Run workflow). Fill in "version" with an older
 #   commit to go back to it: that is the undo.
 # - Does nothing until the repository variable DEPLOY_ENABLED is set to "true"
@@ -14,7 +16,7 @@ on:
   workflow_run:
     workflows: [Check]
     types: [completed]
-    branches: [main]
+    branches: [main, preview]
   workflow_dispatch:
     inputs:
       version:
@@ -42,6 +44,8 @@ jobs:
     environment: production
     env:
       VERSION: ${{ github.event.inputs.version || github.event.workflow_run.head_sha || github.sha }}
+      # "preview" for the preview branch, "activate" (the live site) for everything else.
+      TARGET: ${{ (github.event.workflow_run.head_branch || github.ref_name) == 'preview' && 'preview' || 'activate' }}
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
         with:
@@ -88,13 +92,13 @@ jobs:
         run: |
           SSH="ssh -i $HOME/.ssh/deploy_key -p ${DEPLOY_PORT:-22} -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o BatchMode=yes"
           rsync -rlt --delete --chmod=D755,F644 -e "$SSH" site/dist/ "deploy@$DEPLOY_HOST:releases/$RELEASE/"
-          $SSH "deploy@$DEPLOY_HOST" "activate $RELEASE"
+          $SSH "deploy@$DEPLOY_HOST" "$TARGET $RELEASE"
           $SSH "deploy@$DEPLOY_HOST" "list"
 
       - name: Confirm visitors get the new version
-        if: vars.PUBLISH_CHECK_URL != ''
+        if: vars.PUBLISH_CHECK_URL != '' || env.TARGET == 'preview'
         env:
-          URL: ${{ vars.PUBLISH_CHECK_URL }}
+          URL: ${{ env.TARGET == 'preview' && 'https://preview.lindrize.online' || vars.PUBLISH_CHECK_URL }}
         run: |
           want="$(cat site/dist/version.txt)"
           for attempt in 1 2 3 4 5; do
