@@ -3,6 +3,7 @@ import { getEntry } from 'astro:content';
 import { ROUTES, systemPath } from './i18n';
 import { getSystems } from './content';
 import { STUB_PAGES } from './stubs';
+import { getWork, workPath } from './work';
 
 export async function indexablePages(): Promise<string[]> {
   const systems = await getSystems();
@@ -16,6 +17,8 @@ export async function indexablePages(): Promise<string[]> {
     ROUTES.faq,
     ROUTES.about,
     ROUTES.contact,
+    ROUTES.work,
+    ...getWork('en').map((s) => workPath(s.slug)),
   ];
   for (const id of ['privacy', 'terms', 'ownership'] as const) {
     if ((await getEntry('legal', id))?.data.ready) pages.push(`/${id}/`);

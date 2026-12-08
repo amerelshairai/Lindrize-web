@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-140 -160 2750 996" width="2750" height="996" font-family="Inter, IBM Plex Sans, Arial, sans-serif">
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#3A3733"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7A746E"/></marker></defs>
+<rect x="-140" y="-160" width="2750" height="996" fill="#2A2826"/><rect x="-140" y="-160" width="2750" height="996" fill="url(#dots)"/>
+<text x="-100" y="-104" font-size="30" font-weight="600" fill="#F4F6F5">Al Ghazal · Phone voice agent (pilot, not live)</text>
+<text x="-100" y="-72" font-size="17" fill="#ABA59F">Built in n8n · 22 steps · drawn from the live workflow, with credentials and customer data removed</text>
+<path d="M96 160.0 C160.0 160.0 160.0 160.0 224 160.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M320 160.0 C735.0 160.0 735.0 88.0 1150 88.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1246 88.0 C1698.0 88.0 1698.0 160.0 2150 160.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2246 160.0 C2310.0 160.0 2310.0 160.0 2374 160.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M96 608.0 C160.0 608.0 160.0 608.0 224 608.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M320 608.0 C384.0 608.0 384.0 608.0 448 608.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M544 608.0 C608.0 608.0 608.0 608.0 672 608.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M768 608.0 C832.0 608.0 832.0 608.0 896 608.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M412.0 290 C412.0 230 1198.0 196 1198.0 136" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M562.0 290 C562.0 230 1198.0 196 1198.0 136" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M712.0 290 C712.0 230 1198.0 196 1198.0 136" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M862.0 290 C862.0 230 1198.0 196 1198.0 136" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1012.0 290 C1012.0 230 1198.0 196 1198.0 136" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1162.0 290 C1162.0 230 1198.0 196 1198.0 136" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1312.0 290 C1312.0 230 1198.0 196 1198.0 136" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1462.0 290 C1462.0 230 1198.0 196 1198.0 136" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1612.0 290 C1612.0 230 1198.0 196 1198.0 136" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1762.0 290 C1762.0 230 1198.0 196 1198.0 136" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1912.0 290 C1912.0 230 1198.0 196 1198.0 136" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M2062.0 290 C2062.0 230 1198.0 196 1198.0 136" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<rect x="0.0" y="112" width="96" height="96" rx="14" fill="#33302D" stroke="#F4A340" stroke-width="3"/>
+<rect x="0.0" y="112" width="96" height="8" rx="4" fill="#F4A340"/>
+<text x="48.0" y="168.0" font-size="15" font-weight="700" fill="#F4A340" text-anchor="middle">TRIGGER</text>
+<text x="48.0" y="232" font-size="16" fill="#EFECE8" text-anchor="middle">VoiceHub Inbound</text>
+<text x="48.0" y="251" font-size="16" fill="#EFECE8" text-anchor="middle">Call Webhook</text>
+<rect x="224.0" y="112" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="224.0" y="112" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="272.0" y="168.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="272.0" y="232" font-size="16" fill="#EFECE8" text-anchor="middle">Normalize</text>
+<text x="272.0" y="251" font-size="16" fill="#EFECE8" text-anchor="middle">VoiceHub Payload</text>
+<rect x="1106.8" y="40" width="182.39999999999998" height="96" rx="14" fill="#33302D" stroke="#9B7BFF" stroke-width="3"/>
+<rect x="1106.8" y="40" width="182.39999999999998" height="8" rx="4" fill="#9B7BFF"/>
+<text x="1198.0" y="96.0" font-size="15" font-weight="700" fill="#9B7BFF" text-anchor="middle">AI AGENT</text>
+<text x="1198.0" y="160" font-size="16" fill="#EFECE8" text-anchor="middle">Ghazal Voice</text>
+<text x="1198.0" y="179" font-size="16" fill="#EFECE8" text-anchor="middle">Agent</text>
+<rect x="2150.0" y="112" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="2150.0" y="112" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="2198.0" y="168.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="2198.0" y="232" font-size="16" fill="#EFECE8" text-anchor="middle">Format VoiceHub</text>
+<text x="2198.0" y="251" font-size="16" fill="#EFECE8" text-anchor="middle">Response</text>
+<rect x="2374.0" y="112" width="96" height="96" rx="14" fill="#33302D" stroke="#E26D5C" stroke-width="3"/>
+<rect x="2374.0" y="112" width="96" height="8" rx="4" fill="#E26D5C"/>
+<text x="2422.0" y="168.0" font-size="15" font-weight="700" fill="#E26D5C" text-anchor="middle">REPLY</text>
+<text x="2422.0" y="232" font-size="16" fill="#EFECE8" text-anchor="middle">Respond to</text>
+<text x="2422.0" y="251" font-size="16" fill="#EFECE8" text-anchor="middle">VoiceHub</text>
+<rect x="0.0" y="560" width="96" height="96" rx="14" fill="#33302D" stroke="#F4A340" stroke-width="3"/>
+<rect x="0.0" y="560" width="96" height="8" rx="4" fill="#F4A340"/>
+<text x="48.0" y="616.0" font-size="15" font-weight="700" fill="#F4A340" text-anchor="middle">TRIGGER</text>
+<text x="48.0" y="680" font-size="16" fill="#EFECE8" text-anchor="middle">Daily Report Cron</text>
+<rect x="224.0" y="560" width="96" height="96" rx="14" fill="#33302D" stroke="#4A8BDF" stroke-width="3"/>
+<rect x="224.0" y="560" width="96" height="8" rx="4" fill="#4A8BDF"/>
+<text x="272.0" y="616.0" font-size="20" font-weight="700" fill="#4A8BDF" text-anchor="middle">DB</text>
+<text x="272.0" y="680" font-size="16" fill="#EFECE8" text-anchor="middle">Fetch Today Calls</text>
+<rect x="448.0" y="560" width="96" height="96" rx="14" fill="#33302D" stroke="#4A8BDF" stroke-width="3"/>
+<rect x="448.0" y="560" width="96" height="8" rx="4" fill="#4A8BDF"/>
+<text x="496.0" y="616.0" font-size="20" font-weight="700" fill="#4A8BDF" text-anchor="middle">DB</text>
+<text x="496.0" y="680" font-size="16" fill="#EFECE8" text-anchor="middle">Fetch Today</text>
+<text x="496.0" y="699" font-size="16" fill="#EFECE8" text-anchor="middle">Orders</text>
+<rect x="672.0" y="560" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="672.0" y="560" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="720.0" y="616.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="720.0" y="680" font-size="16" fill="#EFECE8" text-anchor="middle">Build Daily</text>
+<text x="720.0" y="699" font-size="16" fill="#EFECE8" text-anchor="middle">Report</text>
+<rect x="896.0" y="560" width="96" height="96" rx="14" fill="#33302D" stroke="#2AA3E0" stroke-width="3"/>
+<rect x="896.0" y="560" width="96" height="8" rx="4" fill="#2AA3E0"/>
+<text x="944.0" y="616.0" font-size="20" font-weight="700" fill="#2AA3E0" text-anchor="middle">TG</text>
+<text x="944.0" y="680" font-size="16" fill="#EFECE8" text-anchor="middle">Send Daily Report</text>
+<circle cx="412.0" cy="322.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="412.0" y="327.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">MODEL</text>
+<text x="412.0" y="376" font-size="15" fill="#DAD5CF" text-anchor="middle">GPT 4.1 mini</text>
+<circle cx="562.0" cy="322.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="562.0" y="327.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">MEMORY</text>
+<text x="562.0" y="376" font-size="15" fill="#DAD5CF" text-anchor="middle">Call Memory</text>
+<text x="562.0" y="394" font-size="15" fill="#DAD5CF" text-anchor="middle">by callId</text>
+<circle cx="712.0" cy="322.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="712.0" y="327.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="712.0" y="376" font-size="15" fill="#DAD5CF" text-anchor="middle">Calculator</text>
+<circle cx="862.0" cy="322.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="862.0" y="327.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="862.0" y="376" font-size="15" fill="#DAD5CF" text-anchor="middle">Search</text>
+<text x="862.0" y="394" font-size="15" fill="#DAD5CF" text-anchor="middle">Products</text>
+<circle cx="1012.0" cy="322.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1012.0" y="327.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="1012.0" y="376" font-size="15" fill="#DAD5CF" text-anchor="middle">Search Orders</text>
+<circle cx="1162.0" cy="322.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1162.0" y="327.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="1162.0" y="376" font-size="15" fill="#DAD5CF" text-anchor="middle">Create Order</text>
+<circle cx="1312.0" cy="322.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1312.0" y="327.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="1312.0" y="376" font-size="15" fill="#DAD5CF" text-anchor="middle">Update Order</text>
+<text x="1312.0" y="394" font-size="15" fill="#DAD5CF" text-anchor="middle">Status</text>
+<circle cx="1462.0" cy="322.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1462.0" y="327.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="1462.0" y="376" font-size="15" fill="#DAD5CF" text-anchor="middle">Search</text>
+<text x="1462.0" y="394" font-size="15" fill="#DAD5CF" text-anchor="middle">Customers</text>
+<circle cx="1612.0" cy="322.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1612.0" y="327.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="1612.0" y="376" font-size="15" fill="#DAD5CF" text-anchor="middle">Upsert</text>
+<text x="1612.0" y="394" font-size="15" fill="#DAD5CF" text-anchor="middle">Customer</text>
+<circle cx="1762.0" cy="322.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1762.0" y="327.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="1762.0" y="376" font-size="15" fill="#DAD5CF" text-anchor="middle">Log Call</text>
+<circle cx="1912.0" cy="322.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1912.0" y="327.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="1912.0" y="376" font-size="15" fill="#DAD5CF" text-anchor="middle">Send Manager</text>
+<text x="1912.0" y="394" font-size="15" fill="#DAD5CF" text-anchor="middle">Alert</text>
+<circle cx="2062.0" cy="322.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="2062.0" y="327.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">SCHEMA</text>
+<text x="2062.0" y="376" font-size="15" fill="#DAD5CF" text-anchor="middle">Voice JSON</text>
+<text x="2062.0" y="394" font-size="15" fill="#DAD5CF" text-anchor="middle">Contract</text>
+</svg>

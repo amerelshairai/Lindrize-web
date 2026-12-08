@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-140 -100 1576 726" width="1576" height="726" font-family="Inter, IBM Plex Sans, Arial, sans-serif">
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#3A3733"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7A746E"/></marker></defs>
+<rect x="-140" y="-100" width="1576" height="726" fill="#2A2826"/><rect x="-140" y="-100" width="1576" height="726" fill="url(#dots)"/>
+<text x="-100" y="-44" font-size="30" font-weight="600" fill="#F4F6F5">Lindrize Growth Engine · Email 04 Daily pacing report</text>
+<text x="-100" y="-12" font-size="17" fill="#ABA59F">Built in n8n · 8 steps · drawn from the live workflow, with credentials and customer data removed</text>
+<path d="M96 148.0 C168.0 148.0 168.0 148.0 240 148.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M336 132.0 C408.0 132.0 408.0 148.0 480 148.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M336 164.0 C528.0 164.0 528.0 398.0 720 398.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M576 132.0 C648.0 132.0 648.0 148.0 720 148.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M576 164.0 C648.0 164.0 648.0 398.0 720 398.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M816 132.0 C888.0 132.0 888.0 148.0 960 148.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M816 164.0 C936 164.0 600 398.0 720 398.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1056 148.0 C1128.0 148.0 1128.0 148.0 1200 148.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M816 398.0 C888.0 398.0 888.0 398.0 960 398.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<rect x="0.0" y="100" width="96" height="96" rx="14" fill="#33302D" stroke="#F4A340" stroke-width="3"/>
+<rect x="0.0" y="100" width="96" height="8" rx="4" fill="#F4A340"/>
+<text x="48.0" y="156.0" font-size="15" font-weight="700" fill="#F4A340" text-anchor="middle">TRIGGER</text>
+<text x="48.0" y="220" font-size="16" fill="#EFECE8" text-anchor="middle">Every Day 17:00</text>
+<rect x="240.0" y="100" width="96" height="96" rx="14" fill="#33302D" stroke="#34A853" stroke-width="3"/>
+<rect x="240.0" y="100" width="96" height="8" rx="4" fill="#34A853"/>
+<text x="288.0" y="156.0" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">SHEET</text>
+<text x="288.0" y="220" font-size="16" fill="#EFECE8" text-anchor="middle">Read Campaign</text>
+<text x="288.0" y="239" font-size="16" fill="#EFECE8" text-anchor="middle">Sheet</text>
+<rect x="480.0" y="100" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="480.0" y="100" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="528.0" y="156.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="528.0" y="220" font-size="16" fill="#EFECE8" text-anchor="middle">Build Report</text>
+<rect x="720.0" y="100" width="96" height="96" rx="14" fill="#33302D" stroke="#34A853" stroke-width="3"/>
+<rect x="720.0" y="100" width="96" height="8" rx="4" fill="#34A853"/>
+<text x="768.0" y="156.0" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">SHEET</text>
+<text x="768.0" y="220" font-size="16" fill="#EFECE8" text-anchor="middle">Write Pacing Tab</text>
+<rect x="960.0" y="100" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="960.0" y="100" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="1008.0" y="156.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="1008.0" y="220" font-size="16" fill="#EFECE8" text-anchor="middle">Report Text</text>
+<rect x="1200.0" y="100" width="96" height="96" rx="14" fill="#33302D" stroke="#2AA3E0" stroke-width="3"/>
+<rect x="1200.0" y="100" width="96" height="8" rx="4" fill="#2AA3E0"/>
+<text x="1248.0" y="156.0" font-size="20" font-weight="700" fill="#2AA3E0" text-anchor="middle">TG</text>
+<text x="1248.0" y="220" font-size="16" fill="#EFECE8" text-anchor="middle">Telegram Report</text>
+<rect x="720.0" y="350" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="720.0" y="350" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="768.0" y="406.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="768.0" y="470" font-size="16" fill="#EFECE8" text-anchor="middle">Prepare Alert</text>
+<rect x="960.0" y="350" width="96" height="96" rx="14" fill="#33302D" stroke="#2AA3E0" stroke-width="3"/>
+<rect x="960.0" y="350" width="96" height="8" rx="4" fill="#2AA3E0"/>
+<text x="1008.0" y="406.0" font-size="20" font-weight="700" fill="#2AA3E0" text-anchor="middle">TG</text>
+<text x="1008.0" y="470" font-size="16" fill="#EFECE8" text-anchor="middle">Telegram Alert</text>
+</svg>

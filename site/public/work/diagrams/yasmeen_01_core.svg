@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-140 -260 2972 1006" width="2972" height="1006" font-family="Inter, IBM Plex Sans, Arial, sans-serif">
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#3A3733"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7A746E"/></marker></defs>
+<rect x="-140" y="-260" width="2972" height="1006" fill="#2A2826"/><rect x="-140" y="-260" width="2972" height="1006" fill="url(#dots)"/>
+<text x="-100" y="-204" font-size="30" font-weight="600" fill="#F4F6F5">Darb Al-Yasmeen (demo) · 01 Core AI sales agent</text>
+<text x="-100" y="-172" font-size="17" fill="#ABA59F">Built in n8n · 27 steps · drawn from the live workflow, with credentials and customer data removed</text>
+<path d="M96 248.0 C160.0 248.0 160.0 248.0 224 248.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M320 248.0 C384.0 248.0 384.0 168.0 448 168.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M992 152.0 C1056.0 152.0 1056.0 -12.0 1120 -12.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M992 184.0 C1146.0 184.0 1146.0 248.0 1300 248.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1396 248.0 C1548.0 248.0 1548.0 248.0 1700 248.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M592.0 470 C592.0 410 1348.0 356 1348.0 296" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M742.0 470 C742.0 410 1348.0 356 1348.0 296" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M892.0 470 C892.0 410 1348.0 356 1348.0 296" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1042.0 470 C1042.0 410 1348.0 356 1348.0 296" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1342.0 470 C1342.0 410 1348.0 356 1348.0 296" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1642.0 470 C1642.0 410 1348.0 356 1348.0 296" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1792.0 470 C1792.0 410 1348.0 356 1348.0 296" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1942.0 470 C1942.0 410 1348.0 356 1348.0 296" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M2242.0 470 C2242.0 410 1348.0 356 1348.0 296" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1796 248.0 C1860.0 248.0 1860.0 248.0 1924 248.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M96 48.0 C160.0 48.0 160.0 48.0 224 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M320 48.0 C440 48.0 104 248.0 224 248.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M544 168.0 C608.0 168.0 608.0 168.0 672 168.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M768 152.0 C832.0 152.0 832.0 -12.0 896 -12.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M768 184.0 C832.0 184.0 832.0 168.0 896 168.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1192.0 470 C1192.0 410 1348.0 356 1348.0 296" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1492.0 470 C1492.0 410 1348.0 356 1348.0 296" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M2020 248.0 C2084.0 248.0 2084.0 248.0 2148 248.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2244 248.0 C2308.0 248.0 2308.0 248.0 2372 248.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2468 248.0 C2532.0 248.0 2532.0 248.0 2596 248.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2092.0 470 C2092.0 410 1348.0 356 1348.0 296" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<rect x="0.0" y="200" width="96" height="96" rx="14" fill="#33302D" stroke="#F4A340" stroke-width="3"/>
+<rect x="0.0" y="200" width="96" height="8" rx="4" fill="#F4A340"/>
+<text x="48.0" y="256.0" font-size="15" font-weight="700" fill="#F4A340" text-anchor="middle">TRIGGER</text>
+<text x="48.0" y="320" font-size="16" fill="#EFECE8" text-anchor="middle">Incoming Message</text>
+<rect x="224.0" y="200" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="224.0" y="200" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="272.0" y="256.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">SET</text>
+<text x="272.0" y="320" font-size="16" fill="#EFECE8" text-anchor="middle">Message</text>
+<rect x="448.0" y="120" width="96" height="96" rx="14" fill="#33302D" stroke="#0FB8D2" stroke-width="3"/>
+<rect x="448.0" y="120" width="96" height="8" rx="4" fill="#0FB8D2"/>
+<text x="496.0" y="176.0" font-size="20" font-weight="700" fill="#0FB8D2" text-anchor="middle">SUB</text>
+<text x="496.0" y="240" font-size="16" fill="#EFECE8" text-anchor="middle">Open Session</text>
+<rect x="896.0" y="120" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="896.0" y="120" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="944.0" y="176.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="944.0" y="240" font-size="16" fill="#EFECE8" text-anchor="middle">Handed Off To</text>
+<text x="944.0" y="259" font-size="16" fill="#EFECE8" text-anchor="middle">Human?</text>
+<rect x="1120.0" y="-60" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="1120.0" y="-60" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="1168.0" y="-4.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">SET</text>
+<text x="1168.0" y="60" font-size="16" fill="#EFECE8" text-anchor="middle">Paused Reply</text>
+<rect x="1256.8" y="200" width="182.39999999999998" height="96" rx="14" fill="#33302D" stroke="#9B7BFF" stroke-width="3"/>
+<rect x="1256.8" y="200" width="182.39999999999998" height="8" rx="4" fill="#9B7BFF"/>
+<text x="1348.0" y="256.0" font-size="15" font-weight="700" fill="#9B7BFF" text-anchor="middle">AI AGENT</text>
+<text x="1348.0" y="320" font-size="16" fill="#EFECE8" text-anchor="middle">Travel Assistant</text>
+<circle cx="592.0" cy="502.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="592.0" y="507.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">MODEL</text>
+<text x="592.0" y="556" font-size="15" fill="#DAD5CF" text-anchor="middle">OpenAI Chat</text>
+<text x="592.0" y="574" font-size="15" fill="#DAD5CF" text-anchor="middle">Model</text>
+<circle cx="742.0" cy="502.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="742.0" y="507.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">MEMORY</text>
+<text x="742.0" y="556" font-size="15" fill="#DAD5CF" text-anchor="middle">Conversation</text>
+<text x="742.0" y="574" font-size="15" fill="#DAD5CF" text-anchor="middle">Memory</text>
+<circle cx="892.0" cy="502.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="892.0" y="507.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="892.0" y="556" font-size="15" fill="#DAD5CF" text-anchor="middle">get packages</text>
+<circle cx="1042.0" cy="502.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1042.0" y="507.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="1042.0" y="556" font-size="15" fill="#DAD5CF" text-anchor="middle">get faq</text>
+<circle cx="1342.0" cy="502.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1342.0" y="507.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="1342.0" y="556" font-size="15" fill="#DAD5CF" text-anchor="middle">calculate</text>
+<text x="1342.0" y="574" font-size="15" fill="#DAD5CF" text-anchor="middle">quote</text>
+<circle cx="1642.0" cy="502.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1642.0" y="507.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="1642.0" y="556" font-size="15" fill="#DAD5CF" text-anchor="middle">update</text>
+<text x="1642.0" y="574" font-size="15" fill="#DAD5CF" text-anchor="middle">customer</text>
+<circle cx="1792.0" cy="502.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1792.0" y="507.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="1792.0" y="556" font-size="15" fill="#DAD5CF" text-anchor="middle">log</text>
+<text x="1792.0" y="574" font-size="15" fill="#DAD5CF" text-anchor="middle">recommendation</text>
+<circle cx="1942.0" cy="502.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1942.0" y="507.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="1942.0" y="556" font-size="15" fill="#DAD5CF" text-anchor="middle">create</text>
+<text x="1942.0" y="574" font-size="15" fill="#DAD5CF" text-anchor="middle">booking</text>
+<text x="1942.0" y="592" font-size="15" fill="#DAD5CF" text-anchor="middle">request</text>
+<circle cx="2242.0" cy="502.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="2242.0" y="507.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="2242.0" y="556" font-size="15" fill="#DAD5CF" text-anchor="middle">handoff to</text>
+<text x="2242.0" y="574" font-size="15" fill="#DAD5CF" text-anchor="middle">human</text>
+<rect x="1700.0" y="200" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="1700.0" y="200" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="1748.0" y="256.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="1748.0" y="320" font-size="16" fill="#EFECE8" text-anchor="middle">Parse Reply</text>
+<rect x="1924.0" y="200" width="96" height="96" rx="14" fill="#33302D" stroke="#0FB8D2" stroke-width="3"/>
+<rect x="1924.0" y="200" width="96" height="8" rx="4" fill="#0FB8D2"/>
+<text x="1972.0" y="256.0" font-size="20" font-weight="700" fill="#0FB8D2" text-anchor="middle">SUB</text>
+<text x="1972.0" y="320" font-size="16" fill="#EFECE8" text-anchor="middle">Log Turn</text>
+<rect x="2596.0" y="200" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="2596.0" y="200" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="2644.0" y="256.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">SET</text>
+<text x="2644.0" y="320" font-size="16" fill="#EFECE8" text-anchor="middle">Final Reply</text>
+<rect x="0.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#F4A340" stroke-width="3"/>
+<rect x="0.0" y="0" width="96" height="8" rx="4" fill="#F4A340"/>
+<text x="48.0" y="56.0" font-size="15" font-weight="700" fill="#F4A340" text-anchor="middle">TRIGGER</text>
+<text x="48.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Test Chat</text>
+<rect x="224.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="224.0" y="0" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="272.0" y="56.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">SET</text>
+<text x="272.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Test Input</text>
+<rect x="672.0" y="120" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="672.0" y="120" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="720.0" y="176.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="720.0" y="240" font-size="16" fill="#EFECE8" text-anchor="middle">Reset Requested?</text>
+<rect x="896.0" y="-60" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="896.0" y="-60" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="944.0" y="-4.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">SET</text>
+<text x="944.0" y="60" font-size="16" fill="#EFECE8" text-anchor="middle">Reset Reply</text>
+<circle cx="1192.0" cy="502.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1192.0" y="507.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="1192.0" y="556" font-size="15" fill="#DAD5CF" text-anchor="middle">get custom</text>
+<text x="1192.0" y="574" font-size="15" fill="#DAD5CF" text-anchor="middle">options</text>
+<circle cx="1492.0" cy="502.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1492.0" y="507.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="1492.0" y="556" font-size="15" fill="#DAD5CF" text-anchor="middle">calculate</text>
+<text x="1492.0" y="574" font-size="15" fill="#DAD5CF" text-anchor="middle">custom quote</text>
+<rect x="2148.0" y="200" width="96" height="96" rx="14" fill="#33302D" stroke="#E26D5C" stroke-width="3"/>
+<rect x="2148.0" y="200" width="96" height="8" rx="4" fill="#E26D5C"/>
+<text x="2196.0" y="256.0" font-size="20" font-weight="700" fill="#E26D5C" text-anchor="middle">API</text>
+<text x="2196.0" y="320" font-size="16" fill="#EFECE8" text-anchor="middle">Read Poster Index</text>
+<rect x="2372.0" y="200" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="2372.0" y="200" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="2420.0" y="256.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="2420.0" y="320" font-size="16" fill="#EFECE8" text-anchor="middle">Attach Posters</text>
+<circle cx="2092.0" cy="502.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="2092.0" y="507.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="2092.0" y="556" font-size="15" fill="#DAD5CF" text-anchor="middle">save traveler</text>
+</svg>

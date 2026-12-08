@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-140 -620 2168 1196" width="2168" height="1196" font-family="Inter, IBM Plex Sans, Arial, sans-serif">
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#3A3733"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7A746E"/></marker></defs>
+<rect x="-140" y="-620" width="2168" height="1196" fill="#2A2826"/><rect x="-140" y="-620" width="2168" height="1196" fill="url(#dots)"/>
+<text x="-100" y="-564" font-size="30" font-weight="600" fill="#F4F6F5">Darb Al-Yasmeen (demo) · 12 Owner dashboard (private, login required)</text>
+<text x="-100" y="-532" font-size="17" fill="#ABA59F">Built in n8n · 18 steps · drawn from the live workflow, with credentials and customer data removed</text>
+<path d="M768 348.0 C832.0 348.0 832.0 348.0 896 348.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M992 348.0 C1056.0 348.0 1056.0 348.0 1120 348.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M96 32.0 C160.0 32.0 160.0 48.0 224 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M96 64.0 C160.0 64.0 160.0 48.0 224 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M320 48.0 C384.0 48.0 384.0 48.0 448 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M544 16.0 C608.0 16.0 608.0 348.0 672 348.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M544 32.0 C608.0 32.0 608.0 -272.0 672 -272.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M544 48.0 C608.0 48.0 608.0 -72.0 672 -72.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M544 64.0 C608.0 64.0 608.0 68.0 672 68.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M544 80.0 C608.0 80.0 608.0 198.0 672 198.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M768 -272.0 C832.0 -272.0 832.0 -272.0 896 -272.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M992 -288.0 C1056.0 -288.0 1056.0 -372.0 1120 -372.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M992 -256.0 C1056.0 -256.0 1056.0 -172.0 1120 -172.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1216 -372.0 C1280.0 -372.0 1280.0 -372.0 1344 -372.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1440 -372.0 C1504.0 -372.0 1504.0 -372.0 1568 -372.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1664 -372.0 C1728.0 -372.0 1728.0 -272.0 1792 -272.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1216 -172.0 C1504.0 -172.0 1504.0 -272.0 1792 -272.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M768 198.0 C1168.0 198.0 1168.0 248.0 1568 248.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1216 348.0 C1280.0 348.0 1280.0 348.0 1344 348.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1440 348.0 C1504.0 348.0 1504.0 248.0 1568 248.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<rect x="0.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#F4A340" stroke-width="3"/>
+<rect x="0.0" y="0" width="96" height="8" rx="4" fill="#F4A340"/>
+<text x="48.0" y="56.0" font-size="15" font-weight="700" fill="#F4A340" text-anchor="middle">TRIGGER</text>
+<text x="48.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Dashboard Request</text>
+<rect x="672.0" y="300" width="96" height="96" rx="14" fill="#33302D" stroke="#34A853" stroke-width="3"/>
+<rect x="672.0" y="300" width="96" height="8" rx="4" fill="#34A853"/>
+<text x="720.0" y="356.0" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">SHEET</text>
+<text x="720.0" y="420" font-size="16" fill="#EFECE8" text-anchor="middle">Read Sheet Data</text>
+<rect x="1120.0" y="300" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="1120.0" y="300" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="1168.0" y="356.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="1168.0" y="420" font-size="16" fill="#EFECE8" text-anchor="middle">Build Dashboard</text>
+<rect x="1568.0" y="200" width="96" height="96" rx="14" fill="#33302D" stroke="#E26D5C" stroke-width="3"/>
+<rect x="1568.0" y="200" width="96" height="8" rx="4" fill="#E26D5C"/>
+<text x="1616.0" y="256.0" font-size="15" font-weight="700" fill="#E26D5C" text-anchor="middle">REPLY</text>
+<text x="1616.0" y="320" font-size="16" fill="#EFECE8" text-anchor="middle">Send Dashboard</text>
+<rect x="896.0" y="300" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="896.0" y="300" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="944.0" y="356.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="944.0" y="420" font-size="16" fill="#EFECE8" text-anchor="middle">Group</text>
+<text x="944.0" y="439" font-size="16" fill="#EFECE8" text-anchor="middle">Destinations</text>
+<rect x="224.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="224.0" y="0" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="272.0" y="56.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="272.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Route Request</text>
+<rect x="448.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="448.0" y="0" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="496.0" y="56.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="496.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Which Page?</text>
+<rect x="672.0" y="-320" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="672.0" y="-320" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="720.0" y="-264.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="720.0" y="-200" font-size="16" fill="#EFECE8" text-anchor="middle">Check Lockout</text>
+<rect x="896.0" y="-320" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="896.0" y="-320" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="944.0" y="-264.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="944.0" y="-200" font-size="16" fill="#EFECE8" text-anchor="middle">Can Try?</text>
+<rect x="1120.0" y="-420" width="96" height="96" rx="14" fill="#33302D" stroke="#E26D5C" stroke-width="3"/>
+<rect x="1120.0" y="-420" width="96" height="8" rx="4" fill="#E26D5C"/>
+<text x="1168.0" y="-364.0" font-size="20" font-weight="700" fill="#E26D5C" text-anchor="middle">API</text>
+<text x="1168.0" y="-300" font-size="16" fill="#EFECE8" text-anchor="middle">Verify Password</text>
+<rect x="1344.0" y="-420" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="1344.0" y="-420" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="1392.0" y="-364.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="1392.0" y="-300" font-size="16" fill="#EFECE8" text-anchor="middle">Make Session</text>
+<text x="1392.0" y="-281" font-size="16" fill="#EFECE8" text-anchor="middle">Token</text>
+<rect x="1568.0" y="-420" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="1568.0" y="-420" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="1616.0" y="-364.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="1616.0" y="-300" font-size="16" fill="#EFECE8" text-anchor="middle">Finish Login</text>
+<rect x="1120.0" y="-220" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="1120.0" y="-220" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="1168.0" y="-164.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="1168.0" y="-100" font-size="16" fill="#EFECE8" text-anchor="middle">Refuse Login</text>
+<rect x="1792.0" y="-320" width="96" height="96" rx="14" fill="#33302D" stroke="#E26D5C" stroke-width="3"/>
+<rect x="1792.0" y="-320" width="96" height="8" rx="4" fill="#E26D5C"/>
+<text x="1840.0" y="-264.0" font-size="15" font-weight="700" fill="#E26D5C" text-anchor="middle">REPLY</text>
+<text x="1840.0" y="-200" font-size="16" fill="#EFECE8" text-anchor="middle">Send Login Result</text>
+<rect x="672.0" y="-120" width="96" height="96" rx="14" fill="#33302D" stroke="#E26D5C" stroke-width="3"/>
+<rect x="672.0" y="-120" width="96" height="8" rx="4" fill="#E26D5C"/>
+<text x="720.0" y="-64.0" font-size="15" font-weight="700" fill="#E26D5C" text-anchor="middle">REPLY</text>
+<text x="720.0" y="0" font-size="16" fill="#EFECE8" text-anchor="middle">Log Out</text>
+<rect x="672.0" y="20" width="96" height="96" rx="14" fill="#33302D" stroke="#E26D5C" stroke-width="3"/>
+<rect x="672.0" y="20" width="96" height="8" rx="4" fill="#E26D5C"/>
+<text x="720.0" y="76.0" font-size="15" font-weight="700" fill="#E26D5C" text-anchor="middle">REPLY</text>
+<text x="720.0" y="140" font-size="16" fill="#EFECE8" text-anchor="middle">Not Signed In</text>
+<rect x="672.0" y="150" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="672.0" y="150" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="720.0" y="206.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="720.0" y="270" font-size="16" fill="#EFECE8" text-anchor="middle">Login Page</text>
+<rect x="1344.0" y="300" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="1344.0" y="300" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="1392.0" y="356.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="1392.0" y="420" font-size="16" fill="#EFECE8" text-anchor="middle">Add Log Out</text>
+<text x="1392.0" y="439" font-size="16" fill="#EFECE8" text-anchor="middle">Button</text>
+</svg>

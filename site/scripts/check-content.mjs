@@ -65,7 +65,9 @@ for (const page of all) {
     structure.push(`${url}: has an inline event handler, which the security policy blocks`);
   }
 
-  const text = visibleText(html, { skipAllowed: true });
+  // The /work/ pages may use technical words (workflows, n8n, bot): owner's decision 2A, 8 December 2026.
+  const technical = /^\/(ar\/)?work\//.test(url);
+  const text = technical ? '' : visibleText(html, { skipAllowed: true });
   const lower = text.toLowerCase();
   for (const term of NEVER_SAY) {
     if (new RegExp(`(^|[^a-z0-9])${term}(s|es)?([^a-z0-9]|$)`, 'i').test(lower)) wording.push(`${url}: uses "${term}"`);

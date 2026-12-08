@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-316 -488 2904 1052" width="2904" height="1052" font-family="Inter, IBM Plex Sans, Arial, sans-serif">
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#3A3733"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7A746E"/></marker></defs>
+<rect x="-316" y="-488" width="2904" height="1052" fill="#2A2826"/><rect x="-316" y="-488" width="2904" height="1052" fill="url(#dots)"/>
+<text x="-276" y="-432" font-size="30" font-weight="600" fill="#F4F6F5">Lindrize Growth Engine · WF1 Discovery: Google Maps scraping</text>
+<text x="-276" y="-400" font-size="17" fill="#ABA59F">Built in n8n · 16 steps · drawn from the live workflow, with credentials and customer data removed</text>
+<path d="M-80 304.0 C56.0 304.0 56.0 240.0 192 240.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M288 240.0 C368.0 240.0 368.0 240.0 448 240.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M544 240.0 C608.0 240.0 608.0 144.0 672 144.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M544 240.0 C608.0 240.0 608.0 336.0 672 336.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M768 144.0 C832.0 144.0 832.0 144.0 896 144.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M992 144.0 C1112 144.0 888 -112.0 1008 -112.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1104 -112.0 C1168.0 -112.0 1168.0 -112.0 1232 -112.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1328 -112.0 C1392.0 -112.0 1392.0 -112.0 1456 -112.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1552 -112.0 C1616.0 -112.0 1616.0 8.0 1680 8.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1552 -112.0 C1616.0 -112.0 1616.0 -240.0 1680 -240.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1776 -240.0 C1840.0 -240.0 1840.0 -240.0 1904 -240.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1776 -8.0 C1840.0 -8.0 1840.0 -72.0 1904 -72.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1776 24.0 C1840.0 24.0 1840.0 108.0 1904 108.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2000 -72.0 C2064.0 -72.0 2064.0 -72.0 2128 -72.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2224 -72.0 C2288.0 -72.0 2288.0 -72.0 2352 -72.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<rect x="-176.0" y="256" width="96" height="96" rx="14" fill="#33302D" stroke="#F4A340" stroke-width="3"/>
+<rect x="-176.0" y="256" width="96" height="8" rx="4" fill="#F4A340"/>
+<text x="-128.0" y="312.0" font-size="15" font-weight="700" fill="#F4A340" text-anchor="middle">TRIGGER</text>
+<text x="-128.0" y="376" font-size="16" fill="#EFECE8" text-anchor="middle">Discovery Every</text>
+<text x="-128.0" y="395" font-size="16" fill="#EFECE8" text-anchor="middle">30 min…</text>
+<rect x="192.0" y="192" width="96" height="96" rx="14" fill="#33302D" stroke="#34A853" stroke-width="3"/>
+<rect x="192.0" y="192" width="96" height="8" rx="4" fill="#34A853"/>
+<text x="240.0" y="248.0" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">SHEET</text>
+<text x="240.0" y="312" font-size="16" fill="#EFECE8" text-anchor="middle">Read 04 Config</text>
+<rect x="448.0" y="192" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="448.0" y="192" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="496.0" y="248.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="496.0" y="312" font-size="16" fill="#EFECE8" text-anchor="middle">Build Query</text>
+<text x="496.0" y="331" font-size="16" fill="#EFECE8" text-anchor="middle">Matrix</text>
+<rect x="672.0" y="96" width="96" height="96" rx="14" fill="#33302D" stroke="#97D700" stroke-width="3"/>
+<rect x="672.0" y="96" width="96" height="8" rx="4" fill="#97D700"/>
+<text x="720.0" y="152.0" font-size="15" font-weight="700" fill="#97D700" text-anchor="middle">APIFY</text>
+<text x="720.0" y="216" font-size="16" fill="#EFECE8" text-anchor="middle">Run Google Maps</text>
+<text x="720.0" y="235" font-size="16" fill="#EFECE8" text-anchor="middle">Scraper</text>
+<rect x="672.0" y="288" width="96" height="96" rx="14" fill="#33302D" stroke="#34A853" stroke-width="3"/>
+<rect x="672.0" y="288" width="96" height="8" rx="4" fill="#34A853"/>
+<text x="720.0" y="344.0" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">SHEET</text>
+<text x="720.0" y="408" font-size="16" fill="#EFECE8" text-anchor="middle">Stamp Vertical As</text>
+<text x="720.0" y="427" font-size="16" fill="#EFECE8" text-anchor="middle">Run</text>
+<rect x="896.0" y="96" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="896.0" y="96" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="944.0" y="152.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="944.0" y="216" font-size="16" fill="#EFECE8" text-anchor="middle">Normalise and</text>
+<text x="944.0" y="235" font-size="16" fill="#EFECE8" text-anchor="middle">Hard Filter</text>
+<rect x="1008.0" y="-160" width="96" height="96" rx="14" fill="#33302D" stroke="#34A853" stroke-width="3"/>
+<rect x="1008.0" y="-160" width="96" height="8" rx="4" fill="#34A853"/>
+<text x="1056.0" y="-104.0" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">SHEET</text>
+<text x="1056.0" y="-40" font-size="16" fill="#EFECE8" text-anchor="middle">Read Known Leads</text>
+<rect x="1232.0" y="-160" width="96" height="96" rx="14" fill="#33302D" stroke="#34A853" stroke-width="3"/>
+<rect x="1232.0" y="-160" width="96" height="8" rx="4" fill="#34A853"/>
+<text x="1280.0" y="-104.0" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">SHEET</text>
+<text x="1280.0" y="-40" font-size="16" fill="#EFECE8" text-anchor="middle">Read Known</text>
+<text x="1280.0" y="-21" font-size="16" fill="#EFECE8" text-anchor="middle">Campaign Leads</text>
+<rect x="1456.0" y="-160" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="1456.0" y="-160" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="1504.0" y="-104.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="1504.0" y="-40" font-size="16" fill="#EFECE8" text-anchor="middle">Drop Known</text>
+<text x="1504.0" y="-21" font-size="16" fill="#EFECE8" text-anchor="middle">Duplicates</text>
+<rect x="1680.0" y="-288" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="1680.0" y="-288" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="1728.0" y="-232.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="1728.0" y="-168" font-size="16" fill="#EFECE8" text-anchor="middle">Count New Leads</text>
+<rect x="1904.0" y="-288" width="96" height="96" rx="14" fill="#33302D" stroke="#34A853" stroke-width="3"/>
+<rect x="1904.0" y="-288" width="96" height="8" rx="4" fill="#34A853"/>
+<text x="1952.0" y="-232.0" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">SHEET</text>
+<text x="1952.0" y="-168" font-size="16" fill="#EFECE8" text-anchor="middle">Record New Total</text>
+<rect x="1680.0" y="-40" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="1680.0" y="-40" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="1728.0" y="16.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="1728.0" y="80" font-size="16" fill="#EFECE8" text-anchor="middle">Passed Hard</text>
+<text x="1728.0" y="99" font-size="16" fill="#EFECE8" text-anchor="middle">Filters?</text>
+<rect x="1904.0" y="-120" width="96" height="96" rx="14" fill="#33302D" stroke="#4A8BDF" stroke-width="3"/>
+<rect x="1904.0" y="-120" width="96" height="8" rx="4" fill="#4A8BDF"/>
+<text x="1952.0" y="-64.0" font-size="15" font-weight="700" fill="#4A8BDF" text-anchor="middle">TABLE</text>
+<text x="1952.0" y="0" font-size="16" fill="#EFECE8" text-anchor="middle">Not Seen Before</text>
+<rect x="1904.0" y="60" width="96" height="96" rx="14" fill="#33302D" stroke="#34A853" stroke-width="3"/>
+<rect x="1904.0" y="60" width="96" height="8" rx="4" fill="#34A853"/>
+<text x="1952.0" y="116.0" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">SHEET</text>
+<text x="1952.0" y="180" font-size="16" fill="#EFECE8" text-anchor="middle">Append to 03</text>
+<text x="1952.0" y="199" font-size="16" fill="#EFECE8" text-anchor="middle">Rejected</text>
+<rect x="2128.0" y="-120" width="96" height="96" rx="14" fill="#33302D" stroke="#34A853" stroke-width="3"/>
+<rect x="2128.0" y="-120" width="96" height="8" rx="4" fill="#34A853"/>
+<text x="2176.0" y="-64.0" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">SHEET</text>
+<text x="2176.0" y="0" font-size="16" fill="#EFECE8" text-anchor="middle">Append to 00</text>
+<text x="2176.0" y="19" font-size="16" fill="#EFECE8" text-anchor="middle">Queue Raw</text>
+<rect x="2352.0" y="-120" width="96" height="96" rx="14" fill="#33302D" stroke="#4A8BDF" stroke-width="3"/>
+<rect x="2352.0" y="-120" width="96" height="8" rx="4" fill="#4A8BDF"/>
+<text x="2400.0" y="-64.0" font-size="15" font-weight="700" fill="#4A8BDF" text-anchor="middle">TABLE</text>
+<text x="2400.0" y="0" font-size="16" fill="#EFECE8" text-anchor="middle">Register in lead</text>
+<text x="2400.0" y="19" font-size="16" fill="#EFECE8" text-anchor="middle">registry</text>
+</svg>

@@ -28,7 +28,7 @@ test('sitemap: valid, in both languages, and every address exists', () => {
   const xml = read('sitemap.xml');
   expect(xml.startsWith('<?xml version="1.0" encoding="UTF-8"?>')).toBe(true);
   const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1] ?? '');
-  expect(locs.length).toBe(82); // 41 pages in 2 languages
+  expect(locs.length).toBe(92); // 46 pages in 2 languages
   expect(new Set(locs).size).toBe(locs.length);
   for (const loc of locs) {
     expect(loc.startsWith(`${SITE}/`), loc).toBe(true);
@@ -81,7 +81,8 @@ test('structured data: valid on every page, matches the page, and never claims r
     const title = /<title>([^<]*)<\/title>/.exec(html)?.[1] ?? '';
     const canonical = /<link rel="canonical" href="([^"]+)"/.exec(html)?.[1];
     expect(page?.['url']).toBe(canonical);
-    expect(String(page?.['name']).replace(/&/g, '&amp;')).toBe(title);
+    const decoded = title.replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&');
+    expect(String(page?.['name'])).toBe(decoded);
 
     // Every question and answer in the data must be visible on the page, word for word.
     const text = html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&');

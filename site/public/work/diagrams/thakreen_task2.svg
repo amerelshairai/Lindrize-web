@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-140 -88 3592 1196" width="3592" height="1196" font-family="Inter, IBM Plex Sans, Arial, sans-serif">
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#3A3733"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7A746E"/></marker></defs>
+<rect x="-140" y="-88" width="3592" height="1196" fill="#2A2826"/><rect x="-140" y="-88" width="3592" height="1196" fill="url(#dots)"/>
+<text x="-100" y="-32" font-size="30" font-weight="600" fill="#F4F6F5">Al-Thakreen Assistant · Task 2: Lesson preparation</text>
+<text x="-100" y="0" font-size="17" fill="#ABA59F">Built in n8n · 22 steps · drawn from the live workflow, with credentials and customer data removed</text>
+<path d="M96 256.0 C160.0 256.0 160.0 256.0 224 256.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M320 256.0 C544.0 256.0 544.0 256.0 768 256.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M864 256.0 C1144.0 256.0 1144.0 256.0 1424 256.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1520 256.0 C1584.0 256.0 1584.0 256.0 1648 256.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1744 240.0 C1808.0 240.0 1808.0 160.0 1872 160.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1744 272.0 C1808.0 272.0 1808.0 384.0 1872 384.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1968 160.0 C2032.0 160.0 2032.0 160.0 2096 160.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2192 160.0 C2256.0 160.0 2256.0 160.0 2320 160.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2416 160.0 C2480.0 160.0 2480.0 160.0 2544 160.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2640 160.0 C2704.0 160.0 2704.0 160.0 2768 160.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2864 160.0 C2928.0 160.0 2928.0 160.0 2992 160.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3088 160.0 C3152.0 160.0 3152.0 160.0 3216 160.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M464.0 448 C464.0 388 816.0 364 816.0 304" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M608.0 448 C608.0 388 816.0 364 816.0 304" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M752.0 448 C752.0 388 816.0 364 816.0 304" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M896.0 448 C896.0 388 816.0 364 816.0 304" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1040.0 448 C1040.0 388 816.0 364 816.0 304" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1184.0 448 C1184.0 388 816.0 364 816.0 304" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1040.0 640 C1040.0 580 816.0 364 816.0 304" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1184.0 640 C1184.0 580 816.0 364 816.0 304" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1040.0 832 C1040.0 772 1040.0 764 1040.0 704" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<rect x="0.0" y="208" width="96" height="96" rx="14" fill="#33302D" stroke="#F4A340" stroke-width="3"/>
+<rect x="0.0" y="208" width="96" height="8" rx="4" fill="#F4A340"/>
+<text x="48.0" y="264.0" font-size="15" font-weight="700" fill="#F4A340" text-anchor="middle">TRIGGER</text>
+<text x="48.0" y="328" font-size="16" fill="#EFECE8" text-anchor="middle">When Called by</text>
+<text x="48.0" y="347" font-size="16" fill="#EFECE8" text-anchor="middle">Main</text>
+<rect x="224.0" y="208" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="224.0" y="208" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="272.0" y="264.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="272.0" y="328" font-size="16" fill="#EFECE8" text-anchor="middle">Prepare</text>
+<text x="272.0" y="347" font-size="16" fill="#EFECE8" text-anchor="middle">Curriculum…</text>
+<rect x="724.8" y="208" width="182.39999999999998" height="96" rx="14" fill="#33302D" stroke="#9B7BFF" stroke-width="3"/>
+<rect x="724.8" y="208" width="182.39999999999998" height="8" rx="4" fill="#9B7BFF"/>
+<text x="816.0" y="264.0" font-size="15" font-weight="700" fill="#9B7BFF" text-anchor="middle">AI AGENT</text>
+<text x="816.0" y="328" font-size="16" fill="#EFECE8" text-anchor="middle">Curriculum</text>
+<text x="816.0" y="347" font-size="16" fill="#EFECE8" text-anchor="middle">Preparation Agent</text>
+<circle cx="464.0" cy="480.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="464.0" y="485.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">MODEL</text>
+<text x="464.0" y="534" font-size="15" fill="#DAD5CF" text-anchor="middle">Chat Model</text>
+<circle cx="608.0" cy="480.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="608.0" y="485.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">MEMORY</text>
+<text x="608.0" y="534" font-size="15" fill="#DAD5CF" text-anchor="middle">Curriculum</text>
+<text x="608.0" y="552" font-size="15" fill="#DAD5CF" text-anchor="middle">Chat Memory</text>
+<circle cx="752.0" cy="480.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="752.0" y="485.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="752.0" y="534" font-size="15" fill="#DAD5CF" text-anchor="middle">get</text>
+<text x="752.0" y="552" font-size="15" fill="#DAD5CF" text-anchor="middle">methodologies</text>
+<circle cx="896.0" cy="480.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="896.0" y="485.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="896.0" y="534" font-size="15" fill="#DAD5CF" text-anchor="middle">save</text>
+<text x="896.0" y="552" font-size="15" fill="#DAD5CF" text-anchor="middle">methodology</text>
+<circle cx="1040.0" cy="480.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1040.0" y="485.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="1040.0" y="534" font-size="15" fill="#DAD5CF" text-anchor="middle">list</text>
+<text x="1040.0" y="552" font-size="15" fill="#DAD5CF" text-anchor="middle">references</text>
+<circle cx="1184.0" cy="480.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1184.0" y="485.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">SCHEMA</text>
+<text x="1184.0" y="534" font-size="15" fill="#DAD5CF" text-anchor="middle">Curriculum</text>
+<text x="1184.0" y="552" font-size="15" fill="#DAD5CF" text-anchor="middle">Schema</text>
+<circle cx="1040.0" cy="672.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1040.0" y="677.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="1040.0" y="726" font-size="15" fill="#DAD5CF" text-anchor="middle">search</text>
+<text x="1040.0" y="744" font-size="15" fill="#DAD5CF" text-anchor="middle">reference</text>
+<circle cx="1184.0" cy="672.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1184.0" y="677.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="1184.0" y="726" font-size="15" fill="#DAD5CF" text-anchor="middle">search</text>
+<text x="1184.0" y="744" font-size="15" fill="#DAD5CF" text-anchor="middle">youtube</text>
+<circle cx="1040.0" cy="864.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1040.0" y="869.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">MODEL</text>
+<text x="1040.0" y="918" font-size="15" fill="#DAD5CF" text-anchor="middle">Embeddings</text>
+<rect x="1424.0" y="208" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="1424.0" y="208" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="1472.0" y="264.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="1472.0" y="328" font-size="16" fill="#EFECE8" text-anchor="middle">Handle Curriculum</text>
+<text x="1472.0" y="347" font-size="16" fill="#EFECE8" text-anchor="middle">Result</text>
+<rect x="1648.0" y="208" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="1648.0" y="208" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="1696.0" y="264.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="1696.0" y="328" font-size="16" fill="#EFECE8" text-anchor="middle">Final Document</text>
+<text x="1696.0" y="347" font-size="16" fill="#EFECE8" text-anchor="middle">Approved?</text>
+<rect x="1872.0" y="112" width="96" height="96" rx="14" fill="#33302D" stroke="#E0B33A" stroke-width="3"/>
+<rect x="1872.0" y="112" width="96" height="8" rx="4" fill="#E0B33A"/>
+<text x="1920.0" y="168.0" font-size="20" font-weight="700" fill="#E0B33A" text-anchor="middle">G</text>
+<text x="1920.0" y="232" font-size="16" fill="#EFECE8" text-anchor="middle">Create Lesson</text>
+<text x="1920.0" y="251" font-size="16" fill="#EFECE8" text-anchor="middle">Google Doc</text>
+<rect x="2096.0" y="112" width="96" height="96" rx="14" fill="#33302D" stroke="#E0B33A" stroke-width="3"/>
+<rect x="2096.0" y="112" width="96" height="8" rx="4" fill="#E0B33A"/>
+<text x="2144.0" y="168.0" font-size="20" font-weight="700" fill="#E0B33A" text-anchor="middle">G</text>
+<text x="2144.0" y="232" font-size="16" fill="#EFECE8" text-anchor="middle">Write Lesson</text>
+<text x="2144.0" y="251" font-size="16" fill="#EFECE8" text-anchor="middle">Content</text>
+<rect x="2320.0" y="112" width="96" height="96" rx="14" fill="#33302D" stroke="#E0B33A" stroke-width="3"/>
+<rect x="2320.0" y="112" width="96" height="8" rx="4" fill="#E0B33A"/>
+<text x="2368.0" y="168.0" font-size="20" font-weight="700" fill="#E0B33A" text-anchor="middle">G</text>
+<text x="2368.0" y="232" font-size="16" fill="#EFECE8" text-anchor="middle">Export Doc as PDF</text>
+<rect x="2544.0" y="112" width="96" height="96" rx="14" fill="#33302D" stroke="#2AA3E0" stroke-width="3"/>
+<rect x="2544.0" y="112" width="96" height="8" rx="4" fill="#2AA3E0"/>
+<text x="2592.0" y="168.0" font-size="20" font-weight="700" fill="#2AA3E0" text-anchor="middle">TG</text>
+<text x="2592.0" y="232" font-size="16" fill="#EFECE8" text-anchor="middle">Send PDF to</text>
+<text x="2592.0" y="251" font-size="16" fill="#EFECE8" text-anchor="middle">Supervisor</text>
+<rect x="2768.0" y="112" width="96" height="96" rx="14" fill="#33302D" stroke="#4A8BDF" stroke-width="3"/>
+<rect x="2768.0" y="112" width="96" height="8" rx="4" fill="#4A8BDF"/>
+<text x="2816.0" y="168.0" font-size="20" font-weight="700" fill="#4A8BDF" text-anchor="middle">DB</text>
+<text x="2816.0" y="232" font-size="16" fill="#EFECE8" text-anchor="middle">Save Lesson Plan</text>
+<rect x="2992.0" y="112" width="96" height="96" rx="14" fill="#33302D" stroke="#4A8BDF" stroke-width="3"/>
+<rect x="2992.0" y="112" width="96" height="8" rx="4" fill="#4A8BDF"/>
+<text x="3040.0" y="168.0" font-size="20" font-weight="700" fill="#4A8BDF" text-anchor="middle">DB</text>
+<text x="3040.0" y="232" font-size="16" fill="#EFECE8" text-anchor="middle">Clear Curriculum</text>
+<text x="3040.0" y="251" font-size="16" fill="#EFECE8" text-anchor="middle">Memory</text>
+<rect x="3216.0" y="112" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="3216.0" y="112" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="3264.0" y="168.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="3264.0" y="232" font-size="16" fill="#EFECE8" text-anchor="middle">Return Final</text>
+<rect x="1872.0" y="336" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="1872.0" y="336" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="1920.0" y="392.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="1920.0" y="456" font-size="16" fill="#EFECE8" text-anchor="middle">Return Discussion</text>
+</svg>

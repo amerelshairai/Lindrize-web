@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-140 -200 4712 1456" width="4712" height="1456" font-family="Inter, IBM Plex Sans, Arial, sans-serif">
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#3A3733"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7A746E"/></marker></defs>
+<rect x="-140" y="-200" width="4712" height="1456" fill="#2A2826"/><rect x="-140" y="-200" width="4712" height="1456" fill="url(#dots)"/>
+<text x="-100" y="-144" font-size="30" font-weight="600" fill="#F4F6F5">Lindrize Growth Engine · WF7 AI sales advisor on Telegram</text>
+<text x="-100" y="-112" font-size="17" fill="#ABA59F">Built in n8n · 39 steps · drawn from the live workflow, with credentials and customer data removed</text>
+<path d="M96 528.0 C160.0 528.0 160.0 528.0 224 528.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M320 528.0 C384.0 528.0 384.0 528.0 448 528.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M544 493.7142857142857 C608.0 493.7142857142857 608.0 48.0 672 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M544 507.42857142857144 C608.0 507.42857142857144 608.0 240.0 672 240.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M544 521.1428571428571 C608.0 521.1428571428571 608.0 432.0 672 432.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M544 534.8571428571429 C608.0 534.8571428571429 608.0 624.0 672 624.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M544 548.5714285714286 C608.0 548.5714285714286 608.0 868.0 672 868.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M544 562.2857142857142 C608.0 562.2857142857142 608.0 1028.0 672 1028.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M768 48.0 C832.0 48.0 832.0 48.0 896 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M992 48.0 C1056.0 48.0 1056.0 48.0 1120 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1216 48.0 C1280.0 48.0 1280.0 48.0 1344 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M768 240.0 C832.0 240.0 832.0 240.0 896 240.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M992 240.0 C1056.0 240.0 1056.0 240.0 1120 240.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1216 224.0 C1280.0 224.0 1280.0 198.0 1344 198.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1216 256.0 C1392.0 256.0 1392.0 240.0 1568 240.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1440 198.0 C1504.0 198.0 1504.0 240.0 1568 240.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M768 432.0 C832.0 432.0 832.0 432.0 896 432.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M992 416.0 C1056.0 416.0 1056.0 388.0 1120 388.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M992 448.0 C1168.0 448.0 1168.0 432.0 1344 432.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1216 388.0 C1280.0 388.0 1280.0 432.0 1344 432.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M768 624.0 C832.0 624.0 832.0 624.0 896 624.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M992 624.0 C1056.0 624.0 1056.0 624.0 1120 624.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1216 624.0 C1280.0 624.0 1280.0 624.0 1344 624.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1440 624.0 C1504.0 624.0 1504.0 624.0 1568 624.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1664 624.0 C1728.0 624.0 1728.0 624.0 1792 624.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1888 624.0 C1952.0 624.0 1952.0 624.0 2016 624.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2112 624.0 C2176.0 624.0 2176.0 624.0 2240 624.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2336 624.0 C2400.0 624.0 2400.0 624.0 2464 624.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2560 624.0 C2624.0 624.0 2624.0 624.0 2688 624.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2784 624.0 C2848.0 624.0 2848.0 624.0 2912 624.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3008 608.0 C3072.0 608.0 3072.0 548.0 3136 548.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3008 640.0 C3224.0 640.0 3224.0 624.0 3440 624.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3112.0 740 C3112.0 680 3184.0 656 3184.0 596" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M3232.0 740 C3232.0 680 3184.0 656 3184.0 596" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M3352.0 740 C3352.0 680 3184.0 656 3184.0 596" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M3232 548.0 C3336.0 548.0 3336.0 624.0 3440 624.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3536 624.0 C3600.0 624.0 3600.0 624.0 3664 624.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3760 624.0 C3824.0 624.0 3824.0 624.0 3888 624.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3984 624.0 C4048.0 624.0 4048.0 624.0 4112 624.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M4208 624.0 C4272.0 624.0 4272.0 624.0 4336 624.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M768 868.0 C832.0 868.0 832.0 868.0 896 868.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<rect x="0.0" y="480" width="96" height="96" rx="14" fill="#33302D" stroke="#F4A340" stroke-width="3"/>
+<rect x="0.0" y="480" width="96" height="8" rx="4" fill="#F4A340"/>
+<text x="48.0" y="536.0" font-size="15" font-weight="700" fill="#F4A340" text-anchor="middle">TRIGGER</text>
+<text x="48.0" y="600" font-size="16" fill="#EFECE8" text-anchor="middle">Advisor Inbound</text>
+<rect x="224.0" y="480" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="224.0" y="480" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="272.0" y="536.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="272.0" y="600" font-size="16" fill="#EFECE8" text-anchor="middle">Classify Input</text>
+<rect x="448.0" y="480" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="448.0" y="480" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="496.0" y="536.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="496.0" y="600" font-size="16" fill="#EFECE8" text-anchor="middle">Route Input</text>
+<rect x="672.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#34A853" stroke-width="3"/>
+<rect x="672.0" y="0" width="96" height="8" rx="4" fill="#34A853"/>
+<text x="720.0" y="56.0" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">SHEET</text>
+<text x="720.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Read Leads For</text>
+<text x="720.0" y="139" font-size="16" fill="#EFECE8" text-anchor="middle">Talk</text>
+<rect x="896.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="896.0" y="0" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="944.0" y="56.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="944.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Resolve Lead</text>
+<rect x="1120.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#4A8BDF" stroke-width="3"/>
+<rect x="1120.0" y="0" width="96" height="8" rx="4" fill="#4A8BDF"/>
+<text x="1168.0" y="56.0" font-size="20" font-weight="700" fill="#4A8BDF" text-anchor="middle">DB</text>
+<text x="1168.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Set Session</text>
+<rect x="1344.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#2AA3E0" stroke-width="3"/>
+<rect x="1344.0" y="0" width="96" height="8" rx="4" fill="#2AA3E0"/>
+<text x="1392.0" y="56.0" font-size="20" font-weight="700" fill="#2AA3E0" text-anchor="middle">TG</text>
+<text x="1392.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Say Loaded</text>
+<rect x="672.0" y="192" width="96" height="96" rx="14" fill="#33302D" stroke="#9B7BFF" stroke-width="3"/>
+<rect x="672.0" y="192" width="96" height="8" rx="4" fill="#9B7BFF"/>
+<text x="720.0" y="248.0" font-size="20" font-weight="700" fill="#9B7BFF" text-anchor="middle">AI</text>
+<text x="720.0" y="312" font-size="16" fill="#EFECE8" text-anchor="middle">Transcribe</text>
+<text x="720.0" y="331" font-size="16" fill="#EFECE8" text-anchor="middle">Screenshot</text>
+<rect x="896.0" y="192" width="96" height="96" rx="14" fill="#33302D" stroke="#4A8BDF" stroke-width="3"/>
+<rect x="896.0" y="192" width="96" height="8" rx="4" fill="#4A8BDF"/>
+<text x="944.0" y="248.0" font-size="20" font-weight="700" fill="#4A8BDF" text-anchor="middle">DB</text>
+<text x="944.0" y="312" font-size="16" fill="#EFECE8" text-anchor="middle">Load Session For</text>
+<text x="944.0" y="331" font-size="16" fill="#EFECE8" text-anchor="middle">Buffer</text>
+<rect x="1120.0" y="192" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="1120.0" y="192" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="1168.0" y="248.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="1168.0" y="312" font-size="16" fill="#EFECE8" text-anchor="middle">Has Lead For</text>
+<text x="1168.0" y="331" font-size="16" fill="#EFECE8" text-anchor="middle">Screenshot</text>
+<rect x="1344.0" y="150" width="96" height="96" rx="14" fill="#33302D" stroke="#4A8BDF" stroke-width="3"/>
+<rect x="1344.0" y="150" width="96" height="8" rx="4" fill="#4A8BDF"/>
+<text x="1392.0" y="206.0" font-size="20" font-weight="700" fill="#4A8BDF" text-anchor="middle">DB</text>
+<text x="1392.0" y="270" font-size="16" fill="#EFECE8" text-anchor="middle">Store Screenshot</text>
+<rect x="1568.0" y="192" width="96" height="96" rx="14" fill="#33302D" stroke="#2AA3E0" stroke-width="3"/>
+<rect x="1568.0" y="192" width="96" height="8" rx="4" fill="#2AA3E0"/>
+<text x="1616.0" y="248.0" font-size="20" font-weight="700" fill="#2AA3E0" text-anchor="middle">TG</text>
+<text x="1616.0" y="312" font-size="16" fill="#EFECE8" text-anchor="middle">Ack Screenshot</text>
+<rect x="672.0" y="384" width="96" height="96" rx="14" fill="#33302D" stroke="#4A8BDF" stroke-width="3"/>
+<rect x="672.0" y="384" width="96" height="8" rx="4" fill="#4A8BDF"/>
+<text x="720.0" y="440.0" font-size="20" font-weight="700" fill="#4A8BDF" text-anchor="middle">DB</text>
+<text x="720.0" y="504" font-size="16" fill="#EFECE8" text-anchor="middle">Load Session For</text>
+<text x="720.0" y="523" font-size="16" fill="#EFECE8" text-anchor="middle">Note</text>
+<rect x="896.0" y="384" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="896.0" y="384" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="944.0" y="440.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="944.0" y="504" font-size="16" fill="#EFECE8" text-anchor="middle">Has Lead For Note</text>
+<rect x="1120.0" y="340" width="96" height="96" rx="14" fill="#33302D" stroke="#4A8BDF" stroke-width="3"/>
+<rect x="1120.0" y="340" width="96" height="8" rx="4" fill="#4A8BDF"/>
+<text x="1168.0" y="396.0" font-size="20" font-weight="700" fill="#4A8BDF" text-anchor="middle">DB</text>
+<text x="1168.0" y="460" font-size="16" fill="#EFECE8" text-anchor="middle">Store Note</text>
+<rect x="1344.0" y="384" width="96" height="96" rx="14" fill="#33302D" stroke="#2AA3E0" stroke-width="3"/>
+<rect x="1344.0" y="384" width="96" height="8" rx="4" fill="#2AA3E0"/>
+<text x="1392.0" y="440.0" font-size="20" font-weight="700" fill="#2AA3E0" text-anchor="middle">TG</text>
+<text x="1392.0" y="504" font-size="16" fill="#EFECE8" text-anchor="middle">Ack Note</text>
+<rect x="672.0" y="576" width="96" height="96" rx="14" fill="#33302D" stroke="#4A8BDF" stroke-width="3"/>
+<rect x="672.0" y="576" width="96" height="8" rx="4" fill="#4A8BDF"/>
+<text x="720.0" y="632.0" font-size="20" font-weight="700" fill="#4A8BDF" text-anchor="middle">DB</text>
+<text x="720.0" y="696" font-size="16" fill="#EFECE8" text-anchor="middle">Load Session</text>
+<rect x="896.0" y="576" width="96" height="96" rx="14" fill="#33302D" stroke="#4A8BDF" stroke-width="3"/>
+<rect x="896.0" y="576" width="96" height="8" rx="4" fill="#4A8BDF"/>
+<text x="944.0" y="632.0" font-size="20" font-weight="700" fill="#4A8BDF" text-anchor="middle">DB</text>
+<text x="944.0" y="696" font-size="16" fill="#EFECE8" text-anchor="middle">Load Pending</text>
+<text x="944.0" y="715" font-size="16" fill="#EFECE8" text-anchor="middle">Inbox</text>
+<rect x="1120.0" y="576" width="96" height="96" rx="14" fill="#33302D" stroke="#34A853" stroke-width="3"/>
+<rect x="1120.0" y="576" width="96" height="8" rx="4" fill="#34A853"/>
+<text x="1168.0" y="632.0" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">SHEET</text>
+<text x="1168.0" y="696" font-size="16" fill="#EFECE8" text-anchor="middle">Read 02 Qualified</text>
+<text x="1168.0" y="715" font-size="16" fill="#EFECE8" text-anchor="middle">Leads</text>
+<rect x="1344.0" y="576" width="96" height="96" rx="14" fill="#33302D" stroke="#34A853" stroke-width="3"/>
+<rect x="1344.0" y="576" width="96" height="8" rx="4" fill="#34A853"/>
+<text x="1392.0" y="632.0" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">SHEET</text>
+<text x="1392.0" y="696" font-size="16" fill="#EFECE8" text-anchor="middle">Read 06 Owner</text>
+<text x="1392.0" y="715" font-size="16" fill="#EFECE8" text-anchor="middle">Handoff</text>
+<rect x="1568.0" y="576" width="96" height="96" rx="14" fill="#33302D" stroke="#4A8BDF" stroke-width="3"/>
+<rect x="1568.0" y="576" width="96" height="8" rx="4" fill="#4A8BDF"/>
+<text x="1616.0" y="632.0" font-size="20" font-weight="700" fill="#4A8BDF" text-anchor="middle">DB</text>
+<text x="1616.0" y="696" font-size="16" fill="#EFECE8" text-anchor="middle">Load Play</text>
+<rect x="1792.0" y="576" width="96" height="96" rx="14" fill="#33302D" stroke="#34A853" stroke-width="3"/>
+<rect x="1792.0" y="576" width="96" height="8" rx="4" fill="#34A853"/>
+<text x="1840.0" y="632.0" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">SHEET</text>
+<text x="1840.0" y="696" font-size="16" fill="#EFECE8" text-anchor="middle">Read 08 Control</text>
+<rect x="2016.0" y="576" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="2016.0" y="576" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="2064.0" y="632.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="2064.0" y="696" font-size="16" fill="#EFECE8" text-anchor="middle">Pick Offer Link</text>
+<rect x="2240.0" y="576" width="96" height="96" rx="14" fill="#33302D" stroke="#E0B33A" stroke-width="3"/>
+<rect x="2240.0" y="576" width="96" height="8" rx="4" fill="#E0B33A"/>
+<text x="2288.0" y="632.0" font-size="20" font-weight="700" fill="#E0B33A" text-anchor="middle">G</text>
+<text x="2288.0" y="696" font-size="16" fill="#EFECE8" text-anchor="middle">Fetch Offer</text>
+<text x="2288.0" y="715" font-size="16" fill="#EFECE8" text-anchor="middle">Document</text>
+<rect x="2464.0" y="576" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="2464.0" y="576" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="2512.0" y="632.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="2512.0" y="696" font-size="16" fill="#EFECE8" text-anchor="middle">Read Offer Text</text>
+<rect x="2688.0" y="576" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="2688.0" y="576" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="2736.0" y="632.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="2736.0" y="696" font-size="16" fill="#EFECE8" text-anchor="middle">Build Advisor</text>
+<text x="2736.0" y="715" font-size="16" fill="#EFECE8" text-anchor="middle">Context</text>
+<rect x="2912.0" y="576" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="2912.0" y="576" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="2960.0" y="632.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="2960.0" y="696" font-size="16" fill="#EFECE8" text-anchor="middle">Ready To Advise?</text>
+<rect x="3092.8" y="500" width="182.39999999999998" height="96" rx="14" fill="#33302D" stroke="#9B7BFF" stroke-width="3"/>
+<rect x="3092.8" y="500" width="182.39999999999998" height="8" rx="4" fill="#9B7BFF"/>
+<text x="3184.0" y="556.0" font-size="15" font-weight="700" fill="#9B7BFF" text-anchor="middle">AI AGENT</text>
+<text x="3184.0" y="620" font-size="16" fill="#EFECE8" text-anchor="middle">AI Sales Advisor</text>
+<circle cx="3112.0" cy="772.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="3112.0" y="777.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">MODEL</text>
+<text x="3112.0" y="826" font-size="15" fill="#DAD5CF" text-anchor="middle">Advisor Model</text>
+<circle cx="3232.0" cy="772.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="3232.0" y="777.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">MEMORY</text>
+<text x="3232.0" y="826" font-size="15" fill="#DAD5CF" text-anchor="middle">Lead Memory</text>
+<circle cx="3352.0" cy="772.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="3352.0" y="777.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">SCHEMA</text>
+<text x="3352.0" y="826" font-size="15" fill="#DAD5CF" text-anchor="middle">Advice Schema</text>
+<rect x="3440.0" y="576" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="3440.0" y="576" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="3488.0" y="632.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="3488.0" y="696" font-size="16" fill="#EFECE8" text-anchor="middle">Format Advice</text>
+<rect x="3664.0" y="576" width="96" height="96" rx="14" fill="#33302D" stroke="#2AA3E0" stroke-width="3"/>
+<rect x="3664.0" y="576" width="96" height="8" rx="4" fill="#2AA3E0"/>
+<text x="3712.0" y="632.0" font-size="20" font-weight="700" fill="#2AA3E0" text-anchor="middle">TG</text>
+<text x="3712.0" y="696" font-size="16" fill="#EFECE8" text-anchor="middle">Send Advice</text>
+<rect x="3888.0" y="576" width="96" height="96" rx="14" fill="#33302D" stroke="#4A8BDF" stroke-width="3"/>
+<rect x="3888.0" y="576" width="96" height="8" rx="4" fill="#4A8BDF"/>
+<text x="3936.0" y="632.0" font-size="20" font-weight="700" fill="#4A8BDF" text-anchor="middle">DB</text>
+<text x="3936.0" y="696" font-size="16" fill="#EFECE8" text-anchor="middle">Consume Inbox</text>
+<rect x="4112.0" y="576" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="4112.0" y="576" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="4160.0" y="632.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="4160.0" y="696" font-size="16" fill="#EFECE8" text-anchor="middle">Has Lead For Play</text>
+<rect x="4336.0" y="576" width="96" height="96" rx="14" fill="#33302D" stroke="#4A8BDF" stroke-width="3"/>
+<rect x="4336.0" y="576" width="96" height="8" rx="4" fill="#4A8BDF"/>
+<text x="4384.0" y="632.0" font-size="20" font-weight="700" fill="#4A8BDF" text-anchor="middle">DB</text>
+<text x="4384.0" y="696" font-size="16" fill="#EFECE8" text-anchor="middle">Save Play</text>
+<rect x="672.0" y="820" width="96" height="96" rx="14" fill="#33302D" stroke="#4A8BDF" stroke-width="3"/>
+<rect x="672.0" y="820" width="96" height="8" rx="4" fill="#4A8BDF"/>
+<text x="720.0" y="876.0" font-size="20" font-weight="700" fill="#4A8BDF" text-anchor="middle">DB</text>
+<text x="720.0" y="940" font-size="16" fill="#EFECE8" text-anchor="middle">Forget Lead</text>
+<rect x="896.0" y="820" width="96" height="96" rx="14" fill="#33302D" stroke="#2AA3E0" stroke-width="3"/>
+<rect x="896.0" y="820" width="96" height="8" rx="4" fill="#2AA3E0"/>
+<text x="944.0" y="876.0" font-size="20" font-weight="700" fill="#2AA3E0" text-anchor="middle">TG</text>
+<text x="944.0" y="940" font-size="16" fill="#EFECE8" text-anchor="middle">Say Forgotten</text>
+<rect x="672.0" y="980" width="96" height="96" rx="14" fill="#33302D" stroke="#2AA3E0" stroke-width="3"/>
+<rect x="672.0" y="980" width="96" height="8" rx="4" fill="#2AA3E0"/>
+<text x="720.0" y="1036.0" font-size="20" font-weight="700" fill="#2AA3E0" text-anchor="middle">TG</text>
+<text x="720.0" y="1100" font-size="16" fill="#EFECE8" text-anchor="middle">Say Help</text>
+</svg>

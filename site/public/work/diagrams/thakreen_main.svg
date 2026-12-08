@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-140 -200 4360 1884" width="4360" height="1884" font-family="Inter, IBM Plex Sans, Arial, sans-serif">
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#3A3733"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7A746E"/></marker></defs>
+<rect x="-140" y="-200" width="4360" height="1884" fill="#2A2826"/><rect x="-140" y="-200" width="4360" height="1884" fill="url(#dots)"/>
+<text x="-100" y="-144" font-size="30" font-weight="600" fill="#F4F6F5">Al-Thakreen Assistant · Main orchestrator</text>
+<text x="-100" y="-112" font-size="17" fill="#ABA59F">Built in n8n · 33 steps · drawn from the live workflow, with credentials and customer data removed</text>
+<path d="M96 720.0 C160.0 720.0 160.0 720.0 224 720.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M320 720.0 C384.0 720.0 384.0 720.0 448 720.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M544 704.0 C608.0 704.0 608.0 624.0 672 624.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M544 736.0 C608.0 736.0 608.0 816.0 672 816.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M768 608.0 C888 608.0 552 960.0 672 960.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M768 640.0 C1056.0 640.0 1056.0 624.0 1344 624.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M768 960.0 C828 960.0 820 960.0 880 960.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M976 944.0 C1036 944.0 1028 1104.0 1088 1104.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M976 976.0 C1036 976.0 1028 928.0 1088 928.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1184 928.0 C1304 928.0 776 560.0 896 560.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M992 560.0 C1056.0 560.0 1056.0 512.0 1120 512.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1216 512.0 C1280.0 512.0 1280.0 624.0 1344 624.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1440 624.0 C1504.0 624.0 1504.0 624.0 1568 624.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1664 624.0 C1728.0 624.0 1728.0 624.0 1792 624.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1888 624.0 C1952.0 624.0 1952.0 624.0 2016 624.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2112 608.0 C2208.0 608.0 2208.0 496.0 2304 496.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2112 640.0 C2408.0 640.0 2408.0 624.0 2704 624.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2400 496.0 C2552.0 496.0 2552.0 624.0 2704 624.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2800 624.0 C2864.0 624.0 2864.0 624.0 2928 624.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3024 585.6 C3120.0 585.6 3120.0 48.0 3216 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3024 595.2 C3120.0 595.2 3120.0 224.0 3216 224.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3024 604.8 C3120.0 604.8 3120.0 400.0 3216 400.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3024 614.4 C3120.0 614.4 3120.0 576.0 3216 576.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3024 624.0 C3120.0 624.0 3120.0 752.0 3216 752.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3024 633.6 C3120.0 633.6 3120.0 928.0 3216 928.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3024 643.2 C3120.0 643.2 3120.0 1104.0 3216 1104.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3024 652.8 C3120.0 652.8 3120.0 1280.0 3216 1280.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3024 662.4 C3120.0 662.4 3120.0 1456.0 3216 1456.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3312 48.0 C3424.0 48.0 3424.0 720.0 3536 720.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3312 224.0 C3424.0 224.0 3424.0 720.0 3536 720.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3312 400.0 C3424.0 400.0 3424.0 720.0 3536 720.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3312 576.0 C3424.0 576.0 3424.0 720.0 3536 720.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3312 752.0 C3424.0 752.0 3424.0 720.0 3536 720.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3312 928.0 C3424.0 928.0 3424.0 720.0 3536 720.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3312 1104.0 C3424.0 1104.0 3424.0 720.0 3536 720.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3312 1280.0 C3424.0 1280.0 3424.0 720.0 3536 720.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3312 1456.0 C3424.0 1456.0 3424.0 720.0 3536 720.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3632 720.0 C3696.0 720.0 3696.0 720.0 3760 720.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3856 720.0 C3920.0 720.0 3920.0 720.0 3984 720.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2272.0 688 C2272.0 628 2352.0 604 2352.0 544" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M2400.0 688 C2400.0 628 2352.0 604 2352.0 544" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M2528.0 688 C2528.0 628 2352.0 604 2352.0 544" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<rect x="0.0" y="672" width="96" height="96" rx="14" fill="#33302D" stroke="#F4A340" stroke-width="3"/>
+<rect x="0.0" y="672" width="96" height="8" rx="4" fill="#F4A340"/>
+<text x="48.0" y="728.0" font-size="15" font-weight="700" fill="#F4A340" text-anchor="middle">TRIGGER</text>
+<text x="48.0" y="792" font-size="16" fill="#EFECE8" text-anchor="middle">Telegram Trigger</text>
+<rect x="224.0" y="672" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="224.0" y="672" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="272.0" y="728.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">SET</text>
+<text x="272.0" y="792" font-size="16" fill="#EFECE8" text-anchor="middle">Config</text>
+<rect x="448.0" y="672" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="448.0" y="672" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="496.0" y="728.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="496.0" y="792" font-size="16" fill="#EFECE8" text-anchor="middle">Is Supervisor?</text>
+<rect x="672.0" y="576" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="672.0" y="576" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="720.0" y="632.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="720.0" y="696" font-size="16" fill="#EFECE8" text-anchor="middle">Is Voice Message?</text>
+<rect x="672.0" y="768" width="96" height="96" rx="14" fill="#33302D" stroke="#2AA3E0" stroke-width="3"/>
+<rect x="672.0" y="768" width="96" height="8" rx="4" fill="#2AA3E0"/>
+<text x="720.0" y="824.0" font-size="20" font-weight="700" fill="#2AA3E0" text-anchor="middle">TG</text>
+<text x="720.0" y="888" font-size="16" fill="#EFECE8" text-anchor="middle">Reply</text>
+<text x="720.0" y="907" font-size="16" fill="#EFECE8" text-anchor="middle">Unauthorized</text>
+<rect x="672.0" y="912" width="96" height="96" rx="14" fill="#33302D" stroke="#4A8BDF" stroke-width="3"/>
+<rect x="672.0" y="912" width="96" height="8" rx="4" fill="#4A8BDF"/>
+<text x="720.0" y="968.0" font-size="20" font-weight="700" fill="#4A8BDF" text-anchor="middle">DB</text>
+<text x="720.0" y="1032" font-size="16" fill="#EFECE8" text-anchor="middle">Voice Dedupe</text>
+<text x="720.0" y="1051" font-size="16" fill="#EFECE8" text-anchor="middle">Guard</text>
+<rect x="880.0" y="912" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="880.0" y="912" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="928.0" y="968.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="928.0" y="1032" font-size="16" fill="#EFECE8" text-anchor="middle">Duplicate Voice?</text>
+<rect x="1088.0" y="1056" width="96" height="96" rx="14" fill="#33302D" stroke="#2AA3E0" stroke-width="3"/>
+<rect x="1088.0" y="1056" width="96" height="8" rx="4" fill="#2AA3E0"/>
+<text x="1136.0" y="1112.0" font-size="20" font-weight="700" fill="#2AA3E0" text-anchor="middle">TG</text>
+<text x="1136.0" y="1176" font-size="16" fill="#EFECE8" text-anchor="middle">Reply Duplicate</text>
+<text x="1136.0" y="1195" font-size="16" fill="#EFECE8" text-anchor="middle">Voice</text>
+<rect x="1088.0" y="880" width="96" height="96" rx="14" fill="#33302D" stroke="#2AA3E0" stroke-width="3"/>
+<rect x="1088.0" y="880" width="96" height="8" rx="4" fill="#2AA3E0"/>
+<text x="1136.0" y="936.0" font-size="20" font-weight="700" fill="#2AA3E0" text-anchor="middle">TG</text>
+<text x="1136.0" y="1000" font-size="16" fill="#EFECE8" text-anchor="middle">Ack Voice</text>
+<text x="1136.0" y="1019" font-size="16" fill="#EFECE8" text-anchor="middle">Received</text>
+<rect x="896.0" y="512" width="96" height="96" rx="14" fill="#33302D" stroke="#2AA3E0" stroke-width="3"/>
+<rect x="896.0" y="512" width="96" height="8" rx="4" fill="#2AA3E0"/>
+<text x="944.0" y="568.0" font-size="20" font-weight="700" fill="#2AA3E0" text-anchor="middle">TG</text>
+<text x="944.0" y="632" font-size="16" fill="#EFECE8" text-anchor="middle">Download Voice</text>
+<text x="944.0" y="651" font-size="16" fill="#EFECE8" text-anchor="middle">File</text>
+<rect x="1120.0" y="464" width="96" height="96" rx="14" fill="#33302D" stroke="#E26D5C" stroke-width="3"/>
+<rect x="1120.0" y="464" width="96" height="8" rx="4" fill="#E26D5C"/>
+<text x="1168.0" y="520.0" font-size="20" font-weight="700" fill="#E26D5C" text-anchor="middle">API</text>
+<text x="1168.0" y="584" font-size="16" fill="#EFECE8" text-anchor="middle">Transcribe Voice</text>
+<text x="1168.0" y="603" font-size="16" fill="#EFECE8" text-anchor="middle">(Whisper)</text>
+<rect x="1344.0" y="576" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="1344.0" y="576" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="1392.0" y="632.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="1392.0" y="696" font-size="16" fill="#EFECE8" text-anchor="middle">Normalize Message</text>
+<rect x="1568.0" y="576" width="96" height="96" rx="14" fill="#33302D" stroke="#4A8BDF" stroke-width="3"/>
+<rect x="1568.0" y="576" width="96" height="8" rx="4" fill="#4A8BDF"/>
+<text x="1616.0" y="632.0" font-size="20" font-weight="700" fill="#4A8BDF" text-anchor="middle">DB</text>
+<text x="1616.0" y="696" font-size="16" fill="#EFECE8" text-anchor="middle">Load Session</text>
+<rect x="1792.0" y="576" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="1792.0" y="576" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="1840.0" y="632.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="1840.0" y="696" font-size="16" fill="#EFECE8" text-anchor="middle">Build Envelope</text>
+<rect x="2016.0" y="576" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="2016.0" y="576" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="2064.0" y="632.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="2064.0" y="696" font-size="16" fill="#EFECE8" text-anchor="middle">Needs Router</text>
+<text x="2064.0" y="715" font-size="16" fill="#EFECE8" text-anchor="middle">Agent?</text>
+<rect x="2260.8" y="448" width="182.39999999999998" height="96" rx="14" fill="#33302D" stroke="#9B7BFF" stroke-width="3"/>
+<rect x="2260.8" y="448" width="182.39999999999998" height="8" rx="4" fill="#9B7BFF"/>
+<text x="2352.0" y="504.0" font-size="15" font-weight="700" fill="#9B7BFF" text-anchor="middle">AI AGENT</text>
+<text x="2352.0" y="568" font-size="16" fill="#EFECE8" text-anchor="middle">Main AI Agent</text>
+<text x="2352.0" y="587" font-size="16" fill="#EFECE8" text-anchor="middle">(Router)</text>
+<circle cx="2272.0" cy="720.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="2272.0" y="725.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">MODEL</text>
+<text x="2272.0" y="774" font-size="15" fill="#DAD5CF" text-anchor="middle">Chat Model</text>
+<circle cx="2400.0" cy="720.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="2400.0" y="725.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">MEMORY</text>
+<text x="2400.0" y="774" font-size="15" fill="#DAD5CF" text-anchor="middle">Router Memory</text>
+<circle cx="2528.0" cy="720.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="2528.0" y="725.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">SCHEMA</text>
+<text x="2528.0" y="774" font-size="15" fill="#DAD5CF" text-anchor="middle">Routing</text>
+<text x="2528.0" y="792" font-size="15" fill="#DAD5CF" text-anchor="middle">Schema</text>
+<rect x="2704.0" y="576" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="2704.0" y="576" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="2752.0" y="632.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="2752.0" y="696" font-size="16" fill="#EFECE8" text-anchor="middle">Resolve Route</text>
+<rect x="2928.0" y="576" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="2928.0" y="576" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="2976.0" y="632.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="2976.0" y="696" font-size="16" fill="#EFECE8" text-anchor="middle">Route to Task</text>
+<rect x="3216.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#0FB8D2" stroke-width="3"/>
+<rect x="3216.0" y="0" width="96" height="8" rx="4" fill="#0FB8D2"/>
+<text x="3264.0" y="56.0" font-size="20" font-weight="700" fill="#0FB8D2" text-anchor="middle">SUB</text>
+<text x="3264.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Task 1 — Parent</text>
+<text x="3264.0" y="139" font-size="16" fill="#EFECE8" text-anchor="middle">Communication</text>
+<rect x="3216.0" y="176" width="96" height="96" rx="14" fill="#33302D" stroke="#0FB8D2" stroke-width="3"/>
+<rect x="3216.0" y="176" width="96" height="8" rx="4" fill="#0FB8D2"/>
+<text x="3264.0" y="232.0" font-size="20" font-weight="700" fill="#0FB8D2" text-anchor="middle">SUB</text>
+<text x="3264.0" y="296" font-size="16" fill="#EFECE8" text-anchor="middle">Task 2 —</text>
+<text x="3264.0" y="315" font-size="16" fill="#EFECE8" text-anchor="middle">Curriculum…</text>
+<rect x="3216.0" y="352" width="96" height="96" rx="14" fill="#33302D" stroke="#0FB8D2" stroke-width="3"/>
+<rect x="3216.0" y="352" width="96" height="8" rx="4" fill="#0FB8D2"/>
+<text x="3264.0" y="408.0" font-size="20" font-weight="700" fill="#0FB8D2" text-anchor="middle">SUB</text>
+<text x="3264.0" y="472" font-size="16" fill="#EFECE8" text-anchor="middle">Task 3 — Daily</text>
+<text x="3264.0" y="491" font-size="16" fill="#EFECE8" text-anchor="middle">Supervisor…</text>
+<rect x="3216.0" y="528" width="96" height="96" rx="14" fill="#33302D" stroke="#0FB8D2" stroke-width="3"/>
+<rect x="3216.0" y="528" width="96" height="8" rx="4" fill="#0FB8D2"/>
+<text x="3264.0" y="584.0" font-size="20" font-weight="700" fill="#0FB8D2" text-anchor="middle">SUB</text>
+<text x="3264.0" y="648" font-size="16" fill="#EFECE8" text-anchor="middle">Task 4 — Weekly</text>
+<text x="3264.0" y="667" font-size="16" fill="#EFECE8" text-anchor="middle">Report</text>
+<rect x="3216.0" y="704" width="96" height="96" rx="14" fill="#33302D" stroke="#0FB8D2" stroke-width="3"/>
+<rect x="3216.0" y="704" width="96" height="8" rx="4" fill="#0FB8D2"/>
+<text x="3264.0" y="760.0" font-size="20" font-weight="700" fill="#0FB8D2" text-anchor="middle">SUB</text>
+<text x="3264.0" y="824" font-size="16" fill="#EFECE8" text-anchor="middle">Task 5 — Student</text>
+<text x="3264.0" y="843" font-size="16" fill="#EFECE8" text-anchor="middle">Follow-up</text>
+<rect x="3216.0" y="880" width="96" height="96" rx="14" fill="#33302D" stroke="#0FB8D2" stroke-width="3"/>
+<rect x="3216.0" y="880" width="96" height="8" rx="4" fill="#0FB8D2"/>
+<text x="3264.0" y="936.0" font-size="20" font-weight="700" fill="#0FB8D2" text-anchor="middle">SUB</text>
+<text x="3264.0" y="1000" font-size="16" fill="#EFECE8" text-anchor="middle">Task 6 — Weekly</text>
+<text x="3264.0" y="1019" font-size="16" fill="#EFECE8" text-anchor="middle">Student Review</text>
+<rect x="3216.0" y="1056" width="96" height="96" rx="14" fill="#33302D" stroke="#0FB8D2" stroke-width="3"/>
+<rect x="3216.0" y="1056" width="96" height="8" rx="4" fill="#0FB8D2"/>
+<text x="3264.0" y="1112.0" font-size="20" font-weight="700" fill="#0FB8D2" text-anchor="middle">SUB</text>
+<text x="3264.0" y="1176" font-size="16" fill="#EFECE8" text-anchor="middle">Task 7 —</text>
+<text x="3264.0" y="1195" font-size="16" fill="#EFECE8" text-anchor="middle">Incentive System</text>
+<rect x="3216.0" y="1232" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="3216.0" y="1232" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="3264.0" y="1288.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="3264.0" y="1352" font-size="16" fill="#EFECE8" text-anchor="middle">Cancel Active</text>
+<text x="3264.0" y="1371" font-size="16" fill="#EFECE8" text-anchor="middle">Task</text>
+<rect x="3216.0" y="1408" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="3216.0" y="1408" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="3264.0" y="1464.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="3264.0" y="1528" font-size="16" fill="#EFECE8" text-anchor="middle">Direct Chat Reply</text>
+<rect x="3536.0" y="672" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="3536.0" y="672" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="3584.0" y="728.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="3584.0" y="792" font-size="16" fill="#EFECE8" text-anchor="middle">Split Replies</text>
+<rect x="3760.0" y="672" width="96" height="96" rx="14" fill="#33302D" stroke="#2AA3E0" stroke-width="3"/>
+<rect x="3760.0" y="672" width="96" height="8" rx="4" fill="#2AA3E0"/>
+<text x="3808.0" y="728.0" font-size="20" font-weight="700" fill="#2AA3E0" text-anchor="middle">TG</text>
+<text x="3808.0" y="792" font-size="16" fill="#EFECE8" text-anchor="middle">Send Reply to</text>
+<text x="3808.0" y="811" font-size="16" fill="#EFECE8" text-anchor="middle">Supervisor</text>
+<rect x="3984.0" y="672" width="96" height="96" rx="14" fill="#33302D" stroke="#4A8BDF" stroke-width="3"/>
+<rect x="3984.0" y="672" width="96" height="8" rx="4" fill="#4A8BDF"/>
+<text x="4032.0" y="728.0" font-size="20" font-weight="700" fill="#4A8BDF" text-anchor="middle">DB</text>
+<text x="4032.0" y="792" font-size="16" fill="#EFECE8" text-anchor="middle">Save Session</text>
+<text x="4032.0" y="811" font-size="16" fill="#EFECE8" text-anchor="middle">State</text>
+</svg>

@@ -1,0 +1,170 @@
+---
+/**
+ * The four "Systems we've built" squares (case-study brief, section 1).
+ * Each square is one link to its system page. The demo square also has a separate Instagram link
+ * outside the main link, so links never nest.
+ * Marked data-allow-terms: these cards preview the /work/ pages, where technical words such as
+ * "workflows" are allowed (owner's decision 2A, 8 December 2026).
+ */
+import { ui, tr, localPath, type Lang } from '@/lib/i18n';
+import { getWork, workPath } from '@/lib/work';
+
+interface Props {
+  lang: Lang;
+  /** Heading level of each card title. */
+  level?: 'h2' | 'h3';
+}
+const { lang, level = 'h3' } = Astro.props;
+const Title = level;
+const systems = getWork(lang);
+const count = (n: number) => tr(ui.work.count, lang).replace('{n}', String(n));
+const IMG = { width: 1200, height: 660 };
+---
+
+<ul class="cards" role="list" data-allow-terms>
+  {
+    systems.map((s) => (
+      <li class:list={['card', { demo: s.isDemo }]}>
+        <a class="tile" href={localPath(lang, workPath(s.slug))}>
+          <span class="cover">
+            <img src={s.cover} alt="" width={IMG.width} height={IMG.height} loading="lazy" decoding="async" />
+          </span>
+          <span class="body">
+            <span class="badge">{s.badge}</span>
+            <Title class="title">{s.cardTitle}</Title>
+            <span class="line">{s.cardLine}</span>
+            <span class="meta">
+              {count(s.workflows.length)} · {s.tags.join(' · ')}
+            </span>
+          </span>
+        </a>
+        {s.demoLinks && (
+          <a class="dm" href={s.demoLinks.dm} target="_blank" rel="noopener" data-track="demo">
+            {tr(ui.work.dm, lang)}
+          </a>
+        )}
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  .cards {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  @media (min-width: 40em) {
+    .cards {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (min-width: 68.75em) {
+    .cards {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+  .card {
+    position: relative;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  /* The picture keeps one shape; the card grows to fit its text, and cards in a row match. */
+  .tile {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 0.5rem;
+    background: var(--bg);
+    color: var(--ink);
+    text-decoration: none;
+    transition:
+      transform var(--fast) var(--ease),
+      border-color var(--fast) var(--ease);
+  }
+  .tile:hover {
+    transform: translateY(-2px);
+    border-color: var(--teal);
+  }
+  .tile:focus-visible {
+    outline: 3px solid var(--ink);
+    outline-offset: 3px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .tile,
+    .tile:hover {
+      transition: none;
+      transform: none;
+    }
+  }
+  .cover {
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    background: #2a2826;
+    border-block-end: 1px solid var(--line);
+  }
+  .cover img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: left center;
+  }
+  .body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 0.35rem;
+    padding: 0.85rem 1rem 1rem;
+  }
+  .badge {
+    align-self: flex-start;
+    padding: 0.1rem 0.5rem;
+    border: 1px solid var(--line-strong);
+    border-radius: 999px;
+    font-size: 0.75rem;
+    color: var(--muted);
+  }
+  .demo .badge {
+    border-color: var(--ink);
+    color: var(--ink);
+  }
+  .title {
+    font-family: var(--font-sans);
+    font-size: 1.05rem;
+    font-weight: 500;
+    line-height: 1.3;
+  }
+  .line {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    font-size: var(--text-sm);
+    color: var(--muted);
+  }
+  .meta {
+    margin-block-start: auto;
+    padding-block-start: 0.35rem;
+    font-size: 0.75rem;
+    color: var(--muted);
+  }
+  .dm {
+    align-self: flex-start;
+    padding-block: 0.25rem;
+    font-size: var(--text-sm);
+    color: var(--ink);
+  }
+  :global([lang='ar']) .meta,
+  :global([lang='ar']) .line {
+    line-height: 1.7;
+  }
+</style>

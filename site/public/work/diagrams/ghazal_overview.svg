@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-140 -60 4116 1696" width="4116" height="1696" font-family="Inter, IBM Plex Sans, Arial, sans-serif">
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#3A3733"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7A746E"/></marker></defs>
+<rect x="-140" y="-60" width="4116" height="1696" fill="#2A2826"/><rect x="-140" y="-60" width="4116" height="1696" fill="url(#dots)"/>
+<text x="-100" y="-4" font-size="30" font-weight="600" fill="#F4F6F5">Al Ghazal · Sales agent, simplified map of the main path</text>
+<text x="-100" y="28" font-size="17" fill="#ABA59F">Built in n8n · 37 steps · drawn from the live workflow, with credentials and customer data removed</text>
+<path d="M96 348.0 C168.0 348.0 168.0 448.0 240 448.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M96 548.0 C168.0 548.0 168.0 448.0 240 448.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M336 448.0 C408.0 448.0 408.0 448.0 480 448.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M576 448.0 C648.0 448.0 648.0 348.0 720 348.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M816 348.0 C888.0 348.0 888.0 348.0 960 348.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1056 364.0 C1128.0 364.0 1128.0 248.0 1200 248.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1056 364.0 C1128.0 364.0 1128.0 468.0 1200 468.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1296 444.0 C1368.0 444.0 1368.0 368.0 1440 368.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1296 468.0 C1368.0 468.0 1368.0 528.0 1440 528.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1296 492.0 C1368.0 492.0 1368.0 688.0 1440 688.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1296 248.0 C1488.0 248.0 1488.0 348.0 1680 348.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1536 368.0 C1608.0 368.0 1608.0 348.0 1680 348.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1536 528.0 C1608.0 528.0 1608.0 348.0 1680 348.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1536 688.0 C1608.0 688.0 1608.0 348.0 1680 348.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1776 348.0 C1878.0 348.0 1878.0 348.0 1980 348.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2076 348.0 C2188.0 348.0 2188.0 348.0 2300 348.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2396 324.0 C2468.0 324.0 2468.0 188.0 2540 188.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2396 348.0 C2468.0 348.0 2468.0 368.0 2540 368.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2396 372.0 C2468.0 372.0 2468.0 548.0 2540 548.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2636 368.0 C2708.0 368.0 2708.0 368.0 2780 368.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2636 188.0 C2828.0 188.0 2828.0 348.0 3020 348.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2876 368.0 C2948.0 368.0 2948.0 348.0 3020 348.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3116 332.0 C3188.0 332.0 3188.0 248.0 3260 248.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3116 364.0 C3188.0 364.0 3188.0 448.0 3260 448.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3356 248.0 C3428.0 248.0 3428.0 348.0 3500 348.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3356 448.0 C3428.0 448.0 3428.0 348.0 3500 348.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3596 348.0 C3668.0 348.0 3668.0 348.0 3740 348.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M576 868.0 C648.0 868.0 648.0 868.0 720 868.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M816 868.0 C888.0 868.0 888.0 868.0 960 868.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1056 844.0 C1128.0 844.0 1128.0 808.0 1200 808.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1056 868.0 C1128.0 868.0 1128.0 988.0 1200 988.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1056 892.0 C1178.0 892.0 1178.0 1168.0 1300 1168.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1296 808.0 C1368.0 808.0 1368.0 808.0 1440 808.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1862.0 560 C1862.0 500 2028.0 456 2028.0 396" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1992.0 560 C1992.0 500 2028.0 456 2028.0 396" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M2122.0 560 C2122.0 500 2028.0 456 2028.0 396" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M2252.0 560 C2252.0 500 2028.0 456 2028.0 396" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M2382.0 560 C2382.0 500 2028.0 456 2028.0 396" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1252.0 1360 C1252.0 1300 1348.0 1276 1348.0 1216" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1452.0 1360 C1452.0 1300 1348.0 1276 1348.0 1216" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<rect x="0.0" y="300" width="96" height="96" rx="14" fill="#33302D" stroke="#F4A340" stroke-width="3"/>
+<rect x="0.0" y="300" width="96" height="8" rx="4" fill="#F4A340"/>
+<text x="48.0" y="356.0" font-size="15" font-weight="700" fill="#F4A340" text-anchor="middle">TRIGGER</text>
+<text x="48.0" y="420" font-size="16" fill="#EFECE8" text-anchor="middle">Instagram</text>
+<rect x="0.0" y="500" width="96" height="96" rx="14" fill="#33302D" stroke="#F4A340" stroke-width="3"/>
+<rect x="0.0" y="500" width="96" height="8" rx="4" fill="#F4A340"/>
+<text x="48.0" y="556.0" font-size="15" font-weight="700" fill="#F4A340" text-anchor="middle">TRIGGER</text>
+<text x="48.0" y="620" font-size="16" fill="#EFECE8" text-anchor="middle">Messenger</text>
+<rect x="240.0" y="400" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="240.0" y="400" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="288.0" y="456.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="288.0" y="520" font-size="16" fill="#EFECE8" text-anchor="middle">Normalize Inbound</text>
+<rect x="480.0" y="400" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="480.0" y="400" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="528.0" y="456.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="528.0" y="520" font-size="16" fill="#EFECE8" text-anchor="middle">Route: Who Is</text>
+<text x="528.0" y="539" font-size="16" fill="#EFECE8" text-anchor="middle">This</text>
+<rect x="720.0" y="300" width="96" height="96" rx="14" fill="#33302D" stroke="#4A8BDF" stroke-width="3"/>
+<rect x="720.0" y="300" width="96" height="8" rx="4" fill="#4A8BDF"/>
+<text x="768.0" y="356.0" font-size="20" font-weight="700" fill="#4A8BDF" text-anchor="middle">DB</text>
+<text x="768.0" y="420" font-size="16" fill="#EFECE8" text-anchor="middle">Get Customer</text>
+<text x="768.0" y="439" font-size="16" fill="#EFECE8" text-anchor="middle">State</text>
+<rect x="960.0" y="300" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="960.0" y="300" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="1008.0" y="356.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="1008.0" y="420" font-size="16" fill="#EFECE8" text-anchor="middle">IF: AI Currently</text>
+<text x="1008.0" y="439" font-size="16" fill="#EFECE8" text-anchor="middle">Paused</text>
+<rect x="1200.0" y="200" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="1200.0" y="200" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="1248.0" y="256.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">WAIT</text>
+<text x="1248.0" y="320" font-size="16" fill="#EFECE8" text-anchor="middle">Debounce: Wait 8</text>
+<text x="1248.0" y="339" font-size="16" fill="#EFECE8" text-anchor="middle">Seconds</text>
+<rect x="1200.0" y="420" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="1200.0" y="420" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="1248.0" y="476.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="1248.0" y="540" font-size="16" fill="#EFECE8" text-anchor="middle">Route: Media Kind</text>
+<rect x="1440.0" y="320" width="96" height="96" rx="14" fill="#33302D" stroke="#9B7BFF" stroke-width="3"/>
+<rect x="1440.0" y="320" width="96" height="8" rx="4" fill="#9B7BFF"/>
+<text x="1488.0" y="376.0" font-size="20" font-weight="700" fill="#9B7BFF" text-anchor="middle">AI</text>
+<text x="1488.0" y="440" font-size="16" fill="#EFECE8" text-anchor="middle">Transcribe Voice</text>
+<rect x="1440.0" y="480" width="96" height="96" rx="14" fill="#33302D" stroke="#9B7BFF" stroke-width="3"/>
+<rect x="1440.0" y="480" width="96" height="8" rx="4" fill="#9B7BFF"/>
+<text x="1488.0" y="536.0" font-size="20" font-weight="700" fill="#9B7BFF" text-anchor="middle">AI</text>
+<text x="1488.0" y="600" font-size="16" fill="#EFECE8" text-anchor="middle">Describe Image</text>
+<rect x="1440.0" y="640" width="96" height="96" rx="14" fill="#33302D" stroke="#9B7BFF" stroke-width="3"/>
+<rect x="1440.0" y="640" width="96" height="8" rx="4" fill="#9B7BFF"/>
+<text x="1488.0" y="696.0" font-size="20" font-weight="700" fill="#9B7BFF" text-anchor="middle">AI</text>
+<text x="1488.0" y="760" font-size="16" fill="#EFECE8" text-anchor="middle">Read Document</text>
+<rect x="1680.0" y="300" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="1680.0" y="300" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="1728.0" y="356.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="1728.0" y="420" font-size="16" fill="#EFECE8" text-anchor="middle">Build Agent</text>
+<text x="1728.0" y="439" font-size="16" fill="#EFECE8" text-anchor="middle">Context</text>
+<rect x="1936.8" y="300" width="182.39999999999998" height="96" rx="14" fill="#33302D" stroke="#9B7BFF" stroke-width="3"/>
+<rect x="1936.8" y="300" width="182.39999999999998" height="8" rx="4" fill="#9B7BFF"/>
+<text x="2028.0" y="356.0" font-size="15" font-weight="700" fill="#9B7BFF" text-anchor="middle">AI AGENT</text>
+<text x="2028.0" y="420" font-size="16" fill="#EFECE8" text-anchor="middle">AI Sales Agent</text>
+<circle cx="1862.0" cy="592.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1862.0" y="597.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">MODEL</text>
+<text x="1862.0" y="646" font-size="15" fill="#DAD5CF" text-anchor="middle">Chat Model</text>
+<circle cx="1992.0" cy="592.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1992.0" y="597.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">MEMORY</text>
+<text x="1992.0" y="646" font-size="15" fill="#DAD5CF" text-anchor="middle">Memory (per</text>
+<text x="1992.0" y="664" font-size="15" fill="#DAD5CF" text-anchor="middle">customer)</text>
+<circle cx="2122.0" cy="592.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="2122.0" y="597.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="2122.0" y="646" font-size="15" fill="#DAD5CF" text-anchor="middle">Search</text>
+<text x="2122.0" y="664" font-size="15" fill="#DAD5CF" text-anchor="middle">Products</text>
+<circle cx="2252.0" cy="592.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="2252.0" y="597.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="2252.0" y="646" font-size="15" fill="#DAD5CF" text-anchor="middle">Search Orders</text>
+<circle cx="2382.0" cy="592.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="2382.0" y="597.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="2382.0" y="646" font-size="15" fill="#DAD5CF" text-anchor="middle">Save Customer</text>
+<rect x="2300.0" y="300" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="2300.0" y="300" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="2348.0" y="356.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="2348.0" y="420" font-size="16" fill="#EFECE8" text-anchor="middle">Route: Agent</text>
+<text x="2348.0" y="439" font-size="16" fill="#EFECE8" text-anchor="middle">Action</text>
+<rect x="2540.0" y="140" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="2540.0" y="140" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="2588.0" y="196.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="2588.0" y="260" font-size="16" fill="#EFECE8" text-anchor="middle">Compute Totals &amp;</text>
+<text x="2588.0" y="279" font-size="16" fill="#EFECE8" text-anchor="middle">Receipt</text>
+<rect x="2540.0" y="320" width="96" height="96" rx="14" fill="#33302D" stroke="#4A8BDF" stroke-width="3"/>
+<rect x="2540.0" y="320" width="96" height="8" rx="4" fill="#4A8BDF"/>
+<text x="2588.0" y="376.0" font-size="20" font-weight="700" fill="#4A8BDF" text-anchor="middle">DB</text>
+<text x="2588.0" y="440" font-size="16" fill="#EFECE8" text-anchor="middle">Create Pending</text>
+<text x="2588.0" y="459" font-size="16" fill="#EFECE8" text-anchor="middle">Order</text>
+<rect x="2780.0" y="320" width="96" height="96" rx="14" fill="#33302D" stroke="#2AA3E0" stroke-width="3"/>
+<rect x="2780.0" y="320" width="96" height="8" rx="4" fill="#2AA3E0"/>
+<text x="2828.0" y="376.0" font-size="20" font-weight="700" fill="#2AA3E0" text-anchor="middle">TG</text>
+<text x="2828.0" y="440" font-size="16" fill="#EFECE8" text-anchor="middle">Approval Card To</text>
+<text x="2828.0" y="459" font-size="16" fill="#EFECE8" text-anchor="middle">Owners</text>
+<rect x="2540.0" y="500" width="96" height="96" rx="14" fill="#33302D" stroke="#2AA3E0" stroke-width="3"/>
+<rect x="2540.0" y="500" width="96" height="8" rx="4" fill="#2AA3E0"/>
+<text x="2588.0" y="556.0" font-size="20" font-weight="700" fill="#2AA3E0" text-anchor="middle">TG</text>
+<text x="2588.0" y="620" font-size="16" fill="#EFECE8" text-anchor="middle">Escalate To Human</text>
+<rect x="3020.0" y="300" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="3020.0" y="300" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="3068.0" y="356.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="3068.0" y="420" font-size="16" fill="#EFECE8" text-anchor="middle">Route: Output</text>
+<text x="3068.0" y="439" font-size="16" fill="#EFECE8" text-anchor="middle">Channel</text>
+<rect x="3260.0" y="200" width="96" height="96" rx="14" fill="#33302D" stroke="#C25BD6" stroke-width="3"/>
+<rect x="3260.0" y="200" width="96" height="8" rx="4" fill="#C25BD6"/>
+<text x="3308.0" y="256.0" font-size="20" font-weight="700" fill="#C25BD6" text-anchor="middle">META</text>
+<text x="3308.0" y="320" font-size="16" fill="#EFECE8" text-anchor="middle">Instagram: Send</text>
+<text x="3308.0" y="339" font-size="16" fill="#EFECE8" text-anchor="middle">Reply</text>
+<rect x="3260.0" y="400" width="96" height="96" rx="14" fill="#33302D" stroke="#C25BD6" stroke-width="3"/>
+<rect x="3260.0" y="400" width="96" height="8" rx="4" fill="#C25BD6"/>
+<text x="3308.0" y="456.0" font-size="20" font-weight="700" fill="#C25BD6" text-anchor="middle">META</text>
+<text x="3308.0" y="520" font-size="16" fill="#EFECE8" text-anchor="middle">Messenger: Send</text>
+<text x="3308.0" y="539" font-size="16" fill="#EFECE8" text-anchor="middle">Reply</text>
+<rect x="3500.0" y="300" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="3500.0" y="300" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="3548.0" y="356.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="3548.0" y="420" font-size="16" fill="#EFECE8" text-anchor="middle">IF: Delivery</text>
+<text x="3548.0" y="439" font-size="16" fill="#EFECE8" text-anchor="middle">Failed</text>
+<rect x="3740.0" y="300" width="96" height="96" rx="14" fill="#33302D" stroke="#2AA3E0" stroke-width="3"/>
+<rect x="3740.0" y="300" width="96" height="8" rx="4" fill="#2AA3E0"/>
+<text x="3788.0" y="356.0" font-size="20" font-weight="700" fill="#2AA3E0" text-anchor="middle">TG</text>
+<text x="3788.0" y="420" font-size="16" fill="#EFECE8" text-anchor="middle">Alert Owner</text>
+<rect x="480.0" y="820" width="96" height="96" rx="14" fill="#33302D" stroke="#F4A340" stroke-width="3"/>
+<rect x="480.0" y="820" width="96" height="8" rx="4" fill="#F4A340"/>
+<text x="528.0" y="876.0" font-size="15" font-weight="700" fill="#F4A340" text-anchor="middle">TRIGGER</text>
+<text x="528.0" y="940" font-size="16" fill="#EFECE8" text-anchor="middle">Telegram (Owner)</text>
+<rect x="720.0" y="820" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="720.0" y="820" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="768.0" y="876.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="768.0" y="940" font-size="16" fill="#EFECE8" text-anchor="middle">Owner: Parse</text>
+<text x="768.0" y="959" font-size="16" fill="#EFECE8" text-anchor="middle">Command</text>
+<rect x="960.0" y="820" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="960.0" y="820" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="1008.0" y="876.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="1008.0" y="940" font-size="16" fill="#EFECE8" text-anchor="middle">Route: Owner</text>
+<text x="1008.0" y="959" font-size="16" fill="#EFECE8" text-anchor="middle">Action</text>
+<rect x="1200.0" y="760" width="96" height="96" rx="14" fill="#33302D" stroke="#4A8BDF" stroke-width="3"/>
+<rect x="1200.0" y="760" width="96" height="8" rx="4" fill="#4A8BDF"/>
+<text x="1248.0" y="816.0" font-size="20" font-weight="700" fill="#4A8BDF" text-anchor="middle">DB</text>
+<text x="1248.0" y="880" font-size="16" fill="#EFECE8" text-anchor="middle">Update Order</text>
+<text x="1248.0" y="899" font-size="16" fill="#EFECE8" text-anchor="middle">Status</text>
+<rect x="1200.0" y="940" width="96" height="96" rx="14" fill="#33302D" stroke="#4A8BDF" stroke-width="3"/>
+<rect x="1200.0" y="940" width="96" height="8" rx="4" fill="#4A8BDF"/>
+<text x="1248.0" y="996.0" font-size="20" font-weight="700" fill="#4A8BDF" text-anchor="middle">DB</text>
+<text x="1248.0" y="1060" font-size="16" fill="#EFECE8" text-anchor="middle">Owner Takes Over</text>
+<text x="1248.0" y="1079" font-size="16" fill="#EFECE8" text-anchor="middle">Chat</text>
+<rect x="1256.8" y="1120" width="182.39999999999998" height="96" rx="14" fill="#33302D" stroke="#9B7BFF" stroke-width="3"/>
+<rect x="1256.8" y="1120" width="182.39999999999998" height="8" rx="4" fill="#9B7BFF"/>
+<text x="1348.0" y="1176.0" font-size="15" font-weight="700" fill="#9B7BFF" text-anchor="middle">AI AGENT</text>
+<text x="1348.0" y="1240" font-size="16" fill="#EFECE8" text-anchor="middle">Owner AI</text>
+<text x="1348.0" y="1259" font-size="16" fill="#EFECE8" text-anchor="middle">Assistant</text>
+<circle cx="1252.0" cy="1392.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1252.0" y="1397.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="1252.0" y="1446" font-size="15" fill="#DAD5CF" text-anchor="middle">Add / Find /</text>
+<text x="1252.0" y="1464" font-size="15" fill="#DAD5CF" text-anchor="middle">Delete</text>
+<text x="1252.0" y="1482" font-size="15" fill="#DAD5CF" text-anchor="middle">Product</text>
+<circle cx="1452.0" cy="1392.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1452.0" y="1397.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="1452.0" y="1446" font-size="15" fill="#DAD5CF" text-anchor="middle">Orders Report</text>
+<rect x="1440.0" y="760" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="1440.0" y="760" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="1488.0" y="816.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="1488.0" y="880" font-size="16" fill="#EFECE8" text-anchor="middle">Notify Customer</text>
+</svg>

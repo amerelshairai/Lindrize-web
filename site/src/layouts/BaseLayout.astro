@@ -22,10 +22,13 @@ interface Props {
   whatsappMessage?: string | undefined;
   /** Extra structured data for this page (breadcrumbs, FAQ, service). */
   schema?: Array<Record<string, unknown>>;
+  /** The share image for this page. Defaults to the site's share image. */
+  image?: { src: string; width: number; height: number; alt: string };
 }
-const { lang, title, description, page, noindex = false, hideStickyBar = false, whatsappMessage, schema = [] } = Astro.props;
+const { lang, title, description, page, noindex = false, hideStickyBar = false, whatsappMessage, schema = [], image } = Astro.props;
 const canonical = absoluteUrl(localPath(lang, page));
-const ogImage = absoluteUrl('/og-image.png');
+const share = image ?? { src: '/og-image.png', width: 1200, height: 630, alt: 'Lindrize: AI sales assistants for travel agencies' };
+const ogImage = absoluteUrl(share.src);
 const jsonLd = toJsonLd([organization(), website(), webPage(lang, page, title, description), ...schema]);
 ---
 
@@ -67,9 +70,9 @@ const jsonLd = toJsonLd([organization(), website(), webPage(lang, page, title, d
     <meta property="og:locale" content={lang === 'ar' ? 'ar_AR' : 'en_US'} />
     <meta property="og:locale:alternate" content={lang === 'ar' ? 'en_US' : 'ar_AR'} />
     <meta property="og:image" content={ogImage} />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Lindrize: AI sales assistants for travel agencies" />
+    <meta property="og:image:width" content={String(share.width)} />
+    <meta property="og:image:height" content={String(share.height)} />
+    <meta property="og:image:alt" content={share.alt} />
     <meta name="twitter:card" content="summary_large_image" />
 
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />

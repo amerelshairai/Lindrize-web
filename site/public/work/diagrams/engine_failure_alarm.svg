@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-140 -200 600 476" width="600" height="476" font-family="Inter, IBM Plex Sans, Arial, sans-serif">
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#3A3733"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7A746E"/></marker></defs>
+<rect x="-140" y="-200" width="600" height="476" fill="#2A2826"/><rect x="-140" y="-200" width="600" height="476" fill="url(#dots)"/>
+<text x="-100" y="-144" font-size="30" font-weight="600" fill="#F4F6F5">Lindrize Growth Engine · Failure alarm (watches every workflow)</text>
+<text x="-100" y="-112" font-size="17" fill="#ABA59F">Built in n8n · 2 steps · drawn from the live workflow, with credentials and customer data removed</text>
+<path d="M96 48.0 C160.0 48.0 160.0 48.0 224 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<rect x="0.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#F4A340" stroke-width="3"/>
+<rect x="0.0" y="0" width="96" height="8" rx="4" fill="#F4A340"/>
+<text x="48.0" y="56.0" font-size="15" font-weight="700" fill="#F4A340" text-anchor="middle">TRIGGER</text>
+<text x="48.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Any Workflow</text>
+<text x="48.0" y="139" font-size="16" fill="#EFECE8" text-anchor="middle">Failed</text>
+<rect x="224.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#2AA3E0" stroke-width="3"/>
+<rect x="224.0" y="0" width="96" height="8" rx="4" fill="#2AA3E0"/>
+<text x="272.0" y="56.0" font-size="20" font-weight="700" fill="#2AA3E0" text-anchor="middle">TG</text>
+<text x="272.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Alert Owner</text>
+</svg>

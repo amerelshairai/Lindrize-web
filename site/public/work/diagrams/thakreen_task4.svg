@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-140 -152 2216 940" width="2216" height="940" font-family="Inter, IBM Plex Sans, Arial, sans-serif">
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#3A3733"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7A746E"/></marker></defs>
+<rect x="-140" y="-152" width="2216" height="940" fill="#2A2826"/><rect x="-140" y="-152" width="2216" height="940" fill="url(#dots)"/>
+<text x="-100" y="-96" font-size="30" font-weight="600" fill="#F4F6F5">Al-Thakreen Assistant · Task 4: Weekly report into Google Sheets</text>
+<text x="-100" y="-64" font-size="17" fill="#ABA59F">Built in n8n · 12 steps · drawn from the live workflow, with credentials and customer data removed</text>
+<path d="M96 240.0 C160.0 240.0 160.0 240.0 224 240.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M320 240.0 C384.0 240.0 384.0 240.0 448 240.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M544 216.0 C608.0 216.0 608.0 96.0 672 96.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M544 240.0 C1192.0 240.0 1192.0 128.0 1840 128.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M544 264.0 C608.0 264.0 608.0 336.0 672 336.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M768 96.0 C832.0 96.0 832.0 96.0 896 96.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M992 96.0 C1416.0 96.0 1416.0 128.0 1840 128.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M768 336.0 C944.0 336.0 944.0 336.0 1120 336.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1216 336.0 C1280.0 336.0 1280.0 336.0 1344 336.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1264.0 512 C1264.0 452 1392.0 444 1392.0 384" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1408.0 512 C1408.0 452 1392.0 444 1392.0 384" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1440 336.0 C1536.0 336.0 1536.0 336.0 1632 336.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1728 336.0 C1788 336.0 1780 128.0 1840 128.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<rect x="0.0" y="192" width="96" height="96" rx="14" fill="#33302D" stroke="#F4A340" stroke-width="3"/>
+<rect x="0.0" y="192" width="96" height="8" rx="4" fill="#F4A340"/>
+<text x="48.0" y="248.0" font-size="15" font-weight="700" fill="#F4A340" text-anchor="middle">TRIGGER</text>
+<text x="48.0" y="312" font-size="16" fill="#EFECE8" text-anchor="middle">When Called by</text>
+<text x="48.0" y="331" font-size="16" fill="#EFECE8" text-anchor="middle">Main</text>
+<rect x="224.0" y="192" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="224.0" y="192" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="272.0" y="248.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="272.0" y="312" font-size="16" fill="#EFECE8" text-anchor="middle">Prepare Context</text>
+<rect x="448.0" y="192" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="448.0" y="192" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="496.0" y="248.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="496.0" y="312" font-size="16" fill="#EFECE8" text-anchor="middle">Route Mode</text>
+<rect x="672.0" y="48" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="672.0" y="48" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="720.0" y="104.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="720.0" y="168" font-size="16" fill="#EFECE8" text-anchor="middle">Build Batch Body</text>
+<rect x="896.0" y="48" width="96" height="96" rx="14" fill="#33302D" stroke="#34A853" stroke-width="3"/>
+<rect x="896.0" y="48" width="96" height="8" rx="4" fill="#34A853"/>
+<text x="944.0" y="104.0" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">SHEET</text>
+<text x="944.0" y="168" font-size="16" fill="#EFECE8" text-anchor="middle">Commit To Sheets</text>
+<rect x="672.0" y="288" width="96" height="96" rx="14" fill="#33302D" stroke="#4A8BDF" stroke-width="3"/>
+<rect x="672.0" y="288" width="96" height="8" rx="4" fill="#4A8BDF"/>
+<text x="720.0" y="344.0" font-size="20" font-weight="700" fill="#4A8BDF" text-anchor="middle">DB</text>
+<text x="720.0" y="408" font-size="16" fill="#EFECE8" text-anchor="middle">Load Week Data</text>
+<rect x="1120.0" y="288" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="1120.0" y="288" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="1168.0" y="344.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="1168.0" y="408" font-size="16" fill="#EFECE8" text-anchor="middle">Build Agent</text>
+<text x="1168.0" y="427" font-size="16" fill="#EFECE8" text-anchor="middle">Context</text>
+<rect x="1300.8" y="288" width="182.39999999999998" height="96" rx="14" fill="#33302D" stroke="#9B7BFF" stroke-width="3"/>
+<rect x="1300.8" y="288" width="182.39999999999998" height="8" rx="4" fill="#9B7BFF"/>
+<text x="1392.0" y="344.0" font-size="15" font-weight="700" fill="#9B7BFF" text-anchor="middle">AI AGENT</text>
+<text x="1392.0" y="408" font-size="16" fill="#EFECE8" text-anchor="middle">Weekly Report</text>
+<text x="1392.0" y="427" font-size="16" fill="#EFECE8" text-anchor="middle">Agent</text>
+<circle cx="1264.0" cy="544.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1264.0" y="549.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">MODEL</text>
+<text x="1264.0" y="598" font-size="15" fill="#DAD5CF" text-anchor="middle">GPT-4.1 (Task</text>
+<text x="1264.0" y="616" font-size="15" fill="#DAD5CF" text-anchor="middle">4)</text>
+<circle cx="1408.0" cy="544.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1408.0" y="549.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">SCHEMA</text>
+<text x="1408.0" y="598" font-size="15" fill="#DAD5CF" text-anchor="middle">Weekly Report</text>
+<text x="1408.0" y="616" font-size="15" fill="#DAD5CF" text-anchor="middle">Schema</text>
+<rect x="1632.0" y="288" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="1632.0" y="288" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="1680.0" y="344.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="1680.0" y="408" font-size="16" fill="#EFECE8" text-anchor="middle">Build Payload</text>
+<rect x="1840.0" y="80" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="1840.0" y="80" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="1888.0" y="136.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="1888.0" y="200" font-size="16" fill="#EFECE8" text-anchor="middle">Return to Main</text>
+</svg>

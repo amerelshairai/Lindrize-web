@@ -12,6 +12,10 @@
       "en": "Solutions",
       "ar": "الحلول"
     },
+    "work": {
+      "en": "Our work",
+      "ar": "أعمالنا"
+    },
     "industries": {
       "en": "Industries",
       "ar": "القطاعات"
@@ -307,6 +311,164 @@
     "updated": {
       "en": "Last updated",
       "ar": "آخر تحديث"
+    }
+  },
+  "work": {
+    "cta": {
+      "en": "See our work",
+      "ar": "شاهد أعمالنا"
+    },
+    "homeSub": {
+      "en": "Real systems running for real businesses today. Open one to see how it works, step by step.",
+      "ar": "أنظمة حقيقية تعمل اليوم لدى شركات حقيقية. افتح أياً منها لترى كيف يعمل خطوة بخطوة."
+    },
+    "seoTitle": {
+      "en": "Systems we've built | Lindrize",
+      "ar": "أنظمة بنيناها | Lindrize"
+    },
+    "seoDescription": {
+      "en": "Four real systems Lindrize built and runs: for a Quran centre, a plastics factory, a fictional travel agency demo, and our own lead engine.",
+      "ar": "أربعة أنظمة حقيقية بنتها Lindrize وتشغّلها: لمركز تحفيظ قرآن، ومصنع بلاستيك، ومكتب سفر تجريبي وهمي، ومحرك العملاء الخاص بنا."
+    },
+    "problem": {
+      "en": "The problem",
+      "ar": "المشكلة"
+    },
+    "solution": {
+      "en": "The solution",
+      "ar": "الحل"
+    },
+    "how": {
+      "en": "How it works",
+      "ar": "كيف يعمل"
+    },
+    "workflows": {
+      "en": "All workflows in this system",
+      "ar": "كل مسارات العمل في هذا النظام"
+    },
+    "features": {
+      "en": "Key features",
+      "ar": "أهم الميزات"
+    },
+    "kpis": {
+      "en": "What the system measures",
+      "ar": "ما يقيسه النظام"
+    },
+    "roi": {
+      "en": "The return",
+      "ar": "العائد"
+    },
+    "builtWith": {
+      "en": "Built with",
+      "ar": "بُني باستخدام"
+    },
+    "privacy": {
+      "en": "Privacy",
+      "ar": "الخصوصية"
+    },
+    "count": {
+      "en": "{n} workflows",
+      "ar": "مسارات العمل: {n}"
+    },
+    "countIn": {
+      "en": "{n} workflows in this system",
+      "ar": "عدد مسارات العمل في هذا النظام: {n}"
+    },
+    "steps": {
+      "en": "{n} steps",
+      "ar": "الخطوات: {n}"
+    },
+    "runsOn": {
+      "en": "Runs on",
+      "ar": "يعمل عند"
+    },
+    "onPage": {
+      "en": "On this page",
+      "ar": "في هذه الصفحة"
+    },
+    "prev": {
+      "en": "Previous system",
+      "ar": "النظام السابق"
+    },
+    "next": {
+      "en": "Next system",
+      "ar": "النظام التالي"
+    },
+    "all": {
+      "en": "Back to all systems",
+      "ar": "العودة إلى كل الأنظمة"
+    },
+    "diagramAlt": {
+      "en": "n8n workflow diagram: {title}",
+      "ar": "مخطط سير عمل n8n: {title}"
+    },
+    "open": {
+      "en": "Open the diagram full screen",
+      "ar": "افتح المخطط بملء الشاشة"
+    },
+    "dm": {
+      "en": "Message the demo on Instagram",
+      "ar": "راسل الحساب التجريبي على Instagram"
+    },
+    "tryDemo": {
+      "en": "Try the demo on Instagram",
+      "ar": "جرّب الحساب التجريبي على Instagram"
+    },
+    "groups": {
+      "find": {
+        "en": "Find",
+        "ar": "البحث"
+      },
+      "qualify": {
+        "en": "Qualify",
+        "ar": "التأهيل"
+      },
+      "reach": {
+        "en": "Reach",
+        "ar": "التواصل"
+      },
+      "control": {
+        "en": "Control",
+        "ar": "التحكم"
+      }
+    },
+    "viewer": {
+      "label": {
+        "en": "Diagram viewer",
+        "ar": "عارض المخططات"
+      },
+      "zoomIn": {
+        "en": "Zoom in",
+        "ar": "تكبير"
+      },
+      "zoomOut": {
+        "en": "Zoom out",
+        "ar": "تصغير"
+      },
+      "fit": {
+        "en": "Fit",
+        "ar": "ملاءمة"
+      },
+      "close": {
+        "en": "Close",
+        "ar": "إغلاق"
+      },
+      "prev": {
+        "en": "Previous diagram",
+        "ar": "المخطط السابق"
+      },
+      "next": {
+        "en": "Next diagram",
+        "ar": "المخطط التالي"
+      },
+      "original": {
+        "en": "Open original",
+        "ar": "افتح الأصل"
+      },
+      "hint": {
+        "en": "Drag to move. Scroll, pinch or use + and − to zoom. Double-click to fit.",
+        "ar": "اسحب للتحريك. استخدم العجلة أو إصبعين أو + و − للتكبير. انقر مرتين للملاءمة."
+      }
     }
   }
 }

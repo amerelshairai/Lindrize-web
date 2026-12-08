@@ -24,7 +24,7 @@ const hasVideo = settings.videoId !== '';
       <p class="lead">{tr(content.lead, lang)}</p>
       <div class="actions">
         <Button href={settings.calendlyUrl} book arrow data-hero-cta data-book-source="hero">{tr(ui.book.long, lang)}</Button>
-        <Button href={localPath(lang, ROUTES.design)} variant="alt">{tr(ui.design.cta, lang)}</Button>
+        <Button href={localPath(lang, ROUTES.work)} variant="alt">{tr(ui.work.cta, lang)}</Button>
       </div>
       <p class="try">
         {tryBefore}<a class="text-link ltr" href={settings.demo.profileUrl} target="_blank" rel="noopener" data-astro-prefetch="false" data-track="demo">@{settings.demo.handle}</a>{tryAfter}
@@ -64,12 +64,15 @@ const hasVideo = settings.videoId !== '';
     border-top: 1px solid var(--ink);
     padding-top: 1.75rem;
   }
+  /* The headline is a full sentence, so it is set smaller than other page titles. */
   h1 {
     margin-bottom: 1.5rem;
-    max-width: 14ch;
+    max-width: 22ch;
+    font-size: clamp(2rem, 1.3rem + 2.6vw, 3.1rem);
+    line-height: 1.12;
   }
   h1:lang(ar) {
-    max-width: 16ch;
+    max-width: 24ch;
   }
   .lead {
     max-width: 46ch;

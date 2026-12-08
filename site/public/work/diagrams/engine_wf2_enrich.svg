@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-140 -184 2744 796" width="2744" height="796" font-family="Inter, IBM Plex Sans, Arial, sans-serif">
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#3A3733"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7A746E"/></marker></defs>
+<rect x="-140" y="-184" width="2744" height="796" fill="#2A2826"/><rect x="-140" y="-184" width="2744" height="796" fill="url(#dots)"/>
+<text x="-100" y="-128" font-size="30" font-weight="600" fill="#F4F6F5">Lindrize Growth Engine · WF2 Enrich and triage</text>
+<text x="-100" y="-96" font-size="17" fill="#ABA59F">Built in n8n · 14 steps · drawn from the live workflow, with credentials and customer data removed</text>
+<path d="M96 160.0 C160.0 160.0 160.0 160.0 224 160.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M320 160.0 C384.0 160.0 384.0 160.0 448 160.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M544 160.0 C608.0 160.0 608.0 160.0 672 160.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M768 160.0 C832.0 160.0 832.0 160.0 896 160.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M992 160.0 C1056.0 160.0 1056.0 160.0 1120 160.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1216 160.0 C1280.0 160.0 1280.0 160.0 1344 160.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1392.0 336 C1392.0 276 1392.0 268 1392.0 208" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1520.0 336 C1520.0 276 1392.0 268 1392.0 208" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1440 160.0 C1568.0 160.0 1568.0 160.0 1696 160.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1792 160.0 C1856.0 160.0 1856.0 160.0 1920 160.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2016 144.0 C2080.0 144.0 2080.0 64.0 2144 64.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2016 176.0 C2080.0 176.0 2080.0 256.0 2144 256.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2240 64.0 C2304.0 64.0 2304.0 160.0 2368 160.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2240 256.0 C2304.0 256.0 2304.0 160.0 2368 160.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<rect x="0.0" y="112" width="96" height="96" rx="14" fill="#33302D" stroke="#F4A340" stroke-width="3"/>
+<rect x="0.0" y="112" width="96" height="8" rx="4" fill="#F4A340"/>
+<text x="48.0" y="168.0" font-size="15" font-weight="700" fill="#F4A340" text-anchor="middle">TRIGGER</text>
+<text x="48.0" y="232" font-size="16" fill="#EFECE8" text-anchor="middle">Daily Enrichment</text>
+<text x="48.0" y="251" font-size="16" fill="#EFECE8" text-anchor="middle">Run</text>
+<rect x="224.0" y="112" width="96" height="96" rx="14" fill="#33302D" stroke="#34A853" stroke-width="3"/>
+<rect x="224.0" y="112" width="96" height="8" rx="4" fill="#34A853"/>
+<text x="272.0" y="168.0" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">SHEET</text>
+<text x="272.0" y="232" font-size="16" fill="#EFECE8" text-anchor="middle">Read 00 Queue Raw</text>
+<rect x="448.0" y="112" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="448.0" y="112" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="496.0" y="168.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="496.0" y="232" font-size="16" fill="#EFECE8" text-anchor="middle">Select Batch</text>
+<rect x="672.0" y="112" width="96" height="96" rx="14" fill="#33302D" stroke="#E26D5C" stroke-width="3"/>
+<rect x="672.0" y="112" width="96" height="8" rx="4" fill="#E26D5C"/>
+<text x="720.0" y="168.0" font-size="20" font-weight="700" fill="#E26D5C" text-anchor="middle">API</text>
+<text x="720.0" y="232" font-size="16" fill="#EFECE8" text-anchor="middle">Fetch Website</text>
+<text x="720.0" y="251" font-size="16" fill="#EFECE8" text-anchor="middle">HTML</text>
+<rect x="896.0" y="112" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="896.0" y="112" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="944.0" y="168.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="944.0" y="232" font-size="16" fill="#EFECE8" text-anchor="middle">Parse Website</text>
+<text x="944.0" y="251" font-size="16" fill="#EFECE8" text-anchor="middle">Signals</text>
+<rect x="1120.0" y="112" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="1120.0" y="112" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="1168.0" y="168.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="1168.0" y="232" font-size="16" fill="#EFECE8" text-anchor="middle">Score Spend</text>
+<text x="1168.0" y="251" font-size="16" fill="#EFECE8" text-anchor="middle">Capacity</text>
+<rect x="1300.8" y="112" width="182.39999999999998" height="96" rx="14" fill="#33302D" stroke="#9B7BFF" stroke-width="3"/>
+<rect x="1300.8" y="112" width="182.39999999999998" height="8" rx="4" fill="#9B7BFF"/>
+<text x="1392.0" y="168.0" font-size="15" font-weight="700" fill="#9B7BFF" text-anchor="middle">AI AGENT</text>
+<text x="1392.0" y="232" font-size="16" fill="#EFECE8" text-anchor="middle">AI Triage</text>
+<circle cx="1392.0" cy="368.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1392.0" y="373.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">MODEL</text>
+<text x="1392.0" y="422" font-size="15" fill="#DAD5CF" text-anchor="middle">Triage Model</text>
+<text x="1392.0" y="440" font-size="15" fill="#DAD5CF" text-anchor="middle">(cheap)</text>
+<circle cx="1520.0" cy="368.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1520.0" y="373.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">SCHEMA</text>
+<text x="1520.0" y="422" font-size="15" fill="#DAD5CF" text-anchor="middle">Triage Schema</text>
+<rect x="1696.0" y="112" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="1696.0" y="112" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="1744.0" y="168.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="1744.0" y="232" font-size="16" fill="#EFECE8" text-anchor="middle">Merge Triage</text>
+<text x="1744.0" y="251" font-size="16" fill="#EFECE8" text-anchor="middle">Verdict</text>
+<rect x="1920.0" y="112" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="1920.0" y="112" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="1968.0" y="168.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="1968.0" y="232" font-size="16" fill="#EFECE8" text-anchor="middle">Worth</text>
+<text x="1968.0" y="251" font-size="16" fill="#EFECE8" text-anchor="middle">Researching?</text>
+<rect x="2144.0" y="16" width="96" height="96" rx="14" fill="#33302D" stroke="#34A853" stroke-width="3"/>
+<rect x="2144.0" y="16" width="96" height="8" rx="4" fill="#34A853"/>
+<text x="2192.0" y="72.0" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">SHEET</text>
+<text x="2192.0" y="136" font-size="16" fill="#EFECE8" text-anchor="middle">Append to 01</text>
+<text x="2192.0" y="155" font-size="16" fill="#EFECE8" text-anchor="middle">Enriched</text>
+<rect x="2144.0" y="208" width="96" height="96" rx="14" fill="#33302D" stroke="#34A853" stroke-width="3"/>
+<rect x="2144.0" y="208" width="96" height="8" rx="4" fill="#34A853"/>
+<text x="2192.0" y="264.0" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">SHEET</text>
+<text x="2192.0" y="328" font-size="16" fill="#EFECE8" text-anchor="middle">Append Triage</text>
+<text x="2192.0" y="347" font-size="16" fill="#EFECE8" text-anchor="middle">Rejects</text>
+<rect x="2368.0" y="112" width="96" height="96" rx="14" fill="#33302D" stroke="#34A853" stroke-width="3"/>
+<rect x="2368.0" y="112" width="96" height="8" rx="4" fill="#34A853"/>
+<text x="2416.0" y="168.0" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">SHEET</text>
+<text x="2416.0" y="232" font-size="16" fill="#EFECE8" text-anchor="middle">Mark Queue Row</text>
+<text x="2416.0" y="251" font-size="16" fill="#EFECE8" text-anchor="middle">Processed</text>
+</svg>

@@ -1,0 +1,276 @@
+---
+/**
+ * Full-screen viewer for the workflow diagrams (case-study brief, section 3).
+ * Opens from any button with data-diagram on the page. Zoom 1x to 6x with the wheel, a pinch or
+ * the buttons; drag or the arrow keys to move; double-click or "Fit" to fit; Esc, × or a click on
+ * the backdrop to close; previous and next step through this page's diagrams.
+ * A native modal <dialog> keeps keyboard focus inside while it is open.
+ */
+import { ui, tr, type Lang } from '@/lib/i18n';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const v = ui.work.viewer;
+---
+
+<dialog class="viewer" aria-label={tr(v.label, lang)} data-viewer>
+  <div class="bar">
+    <p class="title"><span data-viewer-title></span> <span class="pos" data-viewer-pos></span></p>
+    <div class="tools">
+      <button type="button" data-viewer-prev aria-label={tr(v.prev, lang)}>‹</button>
+      <button type="button" data-viewer-next aria-label={tr(v.next, lang)}>›</button>
+      <button type="button" data-viewer-out aria-label={tr(v.zoomOut, lang)}>−</button>
+      <button type="button" data-viewer-in aria-label={tr(v.zoomIn, lang)}>+</button>
+      <button type="button" class="word" data-viewer-fit>{tr(v.fit, lang)}</button>
+      <a class="word" data-viewer-original href="#" target="_blank" rel="noopener">{tr(v.original, lang)}</a>
+      <button type="button" data-viewer-close aria-label={tr(v.close, lang)}>×</button>
+    </div>
+  </div>
+  <div class="stage" data-viewer-stage tabindex="0" aria-describedby="viewer-hint">
+    <img data-viewer-img alt="" draggable="false" />
+  </div>
+  <p class="hint" id="viewer-hint">{tr(v.hint, lang)}</p>
+</dialog>
+
+<style>
+  .viewer {
+    width: 100vw;
+    max-width: none;
+    height: 100dvh;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: #1f1d1b;
+    color: #efece8;
+  }
+  .viewer[open] {
+    display: flex;
+    flex-direction: column;
+  }
+  .viewer::backdrop {
+    background: rgb(0 0 0 / 0.6);
+  }
+  .bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.6rem 0.9rem;
+    border-block-end: 1px solid #3b3835;
+  }
+  .title {
+    min-width: 0;
+    font-size: var(--text-sm);
+  }
+  .pos {
+    color: #aba59f;
+  }
+  .tools {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+  .tools button,
+  .tools a {
+    display: inline-grid;
+    place-items: center;
+    min-width: 2.5rem;
+    height: 2.5rem;
+    padding-inline: 0.6rem;
+    border: 1px solid #55504b;
+    border-radius: 0.35rem;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-size: 1.15rem;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .tools .word {
+    font-size: var(--text-sm);
+  }
+  .tools button:hover,
+  .tools a:hover {
+    border-color: #efece8;
+  }
+  .tools button:focus-visible,
+  .tools a:focus-visible,
+  .stage:focus-visible {
+    outline: 3px solid #4cd9cf;
+    outline-offset: 2px;
+  }
+  .stage {
+    position: relative;
+    flex: 1;
+    overflow: hidden;
+    touch-action: none;
+    cursor: grab;
+  }
+  .stage.dragging {
+    cursor: grabbing;
+  }
+  .stage img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    max-width: none;
+    transform-origin: 0 0;
+    user-select: none;
+  }
+  .hint {
+    padding: 0.45rem 0.9rem;
+    font-size: 0.8rem;
+    color: #aba59f;
+  }
+</style>
+
+<script>
+  type Item = { src: string; title: string; opener: HTMLElement };
+
+  const dialog = document.querySelector<HTMLDialogElement>('[data-viewer]');
+  const openers = [...document.querySelectorAll<HTMLElement>('[data-diagram]')];
+  if (dialog && openers.length) {
+    const stage = dialog.querySelector<HTMLElement>('[data-viewer-stage]')!;
+    const img = dialog.querySelector<HTMLImageElement>('[data-viewer-img]')!;
+    const titleEl = dialog.querySelector<HTMLElement>('[data-viewer-title]')!;
+    const posEl = dialog.querySelector<HTMLElement>('[data-viewer-pos]')!;
+    const original = dialog.querySelector<HTMLAnchorElement>('[data-viewer-original]')!;
+    const items: Item[] = openers.map((el) => ({ src: el.dataset['diagram'] ?? '', title: el.dataset['diagramTitle'] ?? '', opener: el }));
+    const MAX = 6;
+    let current = 0;
+    let fitScale = 1;
+    let scale = 1;
+    let x = 0;
+    let y = 0;
+
+    const apply = (): void => {
+      img.style.transform = `translate(${x}px, ${y}px) scale(${scale})`;
+    };
+    const clamp = (): void => {
+      const w = img.naturalWidth * scale;
+      const h = img.naturalHeight * scale;
+      const sw = stage.clientWidth;
+      const sh = stage.clientHeight;
+      x = w <= sw ? (sw - w) / 2 : Math.min(0, Math.max(sw - w, x));
+      y = h <= sh ? (sh - h) / 2 : Math.min(0, Math.max(sh - h, y));
+    };
+    const fit = (): void => {
+      if (!img.naturalWidth) return;
+      fitScale = Math.min(stage.clientWidth / img.naturalWidth, stage.clientHeight / img.naturalHeight);
+      scale = fitScale;
+      clamp();
+      apply();
+    };
+    // Zoom around a point of the stage, from the fitted size up to 6 times it.
+    const zoomAt = (factor: number, px = stage.clientWidth / 2, py = stage.clientHeight / 2): void => {
+      const next = Math.min(fitScale * MAX, Math.max(fitScale, scale * factor));
+      x = px - ((px - x) * next) / scale;
+      y = py - ((py - y) * next) / scale;
+      scale = next;
+      clamp();
+      apply();
+    };
+    const show = (i: number): void => {
+      current = (i + items.length) % items.length;
+      const item = items[current]!;
+      titleEl.textContent = item.title;
+      posEl.textContent = `${current + 1} / ${items.length}`;
+      original.href = item.src;
+      img.alt = item.opener.querySelector('img')?.alt ?? '';
+      img.onload = fit;
+      img.src = item.src;
+      if (img.complete) fit();
+    };
+    let returnTo: HTMLElement | null = null;
+    const open = (i: number): void => {
+      returnTo = items[i]!.opener;
+      dialog.showModal();
+      show(i);
+      stage.focus();
+    };
+    dialog.addEventListener('close', () => returnTo?.focus());
+    items.forEach((item, i) => item.opener.addEventListener('click', () => open(i)));
+
+    dialog.querySelector('[data-viewer-close]')!.addEventListener('click', () => dialog.close());
+    dialog.querySelector('[data-viewer-prev]')!.addEventListener('click', () => show(current - 1));
+    dialog.querySelector('[data-viewer-next]')!.addEventListener('click', () => show(current + 1));
+    dialog.querySelector('[data-viewer-in]')!.addEventListener('click', () => zoomAt(1.4));
+    dialog.querySelector('[data-viewer-out]')!.addEventListener('click', () => zoomAt(1 / 1.4));
+    dialog.querySelector('[data-viewer-fit]')!.addEventListener('click', fit);
+    // A click on the dark area outside the content closes the viewer.
+    dialog.addEventListener('click', (e) => {
+      if (e.target === dialog) dialog.close();
+    });
+    stage.addEventListener('dblclick', fit);
+    stage.addEventListener(
+      'wheel',
+      (e) => {
+        e.preventDefault();
+        const r = stage.getBoundingClientRect();
+        zoomAt(e.deltaY < 0 ? 1.15 : 1 / 1.15, e.clientX - r.left, e.clientY - r.top);
+      },
+      { passive: false },
+    );
+    window.addEventListener('resize', () => dialog.open && fit());
+
+    // Drag with one pointer, pinch with two.
+    const pointers = new Map<number, { x: number; y: number }>();
+    let pinch = 0;
+    stage.addEventListener('pointerdown', (e) => {
+      stage.setPointerCapture(e.pointerId);
+      pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      stage.classList.add('dragging');
+    });
+    stage.addEventListener('pointermove', (e) => {
+      const last = pointers.get(e.pointerId);
+      if (!last) return;
+      const nowPoint = { x: e.clientX, y: e.clientY };
+      if (pointers.size === 1) {
+        x += nowPoint.x - last.x;
+        y += nowPoint.y - last.y;
+        clamp();
+        apply();
+      }
+      pointers.set(e.pointerId, nowPoint);
+      if (pointers.size === 2) {
+        const [a, b] = [...pointers.values()] as [{ x: number; y: number }, { x: number; y: number }];
+        const distance = Math.hypot(a.x - b.x, a.y - b.y);
+        const r = stage.getBoundingClientRect();
+        if (pinch) zoomAt(distance / pinch, (a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top);
+        pinch = distance;
+      }
+    });
+    const release = (e: PointerEvent): void => {
+      pointers.delete(e.pointerId);
+      if (pointers.size < 2) pinch = 0;
+      if (pointers.size === 0) stage.classList.remove('dragging');
+    };
+    stage.addEventListener('pointerup', release);
+    stage.addEventListener('pointercancel', release);
+
+    dialog.addEventListener('keydown', (e) => {
+      const step = 60;
+      const keys: Record<string, () => void> = {
+        '+': () => zoomAt(1.25),
+        '=': () => zoomAt(1.25),
+        '-': () => zoomAt(0.8),
+        '0': fit,
+        ArrowLeft: () => ((x += step), clamp(), apply()),
+        ArrowRight: () => ((x -= step), clamp(), apply()),
+        ArrowUp: () => ((y += step), clamp(), apply()),
+        ArrowDown: () => ((y -= step), clamp(), apply()),
+        PageUp: () => show(current - 1),
+        PageDown: () => show(current + 1),
+      };
+      const action = keys[e.key];
+      if (action && !(e.target instanceof HTMLButtonElement || e.target instanceof HTMLAnchorElement)) {
+        e.preventDefault();
+        action();
+      }
+    });
+  }
+</script>

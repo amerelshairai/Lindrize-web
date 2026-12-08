@@ -1,0 +1,17 @@
+---
+import WorkPage from '@/components/pages/WorkPage.astro';
+import { LANGS, type Lang } from '@/lib/i18n';
+import { getWork, type WorkSystem } from '@/lib/work';
+
+export function getStaticPaths() {
+  return LANGS.flatMap((lang) =>
+    getWork(lang).map((system) => ({
+      params: { lang: lang === 'en' ? undefined : lang, slug: system.slug },
+      props: { lang, system },
+    })),
+  );
+}
+const { lang, system } = Astro.props as { lang: Lang; system: WorkSystem };
+---
+
+<WorkPage lang={lang} system={system} />

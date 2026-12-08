@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-140 -200 1944 476" width="1944" height="476" font-family="Inter, IBM Plex Sans, Arial, sans-serif">
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#3A3733"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7A746E"/></marker></defs>
+<rect x="-140" y="-200" width="1944" height="476" fill="#2A2826"/><rect x="-140" y="-200" width="1944" height="476" fill="url(#dots)"/>
+<text x="-100" y="-144" font-size="30" font-weight="600" fill="#F4F6F5">Lindrize Growth Engine · Bridge: soft rejects into the email campaign</text>
+<text x="-100" y="-112" font-size="17" fill="#ABA59F">Built in n8n · 8 steps · drawn from the live workflow, with credentials and customer data removed</text>
+<path d="M96 48.0 C160.0 48.0 160.0 48.0 224 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M320 48.0 C384.0 48.0 384.0 48.0 448 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M544 48.0 C608.0 48.0 608.0 48.0 672 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M768 48.0 C832.0 48.0 832.0 48.0 896 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M992 48.0 C1056.0 48.0 1056.0 48.0 1120 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1216 48.0 C1280.0 48.0 1280.0 48.0 1344 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1440 48.0 C1504.0 48.0 1504.0 48.0 1568 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<rect x="0.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#F4A340" stroke-width="3"/>
+<rect x="0.0" y="0" width="96" height="8" rx="4" fill="#F4A340"/>
+<text x="48.0" y="56.0" font-size="15" font-weight="700" fill="#F4A340" text-anchor="middle">TRIGGER</text>
+<text x="48.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Daily Handoff Run</text>
+<rect x="224.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#34A853" stroke-width="3"/>
+<rect x="224.0" y="0" width="96" height="8" rx="4" fill="#34A853"/>
+<text x="272.0" y="56.0" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">SHEET</text>
+<text x="272.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Read 03 Rejected</text>
+<rect x="448.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#34A853" stroke-width="3"/>
+<rect x="448.0" y="0" width="96" height="8" rx="4" fill="#34A853"/>
+<text x="496.0" y="56.0" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">SHEET</text>
+<text x="496.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Read Campaign</text>
+<text x="496.0" y="139" font-size="16" fill="#EFECE8" text-anchor="middle">Leads</text>
+<rect x="672.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="672.0" y="0" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="720.0" y="56.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="720.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Plan Handoff</text>
+<rect x="896.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="896.0" y="0" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="944.0" y="56.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="944.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Write Enabled?</text>
+<rect x="1120.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#34A853" stroke-width="3"/>
+<rect x="1120.0" y="0" width="96" height="8" rx="4" fill="#34A853"/>
+<text x="1168.0" y="56.0" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">SHEET</text>
+<text x="1168.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Append Campaign</text>
+<text x="1168.0" y="139" font-size="16" fill="#EFECE8" text-anchor="middle">Leads</text>
+<rect x="1344.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#34A853" stroke-width="3"/>
+<rect x="1344.0" y="0" width="96" height="8" rx="4" fill="#34A853"/>
+<text x="1392.0" y="56.0" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">SHEET</text>
+<text x="1392.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Backfill Existing</text>
+<text x="1392.0" y="139" font-size="16" fill="#EFECE8" text-anchor="middle">Rows</text>
+<rect x="1568.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="1568.0" y="0" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="1616.0" y="56.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="1616.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Report Handoff</text>
+</svg>

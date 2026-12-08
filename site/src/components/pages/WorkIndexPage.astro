@@ -1,0 +1,53 @@
+---
+/** "Our work": the four systems we've built, as the same squares as on Home. */
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHead from '@/components/PageHead.astro';
+import WorkCards from '@/components/work/WorkCards.astro';
+import Button from '@/components/Button.astro';
+import { ui, tr, settings, ROUTES, type Lang } from '@/lib/i18n';
+import { workMeta } from '@/lib/work';
+import { breadcrumbs } from '@/lib/schema';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const meta = workMeta(lang);
+---
+
+<BaseLayout
+  lang={lang}
+  title={tr(ui.work.seoTitle, lang)}
+  description={tr(ui.work.seoDescription, lang)}
+  page={ROUTES.work}
+  schema={[breadcrumbs(lang, [{ name: tr(ui.nav.work, lang), page: ROUTES.work }])]}
+>
+  <PageHead title={meta.heading} lead={meta.sub} />
+  <div class="wrap body" data-allow-terms>
+    <WorkCards lang={lang} level="h2" />
+    <section class="cta">
+      <h2>{meta.cta}</h2>
+      <Button href={settings.calendlyUrl} book arrow data-book-source="work">{tr(ui.book.long, lang)}</Button>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .body {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    padding-bottom: var(--space-section);
+  }
+  .cta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    padding-block-start: 2rem;
+    border-block-start: 1px solid var(--line);
+  }
+  .cta h2 {
+    font-size: clamp(1.4rem, 1.1rem + 1vw, 1.9rem);
+  }
+</style>

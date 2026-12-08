@@ -4,6 +4,23 @@ Changes the building model made on its own under the decision rule in `PLAN.md`.
 non-critical: it makes the site safer, faster, more accessible or more honest, and stays inside
 what `SPEC.md` asks for. Newest phase first.
 
+## Redesign, part 1: "Systems we've built" (8 December 2026)
+
+Owner's answers: 1A (travel stays the focus; other businesses shown as proof), 2A (technical words
+only on /work/), 3A (clients may be named), 4A (proof-led first sentence), 6A (free-licence
+photos), 8 (diagrams recoloured), 9A (show the Growth Engine).
+
+| Decision | Why | Replaced |
+|---|---|---|
+| **preview.lindrize.online** shows the `preview` branch; `main` stays live. | Big changes are approved before visitors see them, whether or not the domain has moved. | Every change went live in about 5 minutes. |
+| **The owner's work-data.json is kept unchanged** in `site/src/data/work.json`; Arabic for its English-only fields is in `work.ar.json`, checked item for item at build. | One source of truth, and an Arabic page can never fall back to English silently. | — |
+| **Diagram and cover colours: navy replaced by the site's warm greys.** Accent colours unchanged. | Owner's rule: no navy. | Navy #0C1320 canvas. |
+| **Cards keep a fixed picture shape and grow to fit their text** (rows stay even). | A strict square cut off the description and tags at every screen size. | Brief: "every tile stays square". |
+| **The home cards are exempt from the plain-wording check** like the /work/ pages. | They preview those pages (tags such as "7 AI agents", "{n} workflows"). | — |
+| **System page titles use the card title**, with "(fictional demo)" for Darb Al-Yasmeen. | "Name: card title" ran past the 65-character limit for search results. | Brief's title pattern. |
+| **Brand names in the owner's Arabic card lines are shown in Latin letters** (Telegram, Instagram). | Site-wide rule (SPEC 5). The data file is unchanged. | Arabic spellings. |
+| **Hero headline set smaller** (a full sentence, not a short slogan). | The proof-led sentence ran to 8 lines at the old size. | — |
+
 ## Phase 5, fitted to the real server (21 November 2026)
 
 The inspection showed a Hostinger KVM 1 with n8n, its Postgres and Hostinger's Traefik, which

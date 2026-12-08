@@ -123,7 +123,7 @@ content:
             fields:
               - name: en
                 label: English
-                type: string
+                type: text
               - name: ar
                 label: Arabic
                 type: string
@@ -3378,6 +3378,16 @@ content:
               - name: ar
                 label: Arabic
                 type: string
+          - name: work
+            label: Work
+            type: object
+            fields:
+              - name: en
+                label: English
+                type: string
+              - name: ar
+                label: Arabic
+                type: string
           - name: industries
             label: Industries
             type: object
@@ -4108,3 +4118,395 @@ content:
               - name: ar
                 label: Arabic
                 type: string
+      - name: work
+        label: Work
+        type: object
+        fields:
+          - name: cta
+            label: Cta
+            type: object
+            fields:
+              - name: en
+                label: English
+                type: string
+              - name: ar
+                label: Arabic
+                type: string
+          - name: homeSub
+            label: Home sub
+            type: object
+            fields:
+              - name: en
+                label: English
+                type: text
+              - name: ar
+                label: Arabic
+                type: string
+          - name: seoTitle
+            label: Seo title
+            type: object
+            fields:
+              - name: en
+                label: English
+                type: string
+              - name: ar
+                label: Arabic
+                type: string
+          - name: seoDescription
+            label: Seo description
+            type: object
+            fields:
+              - name: en
+                label: English
+                type: text
+              - name: ar
+                label: Arabic
+                type: text
+          - name: problem
+            label: Problem
+            type: object
+            fields:
+              - name: en
+                label: English
+                type: string
+              - name: ar
+                label: Arabic
+                type: string
+          - name: solution
+            label: Solution
+            type: object
+            fields:
+              - name: en
+                label: English
+                type: string
+              - name: ar
+                label: Arabic
+                type: string
+          - name: how
+            label: How
+            type: object
+            fields:
+              - name: en
+                label: English
+                type: string
+              - name: ar
+                label: Arabic
+                type: string
+          - name: workflows
+            label: Workflows
+            type: object
+            fields:
+              - name: en
+                label: English
+                type: string
+              - name: ar
+                label: Arabic
+                type: string
+          - name: features
+            label: Features
+            type: object
+            fields:
+              - name: en
+                label: English
+                type: string
+              - name: ar
+                label: Arabic
+                type: string
+          - name: kpis
+            label: Kpis
+            type: object
+            fields:
+              - name: en
+                label: English
+                type: string
+              - name: ar
+                label: Arabic
+                type: string
+          - name: roi
+            label: Roi
+            type: object
+            fields:
+              - name: en
+                label: English
+                type: string
+              - name: ar
+                label: Arabic
+                type: string
+          - name: builtWith
+            label: Built with
+            type: object
+            fields:
+              - name: en
+                label: English
+                type: string
+              - name: ar
+                label: Arabic
+                type: string
+          - name: privacy
+            label: Privacy
+            type: object
+            fields:
+              - name: en
+                label: English
+                type: string
+              - name: ar
+                label: Arabic
+                type: string
+          - name: count
+            label: Count
+            type: object
+            fields:
+              - name: en
+                label: English
+                type: string
+              - name: ar
+                label: Arabic
+                type: string
+          - name: countIn
+            label: Count in
+            type: object
+            fields:
+              - name: en
+                label: English
+                type: string
+              - name: ar
+                label: Arabic
+                type: string
+          - name: steps
+            label: Steps
+            type: object
+            fields:
+              - name: en
+                label: English
+                type: string
+              - name: ar
+                label: Arabic
+                type: string
+          - name: runsOn
+            label: Runs on
+            type: object
+            fields:
+              - name: en
+                label: English
+                type: string
+              - name: ar
+                label: Arabic
+                type: string
+          - name: onPage
+            label: On page
+            type: object
+            fields:
+              - name: en
+                label: English
+                type: string
+              - name: ar
+                label: Arabic
+                type: string
+          - name: prev
+            label: Prev
+            type: object
+            fields:
+              - name: en
+                label: English
+                type: string
+              - name: ar
+                label: Arabic
+                type: string
+          - name: next
+            label: Next
+            type: object
+            fields:
+              - name: en
+                label: English
+                type: string
+              - name: ar
+                label: Arabic
+                type: string
+          - name: all
+            label: All
+            type: object
+            fields:
+              - name: en
+                label: English
+                type: string
+              - name: ar
+                label: Arabic
+                type: string
+          - name: diagramAlt
+            label: Diagram alt
+            type: object
+            fields:
+              - name: en
+                label: English
+                type: string
+              - name: ar
+                label: Arabic
+                type: string
+          - name: open
+            label: Open
+            type: object
+            fields:
+              - name: en
+                label: English
+                type: string
+              - name: ar
+                label: Arabic
+                type: string
+          - name: dm
+            label: Dm
+            type: object
+            fields:
+              - name: en
+                label: English
+                type: string
+              - name: ar
+                label: Arabic
+                type: string
+          - name: tryDemo
+            label: Try demo
+            type: object
+            fields:
+              - name: en
+                label: English
+                type: string
+              - name: ar
+                label: Arabic
+                type: string
+          - name: groups
+            label: Groups
+            type: object
+            fields:
+              - name: find
+                label: Find
+                type: object
+                fields:
+                  - name: en
+                    label: English
+                    type: string
+                  - name: ar
+                    label: Arabic
+                    type: string
+              - name: qualify
+                label: Qualify
+                type: object
+                fields:
+                  - name: en
+                    label: English
+                    type: string
+                  - name: ar
+                    label: Arabic
+                    type: string
+              - name: reach
+                label: Reach
+                type: object
+                fields:
+                  - name: en
+                    label: English
+                    type: string
+                  - name: ar
+                    label: Arabic
+                    type: string
+              - name: control
+                label: Control
+                type: object
+                fields:
+                  - name: en
+                    label: English
+                    type: string
+                  - name: ar
+                    label: Arabic
+                    type: string
+          - name: viewer
+            label: Viewer
+            type: object
+            fields:
+              - name: label
+                label: Label
+                type: object
+                fields:
+                  - name: en
+                    label: English
+                    type: string
+                  - name: ar
+                    label: Arabic
+                    type: string
+              - name: zoomIn
+                label: Zoom in
+                type: object
+                fields:
+                  - name: en
+                    label: English
+                    type: string
+                  - name: ar
+                    label: Arabic
+                    type: string
+              - name: zoomOut
+                label: Zoom out
+                type: object
+                fields:
+                  - name: en
+                    label: English
+                    type: string
+                  - name: ar
+                    label: Arabic
+                    type: string
+              - name: fit
+                label: Fit
+                type: object
+                fields:
+                  - name: en
+                    label: English
+                    type: string
+                  - name: ar
+                    label: Arabic
+                    type: string
+              - name: close
+                label: Close
+                type: object
+                fields:
+                  - name: en
+                    label: English
+                    type: string
+                  - name: ar
+                    label: Arabic
+                    type: string
+              - name: prev
+                label: Prev
+                type: object
+                fields:
+                  - name: en
+                    label: English
+                    type: string
+                  - name: ar
+                    label: Arabic
+                    type: string
+              - name: next
+                label: Next
+                type: object
+                fields:
+                  - name: en
+                    label: English
+                    type: string
+                  - name: ar
+                    label: Arabic
+                    type: string
+              - name: original
+                label: Original
+                type: object
+                fields:
+                  - name: en
+                    label: English
+                    type: string
+                  - name: ar
+                    label: Arabic
+                    type: string
+              - name: hint
+                label: Hint
+                type: object
+                fields:
+                  - name: en
+                    label: English
+                    type: string
+                  - name: ar
+                    label: Arabic
+                    type: string

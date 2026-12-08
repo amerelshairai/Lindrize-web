@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-140 -296 4216 972" width="4216" height="972" font-family="Inter, IBM Plex Sans, Arial, sans-serif">
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#3A3733"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7A746E"/></marker></defs>
+<rect x="-140" y="-296" width="4216" height="972" fill="#2A2826"/><rect x="-140" y="-296" width="4216" height="972" fill="url(#dots)"/>
+<text x="-100" y="-240" font-size="30" font-weight="600" fill="#F4F6F5">Lindrize Growth Engine · Email 02 Sender (3-email sequence, safety checks)</text>
+<text x="-100" y="-208" font-size="17" fill="#ABA59F">Built in n8n · 21 steps · drawn from the live workflow, with credentials and customer data removed</text>
+<path d="M96 160.0 C168.0 160.0 168.0 160.0 240 160.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M336 144.0 C408.0 144.0 408.0 160.0 480 160.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M336 176.0 C1128.0 176.0 1128.0 448.0 1920 448.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M576 144.0 C648.0 144.0 648.0 160.0 720 160.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M576 176.0 C1248.0 176.0 1248.0 448.0 1920 448.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M816 136.0 C888.0 136.0 888.0 -48.0 960 -48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M816 160.0 C888.0 160.0 888.0 160.0 960 160.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M816 184.0 C1368.0 184.0 1368.0 448.0 1920 448.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1056 -64.0 C1128.0 -64.0 1128.0 160.0 1200 160.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1056 -32.0 C1488.0 -32.0 1488.0 448.0 1920 448.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1056 144.0 C1128.0 144.0 1128.0 160.0 1200 160.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1056 176.0 C1488.0 176.0 1488.0 448.0 1920 448.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1296 144.0 C1368.0 144.0 1368.0 48.0 1440 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1296 176.0 C1608.0 176.0 1608.0 448.0 1920 448.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1536 32.0 C1608.0 32.0 1608.0 48.0 1680 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1536 64.0 C1728.0 64.0 1728.0 448.0 1920 448.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1776 32.0 C1848.0 32.0 1848.0 -48.0 1920 -48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1776 64.0 C2568.0 64.0 2568.0 48.0 3360 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2016 -64.0 C2088.0 -64.0 2088.0 -48.0 2160 -48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2016 -32.0 C2136 -32.0 1800 448.0 1920 448.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2256 -64.0 C2328.0 -64.0 2328.0 -48.0 2400 -48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2256 -32.0 C2376 -32.0 1800 448.0 1920 448.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2496 -64.0 C2568.0 -64.0 2568.0 -48.0 2640 -48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2496 -32.0 C2616 -32.0 1800 448.0 1920 448.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2736 -64.0 C2808.0 -64.0 2808.0 -48.0 2880 -48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2736 -32.0 C2856 -32.0 1800 448.0 1920 448.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2976 -64.0 C3048.0 -64.0 3048.0 -48.0 3120 -48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2976 -32.0 C3096 -32.0 1800 448.0 1920 448.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3216 -48.0 C3288.0 -48.0 3288.0 48.0 3360 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3456 32.0 C3528.0 32.0 3528.0 48.0 3600 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3456 64.0 C3576 64.0 1800 448.0 1920 448.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M3696 48.0 C3768.0 48.0 3768.0 48.0 3840 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2016 448.0 C2088.0 448.0 2088.0 448.0 2160 448.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2256 448.0 C2328.0 448.0 2328.0 448.0 2400 448.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<rect x="0.0" y="112" width="96" height="96" rx="14" fill="#33302D" stroke="#F4A340" stroke-width="3"/>
+<rect x="0.0" y="112" width="96" height="8" rx="4" fill="#F4A340"/>
+<text x="48.0" y="168.0" font-size="15" font-weight="700" fill="#F4A340" text-anchor="middle">TRIGGER</text>
+<text x="48.0" y="232" font-size="16" fill="#EFECE8" text-anchor="middle">Every 2 Minutes</text>
+<rect x="240.0" y="112" width="96" height="96" rx="14" fill="#33302D" stroke="#34A853" stroke-width="3"/>
+<rect x="240.0" y="112" width="96" height="8" rx="4" fill="#34A853"/>
+<text x="288.0" y="168.0" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">SHEET</text>
+<text x="288.0" y="232" font-size="16" fill="#EFECE8" text-anchor="middle">Read Campaign</text>
+<text x="288.0" y="251" font-size="16" fill="#EFECE8" text-anchor="middle">Sheet</text>
+<rect x="480.0" y="112" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="480.0" y="112" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="528.0" y="168.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="528.0" y="232" font-size="16" fill="#EFECE8" text-anchor="middle">Plan Next Email</text>
+<rect x="720.0" y="112" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="720.0" y="112" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="768.0" y="168.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="768.0" y="232" font-size="16" fill="#EFECE8" text-anchor="middle">Route Action</text>
+<rect x="960.0" y="-96" width="96" height="96" rx="14" fill="#33302D" stroke="#E26D5C" stroke-width="3"/>
+<rect x="960.0" y="-96" width="96" height="8" rx="4" fill="#E26D5C"/>
+<text x="1008.0" y="-40.0" font-size="20" font-weight="700" fill="#E26D5C" text-anchor="middle">API</text>
+<text x="1008.0" y="24" font-size="16" fill="#EFECE8" text-anchor="middle">Check Email</text>
+<text x="1008.0" y="43" font-size="16" fill="#EFECE8" text-anchor="middle">Domain</text>
+<rect x="960.0" y="112" width="96" height="96" rx="14" fill="#33302D" stroke="#EA4335" stroke-width="3"/>
+<rect x="960.0" y="112" width="96" height="8" rx="4" fill="#EA4335"/>
+<text x="1008.0" y="168.0" font-size="20" font-weight="700" fill="#EA4335" text-anchor="middle">MAIL</text>
+<text x="1008.0" y="232" font-size="16" fill="#EFECE8" text-anchor="middle">Check Thread For</text>
+<text x="1008.0" y="251" font-size="16" fill="#EFECE8" text-anchor="middle">Replies</text>
+<rect x="1200.0" y="112" width="96" height="96" rx="14" fill="#33302D" stroke="#E0B33A" stroke-width="3"/>
+<rect x="1200.0" y="112" width="96" height="8" rx="4" fill="#E0B33A"/>
+<text x="1248.0" y="168.0" font-size="20" font-weight="700" fill="#E0B33A" text-anchor="middle">G</text>
+<text x="1248.0" y="232" font-size="16" fill="#EFECE8" text-anchor="middle">Get Busy Times</text>
+<rect x="1440.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="1440.0" y="0" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="1488.0" y="56.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="1488.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Compose Email</text>
+<rect x="1680.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="1680.0" y="0" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="1728.0" y="56.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="1728.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Send Or Record</text>
+<rect x="1920.0" y="-96" width="96" height="96" rx="14" fill="#33302D" stroke="#34A853" stroke-width="3"/>
+<rect x="1920.0" y="-96" width="96" height="8" rx="4" fill="#34A853"/>
+<text x="1968.0" y="-40.0" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">SHEET</text>
+<text x="1968.0" y="24" font-size="16" fill="#EFECE8" text-anchor="middle">Reserve Send Slot</text>
+<rect x="2160.0" y="-96" width="96" height="96" rx="14" fill="#33302D" stroke="#EA4335" stroke-width="3"/>
+<rect x="2160.0" y="-96" width="96" height="8" rx="4" fill="#EA4335"/>
+<text x="2208.0" y="-40.0" font-size="20" font-weight="700" fill="#EA4335" text-anchor="middle">MAIL</text>
+<text x="2208.0" y="24" font-size="16" fill="#EFECE8" text-anchor="middle">Confirm Sender</text>
+<text x="2208.0" y="43" font-size="16" fill="#EFECE8" text-anchor="middle">Account</text>
+<rect x="2400.0" y="-96" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="2400.0" y="-96" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="2448.0" y="-40.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="2448.0" y="24" font-size="16" fill="#EFECE8" text-anchor="middle">Build Message</text>
+<rect x="2640.0" y="-96" width="96" height="96" rx="14" fill="#33302D" stroke="#EA4335" stroke-width="3"/>
+<rect x="2640.0" y="-96" width="96" height="8" rx="4" fill="#EA4335"/>
+<text x="2688.0" y="-40.0" font-size="20" font-weight="700" fill="#EA4335" text-anchor="middle">MAIL</text>
+<text x="2688.0" y="24" font-size="16" fill="#EFECE8" text-anchor="middle">Send Email</text>
+<text x="2688.0" y="43" font-size="16" fill="#EFECE8" text-anchor="middle">(Gmail)</text>
+<rect x="2880.0" y="-96" width="96" height="96" rx="14" fill="#33302D" stroke="#EA4335" stroke-width="3"/>
+<rect x="2880.0" y="-96" width="96" height="8" rx="4" fill="#EA4335"/>
+<text x="2928.0" y="-40.0" font-size="20" font-weight="700" fill="#EA4335" text-anchor="middle">MAIL</text>
+<text x="2928.0" y="24" font-size="16" fill="#EFECE8" text-anchor="middle">Get Message ID</text>
+<rect x="3120.0" y="-96" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="3120.0" y="-96" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="3168.0" y="-40.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="3168.0" y="24" font-size="16" fill="#EFECE8" text-anchor="middle">Record Send</text>
+<rect x="3360.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#34A853" stroke-width="3"/>
+<rect x="3360.0" y="0" width="96" height="8" rx="4" fill="#34A853"/>
+<text x="3408.0" y="56.0" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">SHEET</text>
+<text x="3408.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Update Lead And</text>
+<text x="3408.0" y="139" font-size="16" fill="#EFECE8" text-anchor="middle">Log</text>
+<rect x="3600.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="3600.0" y="0" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="3648.0" y="56.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="3648.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Anything To Tell</text>
+<text x="3648.0" y="139" font-size="16" fill="#EFECE8" text-anchor="middle">Amer</text>
+<rect x="3840.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#2AA3E0" stroke-width="3"/>
+<rect x="3840.0" y="0" width="96" height="8" rx="4" fill="#2AA3E0"/>
+<text x="3888.0" y="56.0" font-size="20" font-weight="700" fill="#2AA3E0" text-anchor="middle">TG</text>
+<text x="3888.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Telegram Amer</text>
+<rect x="1920.0" y="400" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="1920.0" y="400" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="1968.0" y="456.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="1968.0" y="520" font-size="16" fill="#EFECE8" text-anchor="middle">Prepare Stop</text>
+<text x="1968.0" y="539" font-size="16" fill="#EFECE8" text-anchor="middle">Alert</text>
+<rect x="2160.0" y="400" width="96" height="96" rx="14" fill="#33302D" stroke="#34A853" stroke-width="3"/>
+<rect x="2160.0" y="400" width="96" height="8" rx="4" fill="#34A853"/>
+<text x="2208.0" y="456.0" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">SHEET</text>
+<text x="2208.0" y="520" font-size="16" fill="#EFECE8" text-anchor="middle">Pause Sending In</text>
+<text x="2208.0" y="539" font-size="16" fill="#EFECE8" text-anchor="middle">Settings</text>
+<rect x="2400.0" y="400" width="96" height="96" rx="14" fill="#33302D" stroke="#2AA3E0" stroke-width="3"/>
+<rect x="2400.0" y="400" width="96" height="8" rx="4" fill="#2AA3E0"/>
+<text x="2448.0" y="456.0" font-size="20" font-weight="700" fill="#2AA3E0" text-anchor="middle">TG</text>
+<text x="2448.0" y="520" font-size="16" fill="#EFECE8" text-anchor="middle">Telegram Stop</text>
+<text x="2448.0" y="539" font-size="16" fill="#EFECE8" text-anchor="middle">Alert</text>
+</svg>

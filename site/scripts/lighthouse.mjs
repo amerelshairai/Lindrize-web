@@ -14,7 +14,7 @@ import { pages, isRedirect } from './lib.mjs';
 const PORT = 4322;
 const BASE = `http://127.0.0.1:${PORT}`;
 // One of each kind of page, in both languages.
-const DEFAULT_PAGES = ['/', '/ar/', '/solutions/', '/ar/solutions/ai-travel-sales-assistant/', '/pricing/', '/ar/faq/', '/design-your-agent/', '/ar/design-your-agent/'];
+const DEFAULT_PAGES = ['/', '/ar/', '/solutions/', '/ar/solutions/ai-travel-sales-assistant/', '/pricing/', '/ar/faq/', '/design-your-agent/', '/ar/design-your-agent/', '/work/al-thakreen/', '/ar/work/lindrize-growth-engine/'];
 // `--all` tests every page the site builds (slow: used for the Phase 4 pass and before launch).
 const args = process.argv.slice(2);
 const PAGES = args.includes('--all')

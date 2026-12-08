@@ -1,0 +1,500 @@
+---
+/**
+ * One system we've built (case-study brief, section 2). Everything comes from src/data/work.json
+ * (and its Arabic companion) through src/lib/work.ts.
+ * The page is marked data-allow-terms: technical words are allowed on /work/ pages (owner, 2A).
+ */
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Button from '@/components/Button.astro';
+import DiagramViewer from '@/components/work/DiagramViewer.astro';
+import { ui, tr, settings, localPath, absoluteUrl, ROUTES, type Lang } from '@/lib/i18n';
+import { getWork, workMeta, workPath, type WorkSystem, type WorkGroup } from '@/lib/work';
+import { breadcrumbs } from '@/lib/schema';
+
+interface Props {
+  lang: Lang;
+  system: WorkSystem;
+}
+const { lang, system: s } = Astro.props;
+const all = getWork(lang);
+const index = all.findIndex((x) => x.slug === s.slug);
+const prev = all[(index - 1 + all.length) % all.length]!;
+const next = all[(index + 1) % all.length]!;
+const meta = workMeta(lang);
+const w = ui.work;
+const fill = (text: string, n: number | string) => text.replace('{n}', String(n));
+
+const title = `${s.cardTitle}${s.isDemo ? (lang === 'en' ? ' (fictional demo)' : ' (تجربة وهمية)') : ''} | Lindrize`;
+const description = s.cardLine;
+const GROUPS: WorkGroup[] = ['find', 'qualify', 'reach', 'control'];
+const groups = s.workflows.some((x) => x.group)
+  ? GROUPS.map((g) => ({ key: g, label: tr(w.groups[g], lang), items: s.workflows.filter((x) => x.group === g) }))
+  : [{ key: null, label: null, items: s.workflows }];
+
+const schema = [
+  {
+    '@type': 'CreativeWork',
+    '@id': `${absoluteUrl(localPath(lang, workPath(s.slug)))}#work`,
+    name: s.name,
+    headline: s.cardTitle,
+    description,
+    url: absoluteUrl(localPath(lang, workPath(s.slug))),
+    image: absoluteUrl(s.cover),
+    inLanguage: lang,
+    creator: { '@id': `${settings.siteUrl}/#organization` },
+    keywords: s.tags.join(', '),
+  },
+  breadcrumbs(lang, [
+    { name: tr(ui.nav.work, lang), page: ROUTES.work },
+    { name: s.name, page: workPath(s.slug) },
+  ]),
+];
+---
+
+<BaseLayout lang={lang} title={title} description={description} page={workPath(s.slug)} schema={schema} image={{ src: s.cover, width: 1200, height: 660, alt: s.cardTitle }}>
+  <div data-allow-terms>
+    <header class="wrap hero">
+      <p class="crumbs"><a href={localPath(lang, ROUTES.work)}>{tr(ui.nav.work, lang)}</a></p>
+      <span class:list={['badge', { demo: s.isDemo }]}>{s.badge}</span>
+      <h1>{s.name}</h1>
+      <p class="client">{s.clientLine}</p>
+      <p class="lead">{s.cardLine}</p>
+      <ul class="tags" role="list">{s.tags.map((t) => <li>{t}</li>)}</ul>
+      <p class="count">{fill(tr(w.countIn, lang), s.workflows.length)}</p>
+    </header>
+
+    <section class="wrap block">
+      <h2>{tr(w.problem, lang)}</h2>
+      <ul class="problems" role="list">
+        {
+          s.problem.map((p) => (
+            <li>
+              <svg class="mark" viewBox="0 0 20 20" aria-hidden="true">
+                <circle cx="10" cy="10" r="8.5" fill="none" stroke="currentColor" stroke-width="1.5" />
+                <path d="M10 5.5v5.5M10 13.6v.9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+              <span>{p}</span>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <section class="wrap block">
+      <h2>{tr(w.solution, lang)}</h2>
+      <p class="solution">{s.solution}</p>
+      <h3>{tr(w.how, lang)}</h3>
+      <ol class="steps">{s.howItWorks.map((step) => <li>{step}</li>)}</ol>
+    </section>
+
+    <section class="wrap block flows" aria-labelledby="flows-title">
+      <h2 id="flows-title">{tr(w.workflows, lang)}</h2>
+      <div class="flow-grid">
+        <nav class="toc" aria-label={tr(w.onPage, lang)}>
+          <p class="toc-title">{tr(w.onPage, lang)}</p>
+          {
+            groups.map((g) => (
+              <>
+                {g.label && <p class="toc-group">{g.label}</p>}
+                <ol role="list">
+                  {g.items.map((x) => (
+                    <li>
+                      <a href={`#wf-${x.number}`}>
+                        {x.number}. {x.title}
+                      </a>
+                    </li>
+                  ))}
+                </ol>
+              </>
+            ))
+          }
+        </nav>
+        <div class="flow-list">
+          {
+            groups.map((g) => (
+              <>
+                {g.label && <h3 class="group">{g.label}</h3>}
+                {g.items.map((x) => (
+                  <article class="flow" id={`wf-${x.number}`}>
+                    <h3 class="flow-title">
+                      <span class="num">{x.number}</span> {x.title}
+                      {x.status && <span class="chip">{x.status}</span>}
+                    </h3>
+                    <p class="flow-meta">
+                      {tr(w.runsOn, lang)}: {x.trigger} · {fill(tr(w.steps, lang), x.steps)}
+                    </p>
+                    <ul class="does">{x.whatItDoes.map((d) => <li>{d}</li>)}</ul>
+                    {x.viewNote && <p class="note">{x.viewNote}</p>}
+                    <figure class="diagram">
+                      <button type="button" class="open" data-diagram={x.image} data-diagram-title={`${x.number}. ${x.title}`} aria-label={`${tr(w.open, lang)}: ${x.title}`}>
+                        <img src={x.image} alt={tr(w.diagramAlt, lang).replace('{title}', x.title)} loading="lazy" decoding="async" width={x.width} height={x.height} />
+                      </button>
+                      <figcaption>{meta.caption}</figcaption>
+                    </figure>
+                  </article>
+                ))}
+              </>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap block">
+      <h2>{tr(w.features, lang)}</h2>
+      <ul class="features" role="list">{s.features.map((f) => <li>{f}</li>)}</ul>
+    </section>
+
+    <section class="wrap block two">
+      <div>
+        <h2>{tr(w.kpis, lang)}</h2>
+        <ul class="plain">{s.kpis.map((k) => <li>{k}</li>)}</ul>
+      </div>
+      <div>
+        <h2>{tr(w.roi, lang)}</h2>
+        <p>{s.roi.summary}</p>
+        <ul class="plain">{s.roi.points.map((r) => <li>{r}</li>)}</ul>
+      </div>
+    </section>
+
+    <section class="wrap block">
+      <h2>{tr(w.builtWith, lang)}</h2>
+      <ul class="tags built" role="list">{s.builtWith.map((b) => <li dir="ltr">{b}</li>)}</ul>
+    </section>
+
+    <section class="wrap block">
+      <div class="privacy">
+        <h2>{tr(w.privacy, lang)}</h2>
+        <p>{s.privacy}</p>
+      </div>
+    </section>
+
+    <section class="wrap block cta">
+      <h2 class="cta-title">{meta.cta}</h2>
+      <div class="cta-actions">
+        <Button href={settings.calendlyUrl} book arrow data-book-source="work">{tr(ui.book.long, lang)}</Button>
+        {s.demoLinks && (
+          <Button href={s.demoLinks.dm} variant="alt" external data-track="demo">
+            {tr(w.tryDemo, lang)}
+          </Button>
+        )}
+      </div>
+    </section>
+
+    <nav class="wrap pager" aria-label={tr(ui.nav.work, lang)}>
+      <a href={localPath(lang, workPath(prev.slug))}><span>{tr(w.prev, lang)}</span>{prev.name}</a>
+      <a class="all" href={localPath(lang, ROUTES.work)}>{tr(w.all, lang)}</a>
+      <a class="next" href={localPath(lang, workPath(next.slug))}><span>{tr(w.next, lang)}</span>{next.name}</a>
+    </nav>
+  </div>
+
+  <DiagramViewer lang={lang} />
+</BaseLayout>
+
+<style>
+  /* Lists drawn as chips, icon rows, cards or links carry no bullets or indent of their own. */
+  .tags,
+  .problems,
+  .features,
+  .toc ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+    padding-block: 2.5rem 1rem;
+  }
+  .crumbs a {
+    font-size: var(--text-sm);
+    color: var(--muted);
+  }
+  .badge {
+    padding: 0.15rem 0.6rem;
+    border: 1px solid var(--line-strong);
+    border-radius: 999px;
+    font-size: var(--text-sm);
+    color: var(--muted);
+  }
+  .badge.demo {
+    border-color: var(--ink);
+    color: var(--ink);
+  }
+  h1 {
+    font-size: var(--text-h1, clamp(2.2rem, 1.6rem + 2.6vw, 3.4rem));
+    line-height: 1.12;
+  }
+  .client {
+    color: var(--muted);
+  }
+  .lead {
+    max-width: 44rem;
+    font-size: var(--text-lead);
+  }
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+  .tags li {
+    padding: 0.15rem 0.6rem;
+    border-radius: 999px;
+    background: var(--soft);
+    font-size: var(--text-sm);
+  }
+  .count {
+    font-size: var(--text-sm);
+    color: var(--muted);
+  }
+  .block {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding-block: 2.5rem;
+    border-block-start: 1px solid var(--line);
+  }
+  .block h2 {
+    font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem);
+    line-height: 1.25;
+  }
+  .block h3 {
+    font-size: 1.2rem;
+  }
+  .problems {
+    display: grid;
+    gap: 0.75rem;
+    max-width: 48rem;
+  }
+  .problems li {
+    display: flex;
+    gap: 0.75rem;
+    align-items: flex-start;
+  }
+  .mark {
+    flex: 0 0 1.25rem;
+    width: 1.25rem;
+    height: 1.25rem;
+    margin-block-start: 0.2rem;
+    color: var(--muted);
+  }
+  .solution {
+    max-width: 48rem;
+    font-size: var(--text-lead);
+  }
+  .steps {
+    display: grid;
+    gap: 0.6rem;
+    max-width: 48rem;
+    padding-inline-start: 1.5rem;
+  }
+  .steps li::marker {
+    font-weight: 500;
+  }
+  .flow-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  @media (min-width: 64em) {
+    .flow-grid {
+      grid-template-columns: 15rem minmax(0, 1fr);
+    }
+  }
+  .toc {
+    display: none;
+  }
+  @media (min-width: 64em) {
+    .toc {
+      position: sticky;
+      top: calc(var(--header-h) + 1rem);
+      display: block;
+      align-self: start;
+      max-height: calc(100vh - var(--header-h) - 2rem);
+      overflow: auto;
+      font-size: var(--text-sm);
+    }
+  }
+  .toc-title,
+  .toc-group {
+    margin-block: 0.75rem 0.25rem;
+    font-weight: 500;
+  }
+  .toc ol {
+    display: grid;
+    gap: 0.15rem;
+  }
+  .toc a {
+    display: block;
+    padding-block: 0.2rem;
+    color: var(--muted);
+    text-decoration: none;
+  }
+  .toc a:hover {
+    color: var(--ink);
+    text-decoration: underline;
+  }
+  .flow-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    min-width: 0;
+  }
+  .group {
+    padding-block-start: 0.5rem;
+    border-block-start: 1px solid var(--line-strong);
+    font-size: 1.35rem !important;
+  }
+  .flow {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    scroll-margin-top: calc(var(--header-h) + 1rem);
+  }
+  .flow-title {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: baseline;
+    font-family: var(--font-sans);
+    font-weight: 500;
+  }
+  .num {
+    color: var(--muted);
+  }
+  .chip {
+    padding: 0.05rem 0.5rem;
+    border: 1px solid var(--ink);
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 400;
+  }
+  .flow-meta,
+  .note,
+  figcaption {
+    font-size: var(--text-sm);
+    color: var(--muted);
+  }
+  .does {
+    display: grid;
+    gap: 0.3rem;
+    padding-inline-start: 1.25rem;
+    list-style: disc;
+  }
+  .diagram {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    margin: 0;
+  }
+  .open {
+    display: block;
+    width: 100%;
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 0.5rem;
+    background: #2a2826;
+    cursor: zoom-in;
+  }
+  .open:focus-visible {
+    outline: 3px solid var(--ink);
+    outline-offset: 3px;
+  }
+  .open img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .features {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+    gap: 0.75rem;
+  }
+  .features li {
+    padding: 0.9rem 1rem;
+    border: 1px solid var(--line);
+    border-radius: 0.5rem;
+  }
+  .two {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  @media (min-width: 48em) {
+    .two {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  .two > div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  .plain {
+    display: grid;
+    gap: 0.35rem;
+    padding-inline-start: 1.25rem;
+    list-style: disc;
+  }
+  .built li {
+    background: transparent;
+    border: 1px solid var(--line);
+  }
+  .privacy {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    max-width: 48rem;
+    padding: 1.25rem 1.5rem;
+    border-radius: 0.5rem;
+    background: var(--soft);
+  }
+  .privacy h2 {
+    font-size: 1.25rem;
+  }
+  .cta {
+    align-items: flex-start;
+  }
+  .cta-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+  .pager {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    padding-block: 2rem var(--space-section);
+    border-block-start: 1px solid var(--line);
+  }
+  @media (min-width: 48em) {
+    .pager {
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+    }
+    .pager .next {
+      text-align: end;
+    }
+  }
+  .pager a {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    padding-block: 0.25rem;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .pager a span {
+    font-size: var(--text-sm);
+    color: var(--muted);
+  }
+  .pager a:hover {
+    text-decoration: underline;
+  }
+  .pager .all {
+    font-size: var(--text-sm);
+  }
+</style>

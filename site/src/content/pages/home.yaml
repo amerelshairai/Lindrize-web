@@ -8,11 +8,11 @@ seo:
 
 hero:
   title:
-    en: "Every traveller answered in seconds, day and night."
-    ar: "ردٌّ على كل مسافر خلال ثوانٍ، ليلاً ونهاراً."
+    en: "AI systems that answer your customers and run your office, already working for real businesses in Amman."
+    ar: "أنظمة ذكاء اصطناعي تردّ على عملائك وتدير مكتبك، وتعمل اليوم لدى شركات حقيقية في عمّان."
   lead:
-    en: "An assistant for your Instagram, WhatsApp and Messenger. It replies in Arabic or English, quotes from your price list and hands your team a ready booking request."
-    ar: "مساعد يردّ على رسائل عملائك في Instagram و WhatsApp و Messenger بالعربية أو الإنجليزية، يعرض الأسعار من قائمة أسعارك، ويسلّم فريقك طلب حجز جاهزاً."
+    en: "We build them for travel agencies first: an assistant for your Instagram, WhatsApp and Messenger that replies in Arabic or English, quotes from your price list and hands your team a ready booking request."
+    ar: "ونبنيها لمكاتب السفر أولاً: مساعد يردّ على رسائل عملائك في Instagram و WhatsApp و Messenger بالعربية أو الإنجليزية، ويعرض الأسعار من قائمة أسعارك، ويسلّم فريقك طلب حجز جاهزاً."
   # {handle} is replaced by a link to the demo account.
   tryLine:
     en: "Message {handle}, our fictional demo agency, from your own Instagram and try it yourself."

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-140 -200 1112 684" width="1112" height="684" font-family="Inter, IBM Plex Sans, Arial, sans-serif">
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#3A3733"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7A746E"/></marker></defs>
+<rect x="-140" y="-200" width="1112" height="684" fill="#2A2826"/><rect x="-140" y="-200" width="1112" height="684" fill="url(#dots)"/>
+<text x="-100" y="-144" font-size="30" font-weight="600" fill="#F4F6F5">Darb Al-Yasmeen (demo) · 05 Passport photo intake</text>
+<text x="-100" y="-112" font-size="17" fill="#ABA59F">Built in n8n · 5 steps · drawn from the live workflow, with credentials and customer data removed</text>
+<path d="M96 144.0 C176.0 144.0 176.0 48.0 256 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M96 144.0 C176.0 144.0 176.0 256.0 256 256.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M352 48.0 C432.0 48.0 432.0 144.0 512 144.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M352 256.0 C432.0 256.0 432.0 144.0 512 144.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M608 144.0 C672.0 144.0 672.0 144.0 736 144.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<rect x="0.0" y="96" width="96" height="96" rx="14" fill="#33302D" stroke="#F4A340" stroke-width="3"/>
+<rect x="0.0" y="96" width="96" height="8" rx="4" fill="#F4A340"/>
+<text x="48.0" y="152.0" font-size="15" font-weight="700" fill="#F4A340" text-anchor="middle">TRIGGER</text>
+<text x="48.0" y="216" font-size="16" fill="#EFECE8" text-anchor="middle">Photo In</text>
+<rect x="256.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#E0B33A" stroke-width="3"/>
+<rect x="256.0" y="0" width="96" height="8" rx="4" fill="#E0B33A"/>
+<text x="304.0" y="56.0" font-size="20" font-weight="700" fill="#E0B33A" text-anchor="middle">G</text>
+<text x="304.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Save To Private</text>
+<text x="304.0" y="139" font-size="16" fill="#EFECE8" text-anchor="middle">Folder</text>
+<rect x="256.0" y="208" width="96" height="96" rx="14" fill="#33302D" stroke="#9B7BFF" stroke-width="3"/>
+<rect x="256.0" y="208" width="96" height="8" rx="4" fill="#9B7BFF"/>
+<text x="304.0" y="264.0" font-size="20" font-weight="700" fill="#9B7BFF" text-anchor="middle">AI</text>
+<text x="304.0" y="328" font-size="16" fill="#EFECE8" text-anchor="middle">Read Passport (AI</text>
+<text x="304.0" y="347" font-size="16" fill="#EFECE8" text-anchor="middle">vision)</text>
+<rect x="512.0" y="96" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="512.0" y="96" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="560.0" y="152.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="560.0" y="216" font-size="16" fill="#EFECE8" text-anchor="middle">Both Done</text>
+<rect x="736.0" y="96" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="736.0" y="96" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="784.0" y="152.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="784.0" y="216" font-size="16" fill="#EFECE8" text-anchor="middle">Photo Result</text>
+</svg>

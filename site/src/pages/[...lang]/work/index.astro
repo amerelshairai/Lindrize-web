@@ -1,0 +1,9 @@
+---
+import WorkIndexPage from '@/components/pages/WorkIndexPage.astro';
+import { langPaths, type LangProps } from '@/lib/routes';
+
+export const getStaticPaths = langPaths;
+const { lang } = Astro.props as LangProps;
+---
+
+<WorkIndexPage lang={lang} />

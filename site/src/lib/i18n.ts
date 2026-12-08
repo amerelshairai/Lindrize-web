@@ -47,6 +47,7 @@ export const ROUTES = {
   privacy: '/privacy/',
   terms: '/terms/',
   ownership: '/ownership/',
+  work: '/work/',
 } as const;
 
 export const systemPath = (slug: string): string => `/solutions/${slug}/`;

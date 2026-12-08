@@ -11,7 +11,9 @@ import WorkingWithUs from './WorkingWithUs.astro';
 import FeedbackSection from './FeedbackSection.astro';
 import FaqList from './FaqList.astro';
 import FinalCta from './FinalCta.astro';
-import { tr, localPath, ROUTES, type Lang } from '@/lib/i18n';
+import WorkCards from '@/components/work/WorkCards.astro';
+import { workMeta } from '@/lib/work';
+import { ui, tr, localPath, ROUTES, type Lang } from '@/lib/i18n';
 import { getSystem } from '@/lib/content';
 import { faqPage } from '@/lib/schema';
 
@@ -44,6 +46,20 @@ const homeFaqs = (await getCollection('faqs'))
 >
   <Hero lang={lang} content={c.hero} chat={mainChat.data} />
 
+  <section class="sec" id="built">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="drawline" data-draw></div>
+        <h2 data-reveal>{workMeta(lang).heading}</h2>
+        <p data-reveal>{tr(ui.work.homeSub, lang)}</p>
+      </div>
+      <WorkCards lang={lang} />
+      <p class="more" data-reveal>
+        <Button href={localPath(lang, ROUTES.work)} variant="alt" arrow>{tr(ui.work.cta, lang)}</Button>
+      </p>
+    </div>
+  </section>
+
   <section class="sec" id="how">
     <div class="wrap">
       <div class="sec-head">
@@ -67,6 +83,7 @@ const homeFaqs = (await getCollection('faqs'))
       <SystemsTable lang={lang} systems={featured} />
       <p class="more" data-reveal>
         <Button href={localPath(lang, ROUTES.solutions)} variant="alt" arrow>{tr(c.systems.all, lang)}</Button>
+        <Button href={localPath(lang, ROUTES.design)} variant="alt">{tr(ui.design.cta, lang)}</Button>
       </p>
     </div>
   </section>
@@ -102,6 +119,9 @@ const homeFaqs = (await getCollection('faqs'))
 
 <style>
   .more {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
     padding-block: 1.75rem var(--space-section);
   }
 </style>

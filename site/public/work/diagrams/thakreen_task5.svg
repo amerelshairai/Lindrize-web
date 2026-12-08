@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-140 -216 3160 892" width="3160" height="892" font-family="Inter, IBM Plex Sans, Arial, sans-serif">
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#3A3733"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7A746E"/></marker></defs>
+<rect x="-140" y="-216" width="3160" height="892" fill="#2A2826"/><rect x="-140" y="-216" width="3160" height="892" fill="url(#dots)"/>
+<text x="-100" y="-160" font-size="30" font-weight="600" fill="#F4F6F5">Al-Thakreen Assistant · Task 5: Student follow-up planning</text>
+<text x="-100" y="-128" font-size="17" fill="#ABA59F">Built in n8n · 19 steps · drawn from the live workflow, with credentials and customer data removed</text>
+<path d="M96 240.0 C160.0 240.0 160.0 240.0 224 240.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M320 240.0 C608.0 240.0 608.0 240.0 896 240.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M432.0 400 C432.0 340 944.0 348 944.0 288" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M582.0 400 C582.0 340 944.0 348 944.0 288" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M732.0 400 C732.0 340 944.0 348 944.0 288" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M882.0 400 C882.0 340 944.0 348 944.0 288" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1032.0 400 C1032.0 340 944.0 348 944.0 288" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1182.0 400 C1182.0 340 944.0 348 944.0 288" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1332.0 400 C1332.0 340 944.0 348 944.0 288" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1482.0 400 C1482.0 340 944.0 348 944.0 288" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M1632.0 400 C1632.0 340 944.0 348 944.0 288" stroke="#2E7F86" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M992 240.0 C1336.0 240.0 1336.0 240.0 1680 240.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1776 240.0 C1840.0 240.0 1840.0 224.0 1904 224.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2000 200.0 C2064.0 200.0 2064.0 48.0 2128 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2000 224.0 C2280.0 224.0 2280.0 240.0 2560 240.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2000 248.0 C2392.0 248.0 2392.0 240.0 2784 240.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2224 48.0 C2288.0 48.0 2288.0 32.0 2352 32.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2448 16.0 C2508 16.0 2500 48.0 2560 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2448 48.0 C2616.0 48.0 2616.0 240.0 2784 240.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2656 48.0 C2720.0 48.0 2720.0 240.0 2784 240.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2656 240.0 C2720.0 240.0 2720.0 240.0 2784 240.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<rect x="0.0" y="192" width="96" height="96" rx="14" fill="#33302D" stroke="#F4A340" stroke-width="3"/>
+<rect x="0.0" y="192" width="96" height="8" rx="4" fill="#F4A340"/>
+<text x="48.0" y="248.0" font-size="15" font-weight="700" fill="#F4A340" text-anchor="middle">TRIGGER</text>
+<text x="48.0" y="312" font-size="16" fill="#EFECE8" text-anchor="middle">When Called by</text>
+<text x="48.0" y="331" font-size="16" fill="#EFECE8" text-anchor="middle">Main</text>
+<rect x="224.0" y="192" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="224.0" y="192" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="272.0" y="248.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="272.0" y="312" font-size="16" fill="#EFECE8" text-anchor="middle">Prepare Follow-up</text>
+<text x="272.0" y="331" font-size="16" fill="#EFECE8" text-anchor="middle">Context</text>
+<rect x="852.8" y="192" width="182.39999999999998" height="96" rx="14" fill="#33302D" stroke="#9B7BFF" stroke-width="3"/>
+<rect x="852.8" y="192" width="182.39999999999998" height="8" rx="4" fill="#9B7BFF"/>
+<text x="944.0" y="248.0" font-size="15" font-weight="700" fill="#9B7BFF" text-anchor="middle">AI AGENT</text>
+<text x="944.0" y="312" font-size="16" fill="#EFECE8" text-anchor="middle">Student Follow-up</text>
+<text x="944.0" y="331" font-size="16" fill="#EFECE8" text-anchor="middle">Agent</text>
+<circle cx="432.0" cy="432.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="432.0" y="437.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">MODEL</text>
+<text x="432.0" y="486" font-size="15" fill="#DAD5CF" text-anchor="middle">Chat Model</text>
+<circle cx="582.0" cy="432.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="582.0" y="437.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">MEMORY</text>
+<text x="582.0" y="486" font-size="15" fill="#DAD5CF" text-anchor="middle">Follow-up</text>
+<text x="582.0" y="504" font-size="15" fill="#DAD5CF" text-anchor="middle">Chat Memory</text>
+<circle cx="732.0" cy="432.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="732.0" y="437.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="732.0" y="486" font-size="15" fill="#DAD5CF" text-anchor="middle">get student</text>
+<text x="732.0" y="504" font-size="15" fill="#DAD5CF" text-anchor="middle">profile</text>
+<circle cx="882.0" cy="432.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="882.0" y="437.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="882.0" y="486" font-size="15" fill="#DAD5CF" text-anchor="middle">get recent</text>
+<text x="882.0" y="504" font-size="15" fill="#DAD5CF" text-anchor="middle">performance</text>
+<circle cx="1032.0" cy="432.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1032.0" y="437.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="1032.0" y="486" font-size="15" fill="#DAD5CF" text-anchor="middle">get followup</text>
+<text x="1032.0" y="504" font-size="15" fill="#DAD5CF" text-anchor="middle">history</text>
+<circle cx="1182.0" cy="432.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1182.0" y="437.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="1182.0" y="486" font-size="15" fill="#DAD5CF" text-anchor="middle">get weekly</text>
+<text x="1182.0" y="504" font-size="15" fill="#DAD5CF" text-anchor="middle">scores</text>
+<circle cx="1332.0" cy="432.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1332.0" y="437.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="1332.0" y="486" font-size="15" fill="#DAD5CF" text-anchor="middle">get incentive</text>
+<text x="1332.0" y="504" font-size="15" fill="#DAD5CF" text-anchor="middle">summary</text>
+<circle cx="1482.0" cy="432.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1482.0" y="437.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">TOOL</text>
+<text x="1482.0" y="486" font-size="15" fill="#DAD5CF" text-anchor="middle">get followup</text>
+<text x="1482.0" y="504" font-size="15" fill="#DAD5CF" text-anchor="middle">cycle</text>
+<text x="1482.0" y="522" font-size="15" fill="#DAD5CF" text-anchor="middle">overview</text>
+<circle cx="1632.0" cy="432.0" r="32.0" fill="#33302D" stroke="#22CEC3" stroke-width="3"/>
+<text x="1632.0" y="437.0" font-size="13" font-weight="700" fill="#22CEC3" text-anchor="middle">SCHEMA</text>
+<text x="1632.0" y="486" font-size="15" fill="#DAD5CF" text-anchor="middle">Follow-up</text>
+<text x="1632.0" y="504" font-size="15" fill="#DAD5CF" text-anchor="middle">Schema</text>
+<rect x="1680.0" y="192" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="1680.0" y="192" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="1728.0" y="248.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="1728.0" y="312" font-size="16" fill="#EFECE8" text-anchor="middle">Handle Result</text>
+<rect x="1904.0" y="176" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="1904.0" y="176" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="1952.0" y="232.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="1952.0" y="296" font-size="16" fill="#EFECE8" text-anchor="middle">Route by Mode</text>
+<rect x="2128.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#4A8BDF" stroke-width="3"/>
+<rect x="2128.0" y="0" width="96" height="8" rx="4" fill="#4A8BDF"/>
+<text x="2176.0" y="56.0" font-size="20" font-weight="700" fill="#4A8BDF" text-anchor="middle">DB</text>
+<text x="2176.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Save Follow-up</text>
+<text x="2176.0" y="139" font-size="16" fill="#EFECE8" text-anchor="middle">Plan</text>
+<rect x="2352.0" y="-16" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="2352.0" y="-16" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="2400.0" y="40.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="2400.0" y="104" font-size="16" fill="#EFECE8" text-anchor="middle">Saved OK?</text>
+<rect x="2560.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#4A8BDF" stroke-width="3"/>
+<rect x="2560.0" y="0" width="96" height="8" rx="4" fill="#4A8BDF"/>
+<text x="2608.0" y="56.0" font-size="20" font-weight="700" fill="#4A8BDF" text-anchor="middle">DB</text>
+<text x="2608.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Clear Follow-up</text>
+<text x="2608.0" y="139" font-size="16" fill="#EFECE8" text-anchor="middle">Memory</text>
+<rect x="2560.0" y="192" width="96" height="96" rx="14" fill="#33302D" stroke="#4A8BDF" stroke-width="3"/>
+<rect x="2560.0" y="192" width="96" height="8" rx="4" fill="#4A8BDF"/>
+<text x="2608.0" y="248.0" font-size="20" font-weight="700" fill="#4A8BDF" text-anchor="middle">DB</text>
+<text x="2608.0" y="312" font-size="16" fill="#EFECE8" text-anchor="middle">Save Follow-up</text>
+<text x="2608.0" y="331" font-size="16" fill="#EFECE8" text-anchor="middle">Outcome</text>
+<rect x="2784.0" y="192" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="2784.0" y="192" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="2832.0" y="248.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="2832.0" y="312" font-size="16" fill="#EFECE8" text-anchor="middle">Return to Main</text>
+</svg>

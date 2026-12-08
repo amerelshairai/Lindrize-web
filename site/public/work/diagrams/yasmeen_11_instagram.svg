@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-540 -600 3384 1136" width="3384" height="1136" font-family="Inter, IBM Plex Sans, Arial, sans-serif">
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#3A3733"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7A746E"/></marker></defs>
+<rect x="-540" y="-600" width="3384" height="1136" fill="#2A2826"/><rect x="-540" y="-600" width="3384" height="1136" fill="url(#dots)"/>
+<text x="-500" y="-544" font-size="30" font-weight="600" fill="#F4F6F5">Darb Al-Yasmeen (demo) · 11 Instagram DM entry</text>
+<text x="-500" y="-512" font-size="17" fill="#ABA59F">Built in n8n · 22 steps · drawn from the live workflow, with credentials and customer data removed</text>
+<path d="M-304 -80.0 C-240.0 -80.0 -240.0 -80.0 -176 -80.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M-80 -96.0 C-16.0 -96.0 -16.0 -272.0 48 -272.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M-80 -64.0 C-16.0 -64.0 -16.0 48.0 48 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M144 -288.0 C208.0 -288.0 208.0 -352.0 272 -352.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M144 -256.0 C208.0 -256.0 208.0 -192.0 272 -192.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M144 48.0 C208.0 48.0 208.0 48.0 272 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M368 48.0 C428 48.0 420 48.0 480 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M576 48.0 C636 48.0 628 48.0 688 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M576 48.0 C636 48.0 628 -152.0 688 -152.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M784 32.0 C844 32.0 836 -72.0 896 -72.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M784 64.0 C844 64.0 836 188.0 896 188.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M992 -72.0 C1052 -72.0 1044 -72.0 1104 -72.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1200 -72.0 C1464.0 -72.0 1464.0 48.0 1728 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M992 172.0 C1052 172.0 1044 308.0 1104 308.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M992 204.0 C1360.0 204.0 1360.0 48.0 1728 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1200 308.0 C1260 308.0 1252 308.0 1312 308.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1408 308.0 C1468 308.0 1460 308.0 1520 308.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1616 308.0 C1676 308.0 1668 48.0 1728 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M1824 48.0 C1884 48.0 1876 48.0 1936 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2032 32.0 C2096.0 32.0 2096.0 -52.0 2160 -52.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2032 64.0 C2096.0 64.0 2096.0 168.0 2160 168.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2256 -52.0 C2320.0 -52.0 2320.0 -52.0 2384 -52.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2480 -52.0 C2544.0 -52.0 2544.0 48.0 2608 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M2256 168.0 C2432.0 168.0 2432.0 48.0 2608 48.0" stroke="#7A746E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<rect x="-400.0" y="-128" width="96" height="96" rx="14" fill="#33302D" stroke="#F4A340" stroke-width="3"/>
+<rect x="-400.0" y="-128" width="96" height="8" rx="4" fill="#F4A340"/>
+<text x="-352.0" y="-72.0" font-size="15" font-weight="700" fill="#F4A340" text-anchor="middle">TRIGGER</text>
+<text x="-352.0" y="-8" font-size="16" fill="#EFECE8" text-anchor="middle">Instagram Webhook</text>
+<rect x="-176.0" y="-128" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="-176.0" y="-128" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="-128.0" y="-72.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="-128.0" y="-8" font-size="16" fill="#EFECE8" text-anchor="middle">Is Verification?</text>
+<rect x="48.0" y="-320" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="48.0" y="-320" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="96.0" y="-264.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="96.0" y="-200" font-size="16" fill="#EFECE8" text-anchor="middle">Verify Token OK?</text>
+<rect x="272.0" y="-400" width="96" height="96" rx="14" fill="#33302D" stroke="#E26D5C" stroke-width="3"/>
+<rect x="272.0" y="-400" width="96" height="8" rx="4" fill="#E26D5C"/>
+<text x="320.0" y="-344.0" font-size="15" font-weight="700" fill="#E26D5C" text-anchor="middle">REPLY</text>
+<text x="320.0" y="-280" font-size="16" fill="#EFECE8" text-anchor="middle">Return Challenge</text>
+<rect x="272.0" y="-240" width="96" height="96" rx="14" fill="#33302D" stroke="#E26D5C" stroke-width="3"/>
+<rect x="272.0" y="-240" width="96" height="8" rx="4" fill="#E26D5C"/>
+<text x="320.0" y="-184.0" font-size="15" font-weight="700" fill="#E26D5C" text-anchor="middle">REPLY</text>
+<text x="320.0" y="-120" font-size="16" fill="#EFECE8" text-anchor="middle">Reject</text>
+<text x="320.0" y="-101" font-size="16" fill="#EFECE8" text-anchor="middle">Verification</text>
+<rect x="48.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#E26D5C" stroke-width="3"/>
+<rect x="48.0" y="0" width="96" height="8" rx="4" fill="#E26D5C"/>
+<text x="96.0" y="56.0" font-size="15" font-weight="700" fill="#E26D5C" text-anchor="middle">REPLY</text>
+<text x="96.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Acknowledge Event</text>
+<rect x="272.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="272.0" y="0" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="320.0" y="56.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="320.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Extract Messages</text>
+<rect x="480.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="480.0" y="0" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="528.0" y="56.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">SET</text>
+<text x="528.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Config</text>
+<rect x="688.0" y="-200" width="96" height="96" rx="14" fill="#33302D" stroke="#C25BD6" stroke-width="3"/>
+<rect x="688.0" y="-200" width="96" height="8" rx="4" fill="#C25BD6"/>
+<text x="736.0" y="-144.0" font-size="20" font-weight="700" fill="#C25BD6" text-anchor="middle">META</text>
+<text x="736.0" y="-80" font-size="16" fill="#EFECE8" text-anchor="middle">Show Typing</text>
+<text x="736.0" y="-61" font-size="16" fill="#EFECE8" text-anchor="middle">(Instagram)</text>
+<rect x="688.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="688.0" y="0" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="736.0" y="56.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="736.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Is Voice Note?</text>
+<rect x="896.0" y="-120" width="96" height="96" rx="14" fill="#33302D" stroke="#E26D5C" stroke-width="3"/>
+<rect x="896.0" y="-120" width="96" height="8" rx="4" fill="#E26D5C"/>
+<text x="944.0" y="-64.0" font-size="20" font-weight="700" fill="#E26D5C" text-anchor="middle">API</text>
+<text x="944.0" y="0" font-size="16" fill="#EFECE8" text-anchor="middle">Download Voice</text>
+<text x="944.0" y="19" font-size="16" fill="#EFECE8" text-anchor="middle">Note</text>
+<rect x="1104.0" y="-120" width="96" height="96" rx="14" fill="#33302D" stroke="#9B7BFF" stroke-width="3"/>
+<rect x="1104.0" y="-120" width="96" height="8" rx="4" fill="#9B7BFF"/>
+<text x="1152.0" y="-64.0" font-size="20" font-weight="700" fill="#9B7BFF" text-anchor="middle">AI</text>
+<text x="1152.0" y="0" font-size="16" fill="#EFECE8" text-anchor="middle">Transcribe Voice</text>
+<text x="1152.0" y="19" font-size="16" fill="#EFECE8" text-anchor="middle">Note</text>
+<rect x="896.0" y="140" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="896.0" y="140" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="944.0" y="196.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="944.0" y="260" font-size="16" fill="#EFECE8" text-anchor="middle">Is Photo?</text>
+<rect x="1104.0" y="260" width="96" height="96" rx="14" fill="#33302D" stroke="#E26D5C" stroke-width="3"/>
+<rect x="1104.0" y="260" width="96" height="8" rx="4" fill="#E26D5C"/>
+<text x="1152.0" y="316.0" font-size="20" font-weight="700" fill="#E26D5C" text-anchor="middle">API</text>
+<text x="1152.0" y="380" font-size="16" fill="#EFECE8" text-anchor="middle">Download Photo</text>
+<rect x="1312.0" y="260" width="96" height="96" rx="14" fill="#33302D" stroke="#0FB8D2" stroke-width="3"/>
+<rect x="1312.0" y="260" width="96" height="8" rx="4" fill="#0FB8D2"/>
+<text x="1360.0" y="316.0" font-size="20" font-weight="700" fill="#0FB8D2" text-anchor="middle">SUB</text>
+<text x="1360.0" y="380" font-size="16" fill="#EFECE8" text-anchor="middle">Passport Intake</text>
+<rect x="1520.0" y="260" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="1520.0" y="260" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="1568.0" y="316.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">SET</text>
+<text x="1568.0" y="380" font-size="16" fill="#EFECE8" text-anchor="middle">Photo Notice</text>
+<rect x="1728.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="1728.0" y="0" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="1776.0" y="56.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">SET</text>
+<text x="1776.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Normalized</text>
+<text x="1776.0" y="139" font-size="16" fill="#EFECE8" text-anchor="middle">Message</text>
+<rect x="1936.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#5BC07A" stroke-width="3"/>
+<rect x="1936.0" y="0" width="96" height="8" rx="4" fill="#5BC07A"/>
+<text x="1984.0" y="56.0" font-size="20" font-weight="700" fill="#5BC07A" text-anchor="middle">IF</text>
+<text x="1984.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Has Text?</text>
+<rect x="2160.0" y="-100" width="96" height="96" rx="14" fill="#33302D" stroke="#0FB8D2" stroke-width="3"/>
+<rect x="2160.0" y="-100" width="96" height="8" rx="4" fill="#0FB8D2"/>
+<text x="2208.0" y="-44.0" font-size="20" font-weight="700" fill="#0FB8D2" text-anchor="middle">SUB</text>
+<text x="2208.0" y="20" font-size="16" fill="#EFECE8" text-anchor="middle">Ask Travel</text>
+<text x="2208.0" y="39" font-size="16" fill="#EFECE8" text-anchor="middle">Assistant</text>
+<rect x="2384.0" y="-100" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="2384.0" y="-100" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="2432.0" y="-44.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="2432.0" y="20" font-size="16" fill="#EFECE8" text-anchor="middle">Build Outgoing</text>
+<text x="2432.0" y="39" font-size="16" fill="#EFECE8" text-anchor="middle">Messages</text>
+<rect x="2160.0" y="120" width="96" height="96" rx="14" fill="#33302D" stroke="#A39D96" stroke-width="3"/>
+<rect x="2160.0" y="120" width="96" height="8" rx="4" fill="#A39D96"/>
+<text x="2208.0" y="176.0" font-size="20" font-weight="700" fill="#A39D96" text-anchor="middle">{ }</text>
+<text x="2208.0" y="240" font-size="16" fill="#EFECE8" text-anchor="middle">Unsupported</text>
+<text x="2208.0" y="259" font-size="16" fill="#EFECE8" text-anchor="middle">Message Reply</text>
+<rect x="2608.0" y="0" width="96" height="96" rx="14" fill="#33302D" stroke="#C25BD6" stroke-width="3"/>
+<rect x="2608.0" y="0" width="96" height="8" rx="4" fill="#C25BD6"/>
+<text x="2656.0" y="56.0" font-size="20" font-weight="700" fill="#C25BD6" text-anchor="middle">META</text>
+<text x="2656.0" y="120" font-size="16" fill="#EFECE8" text-anchor="middle">Send To Instagram</text>
+</svg>
