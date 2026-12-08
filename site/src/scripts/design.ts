@@ -314,9 +314,26 @@ if (root && form) {
   back?.addEventListener('click', () => show(current - 1, true));
   form.addEventListener('submit', (event) => event.preventDefault());
 
+  // ---------- The photo for the chosen business type ----------
+  const scene = $<HTMLElement>('[data-scene]');
+  const showScene = (): void => {
+    if (!scene) return;
+    const chosen = form.querySelector<HTMLInputElement>('input[name="type"]:checked');
+    const figure = chosen ? scene.querySelector<HTMLElement>(`[data-scene-for="${CSS.escape(chosen.value)}"]`) : null;
+    scene.classList.toggle('has', figure !== null);
+    for (const f of scene.querySelectorAll<HTMLElement>('[data-scene-for]')) f.classList.toggle('on', f === figure);
+    if (!figure || !chosen) return;
+    const img = figure.querySelector('img');
+    // The photo is only downloaded once its type is chosen.
+    if (img && !img.getAttribute('src')) img.setAttribute('src', img.dataset['src'] ?? '');
+    const label = scene.querySelector('[data-scene-label]');
+    if (label) label.textContent = chosen.dataset['text'] ?? '';
+  };
+
   form.addEventListener('change', (event) => {
     const target = event.target as HTMLInputElement | HTMLSelectElement;
     if (stepError) stepError.hidden = true;
+    if (target.name === 'type') showScene();
     if (target.name === 'problem' && select) {
       // The chosen problem suggests a system. The visitor can change it in the next step.
       select.value = (target as HTMLInputElement).dataset['system'] ?? select.value;
@@ -354,6 +371,7 @@ if (root && form) {
       /* Nothing was stored. */
     }
     form.reset();
+    showScene();
     const emailForm = $<HTMLFormElement>('[data-email-form]');
     emailForm?.reset();
     showWithout = false;
@@ -479,6 +497,7 @@ if (root && form) {
   $<HTMLAnchorElement>('[data-design-whatsapp]')?.addEventListener('click', () => track('design-whatsapp', { system: systemNumber() }));
 
   restore();
+  showScene();
   showSystem();
   showMoneyLabels();
   show(0, false);

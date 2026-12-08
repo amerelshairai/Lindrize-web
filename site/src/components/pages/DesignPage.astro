@@ -14,6 +14,7 @@ import { ui, tr, settings, localPath, systemPath, splitAt, whatsappUrl, ROUTES, 
 import { getSystems, getIndustries, pageCopy, GROUP_ORDER } from '@/lib/content';
 import { isComplete } from '@/lib/estimate';
 import { breadcrumbs } from '@/lib/schema';
+import scenesJson from '@/data/scenes.json';
 
 interface Props {
   lang: Lang;
@@ -27,6 +28,9 @@ const industries = await getIndustries();
 const estimateOn = isComplete(c.assumptions);
 const [privacyBefore, privacyAfter] = splitAt(tr(c.email.privacy, lang), 'link');
 const t = (text: { en: string; ar: string }): string => tr(text, lang);
+/** Photos for step 1: a type without a photo simply shows none (src/data/scenes.json). */
+const scenes = scenesJson.scenes as Record<string, { credit?: string }>;
+const withScene = industries.filter((i) => scenes[i.id]);
 const rangeGroups = [
   { name: 'messages', group: c.ranges.messages },
   { name: 'staff', group: c.ranges.staff },
@@ -65,6 +69,20 @@ const faces = { neutral: 'M8.5 15.5h7', good: 'M8 14.2q4 3.8 8 0', bad: 'M8 16.8
         <p class="noscript">{t(c.noScript)}</p>
         <p><a class="btn btn-main" href={settings.calendlyUrl}>{tr(ui.book.long, lang)}</a></p>
       </div>
+
+      {
+        withScene.length > 0 && (
+          <div class="scene js-only" data-scene aria-hidden="true">
+            {withScene.map((i) => (
+              <figure data-scene-for={i.id}>
+                <img data-src={`/design/scenes/${i.id}.webp`} alt="" width="1600" height="900" decoding="async" />
+                {scenes[i.id]?.credit && <figcaption>{scenes[i.id]?.credit}</figcaption>}
+              </figure>
+            ))}
+            <p class="scene-label" data-scene-label></p>
+          </div>
+        )
+      }
 
       <div class="grid js-only">
         <div class="steps">
@@ -298,6 +316,67 @@ const faces = { neutral: 'M8.5 15.5h7', good: 'M8 14.2q4 3.8 8 0', bad: 'M8 16.8
 </BaseLayout>
 
 <style>
+  /* Step 1 photo: fades in when a business type is chosen, darkened at the bottom so the
+     white label stays readable. Still for visitors who asked for less motion. */
+  .scene {
+    position: relative;
+    display: none;
+    height: clamp(9rem, 6rem + 12vw, 16rem);
+    margin-block-end: 1.5rem;
+    overflow: hidden;
+    border-radius: 0.5rem;
+    background: #2a2826;
+  }
+  .scene.has {
+    display: block;
+  }
+  .scene figure {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    opacity: 0;
+    transition: opacity 600ms var(--ease);
+  }
+  .scene figure.on {
+    opacity: 1;
+  }
+  .scene img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .scene::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgb(0 0 0 / 0.72), rgb(0 0 0 / 0.15) 55%, rgb(0 0 0 / 0) 80%);
+    pointer-events: none;
+  }
+  .scene figcaption {
+    position: absolute;
+    inset-block-start: 0.4rem;
+    inset-inline-end: 0.6rem;
+    z-index: 1;
+    padding: 0.1rem 0.4rem;
+    border-radius: 0.25rem;
+    background: rgb(0 0 0 / 0.55);
+    color: #fff;
+    font-size: 0.7rem;
+  }
+  .scene-label {
+    position: absolute;
+    inset-inline-start: 1.25rem;
+    inset-block-end: 1rem;
+    z-index: 1;
+    color: #fff;
+    font-size: clamp(1.25rem, 1rem + 1vw, 1.75rem);
+    font-weight: 500;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .scene figure {
+      transition: none;
+    }
+  }
   .builder .wrap {
     padding-bottom: var(--space-section);
   }
