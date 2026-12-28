@@ -1,6 +1,6 @@
 # Lindrize website: project memory
 
-Read this first in every session. Last updated: 24 December 2026.
+Read this first in every session. Last updated: 28 December 2026.
 Details live in `SPEC.md` (approved), `PLAN.md`, `docs/DECISIONS.md` and `docs/SERVER-SETUP.md`.
 
 ## The owner
@@ -79,14 +79,20 @@ Details live in `SPEC.md` (approved), `PLAN.md`, `docs/DECISIONS.md` and `docs/S
 - Push to `preview` → the same, but only `preview.lindrize.online` changes.
 - Undo: GitHub Actions → Publish → Run workflow with an older commit, or `server/rollback.sh`.
 
-## Where things stand (24 Dec 2026)
+## Where things stand (28 Dec 2026)
 
 **Done and live on the server:** the full site (Phases 0–5), Privacy, Terms and Ownership pages
 (approved 28 Nov), his 64 Arabic corrections, email form working, Umami set up, backups,
 uptime alerts, launch safety check.
 
-**Unknown:** whether the domain move happened. On 29 Nov he was on launch-day stage 4 but never
-sent the result. Ask him to open `https://lindrize.online` and say what he sees.
+**Not launched yet (confirmed 28 Dec):** GitHub's publish check of `new.lindrize.online` gets the
+site itself, not a forward, so the server is still in preview stage and the domain move has
+not happened. Launch = `docs/DNS-MOVE.md` stages 2 to 6.
+
+**28 Dec:** GitHub's security check had failed since 24 Dec (new advisories in build-time
+packages), which silently skipped every publish. Fixed by pinning css-select 7.0.0,
+css-what 8.1.0 and domutils 4.1.2 in `site/package.json` overrides. If publishes show
+"skipped", look at the Check run first.
 
 **Waiting on the `preview` branch (not live), redesign part 1:**
 - proof-led hero ("AI systems that answer your customers and run your office, already working
